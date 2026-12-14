@@ -15,7 +15,7 @@ output = repo / "metadata" / f"{host}.jsonl"
 output.parent.mkdir(parents=True, exist_ok=True)
 
 files = sorted(
-    p for p in root.rglob("*")
+    p for p in root.glob("*")
     if p.is_file() and p.suffix.lower() == ".m4a"
 )
 
