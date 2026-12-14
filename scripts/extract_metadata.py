@@ -15,9 +15,12 @@ output = repo / "metadata" / f"{host}.jsonl"
 output.parent.mkdir(parents=True, exist_ok=True)
 
 files = sorted(
-    p for p in root.glob("*")
+    p for p in (root.rglob("*") if "--recursive" in sys.argv else (root.rglob("*") if "--recursive" in sys.argv else root.glob("*")))
     if p.is_file() and p.suffix.lower() == ".m4a"
 )
+
+if not files:
+    sys.exit(f"ERROR: No M4A files found in {root}")
 
 with output.open("w", encoding="utf-8") as out:
     for i, path in enumerate(files, 1):

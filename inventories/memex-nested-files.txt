@@ -1,0 +1,7 @@
+./Centerfuge/Music/Agricultural Immunity.m4a
+./Centerfuge/Music/The modes of Aristotle are unnecessarily restricted.m4a
+./Centerfuge/Seam Mapping/Recording_25.m4a
+./kitbash/paradigms/Reverse_Dominance_and_Federated_AI__How_Systems_Fight_Entropy_f.m4a
+./syntropy/processing/Defending_your_history_against_AI_forgery.m4a
+./syntropy/processing/Stop_measuring_genius_with_a_stopwatch.m4a
+./work/theory-of-art.m4a
