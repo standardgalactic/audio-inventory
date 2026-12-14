@@ -14,3 +14,12 @@ analysis/github-scan.log
 blobs/
 cache/
 inventories/source-repos.txt
+
+# Reconstructed analytical corpus
+/corpus/
+
+# Intermediate transcript inspection reports
+/analysis/unclassified-openings.txt
+/analysis/remaining-unclassified-openings.txt
+/analysis/short-supplementary-inspection.txt
+/analysis/transcript-anomaly-report.txt
