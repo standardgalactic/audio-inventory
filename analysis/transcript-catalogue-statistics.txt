@@ -1,0 +1,29 @@
+Original recordings: 749
+Transcript associations: 2438
+Available associations: 2438
+Unavailable associations: 0
+Recordings with available transcripts: 738
+
+Associations by provenance:
+  github: 2414
+  local-recovery: 14
+  new-transcription: 10
+
+Coverage by host:
+  memex: 313/313 (100.00%)
+  volsorium: 425/436 (97.48%)
+
+Recordings without available transcripts:
+  volsorium	AI_Failure_and_Your_History_Tax.m4a
+  volsorium	Reclaiming_human_context_from_digital_grids.m4a
+  volsorium	Rival_AIs_design_the_MEM-8_architecture.m4a
+  volsorium	Why_AI_confuses_appearance_with_physical_behavior.m4a
+  volsorium	AI_models_are_optimizing_away_reality.m4a
+  volsorium	Measurement_debt_is_why_you_are_exhausted.m4a
+  volsorium	Why_metrics_destroy_what_they_measure.m4a
+  volsorium	Why_Forgetting_Physically_Warps_Your_Reality.m4a
+  volsorium	Admissibility_Before_Truth.m4a
+  volsorium	Forgetting_Is_a_Mathematical_Certainty.m4a
+  volsorium	Knowledge_is_an_active_repair_economy.m4a
+
+Written: /home/bonobo/audio-inventory/inventories/transcript-catalogue.tsv
