@@ -1,3 +1,4 @@
+import sys
 import base64
 import csv
 import hashlib
@@ -5,7 +6,7 @@ import json
 import subprocess
 from pathlib import Path
 
-with open("inventories/missing-github-blobs.tsv") as f:
+with open((sys.argv[1] if len(sys.argv) > 1 else "inventories/missing-github-blobs.tsv")) as f:
     rows = list(csv.DictReader(f, delimiter="\t"))
 
 success = 0
