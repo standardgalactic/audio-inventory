@@ -1,0 +1,8 @@
+[1/6] standardgalactic/backward-compatibility/Coherent-Extrapolated-Vision.txt
+[2/6] standardgalactic/alphabet/Exegesis-Textualis.txt
+[3/6] standardgalactic/library/hierarchical-swarm-piloting.txt
+[4/6] standardgalactic/xanadu/Innate-flying-dreams.txt
+[5/6] standardgalactic/standardgalactic/Music/the-difference-that-remains.txt
+[6/6] standardgalactic/audio-explorer/The Myth of Dual Cognition.txt
+Recovered: 6
+Failures: 0

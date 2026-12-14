@@ -1,0 +1,190 @@
+
+======================================================================
+Audio hash: 1fe593e69e76840c9c8038c117381c3e7413a494
+Size: 17684
+Distinct normalized titles: 2
+standardgalactic/typing-tutor	retro-typing-v3/assets/sounds/click.wav
+standardgalactic/typing-tutor	retro-typing-v3/assets/sounds/error.wav
+standardgalactic/typing-tutor	retro-typing-v4/assets/sounds/click.wav
+standardgalactic/typing-tutor	retro-typing-v4/assets/sounds/error.wav
+
+======================================================================
+Audio hash: 2268512a8c8bdf5d757689482fd53ba5a66958ba
+Size: 475553
+Distinct normalized titles: 3
+standardgalactic/counterfactuals_dev	code/experiments/experiment1/children/mp3/experiment1_granny_before_we_get_started.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment2/children/mp3/experiment2_granny_before_we_get_started.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment3/children/mp3/experiment3_granny_before_we_get_started.mp3
+
+======================================================================
+Audio hash: 2e897edd5fb51deeadf7a32a10fe194cfa46a921
+Size: 7886
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/movement/footstep_concrete_003.ogg
+standardgalactic/rivermarsh	dist/audio/footsteps/footstep_rock_003.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/footstep_rock_003.ogg
+
+======================================================================
+Audio hash: 302019ba39d6fb82e1e024a6484bc045f8fcb907
+Size: 8492
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/movement/footstep_carpet_001.ogg
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/movement/footstep_carpet_002.ogg
+
+======================================================================
+Audio hash: 543b9685e88ca46beee12a08530fbc430d7b852a
+Size: 8191
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/impacts/impactMetal_heavy_000.ogg
+standardgalactic/rivermarsh	dist/audio/sfx/damage.ogg
+standardgalactic/rivermarsh	public/audio/sfx/damage.ogg
+
+======================================================================
+Audio hash: 5dca2e1f20ac858ff547044ae9ad6ec7aea319f4
+Size: 12378
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/weapons/phaseJump1.ogg
+standardgalactic/rivermarsh	dist/audio/sfx/jump.ogg
+standardgalactic/rivermarsh	public/audio/sfx/jump.ogg
+
+======================================================================
+Audio hash: 5ed9feb2353bad02f9cf94c81b6477575e0211df
+Size: 7889
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/movement/footstep_concrete_000.ogg
+standardgalactic/rivermarsh	dist/audio/footsteps/footstep_rock_000.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/footstep_rock_000.ogg
+
+======================================================================
+Audio hash: 63c9fa6e064d80bec52b959694a731080409763b
+Size: 93120
+Distinct normalized titles: 3
+standardgalactic/counterfactuals_dev	code/experiments/experiment1/children/mp3/experiment1_granny_end.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment2/children/mp3/experiment2_granny_end.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment3/children/mp3/experiment3_granny_end.mp3
+
+======================================================================
+Audio hash: 7706f6d844d4ace8acb59dd9509b0d4d6285c258
+Size: 7993
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/movement/footstep_concrete_004.ogg
+standardgalactic/rivermarsh	dist/audio/footsteps/footstep_rock_004.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/footstep_rock_004.ogg
+
+======================================================================
+Audio hash: 825ee6e25b62cb7e81bc12e0668b84070ae71275
+Size: 23805
+Distinct normalized titles: 2
+standardgalactic/rivermarsh	dist/audio/footsteps/footstep_water_002.ogg
+standardgalactic/rivermarsh	dist/audio/footsteps/sinkWater3.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/footstep_water_002.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/sinkWater3.ogg
+
+======================================================================
+Audio hash: 83114a7ff39c67c00d895023b5d17fdb15cf31a0
+Size: 59683
+Distinct normalized titles: 3
+standardgalactic/counterfactuals_dev	code/experiments/experiment1/children/mp3/experiment1_granny_time_to_get_child.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment2/children/mp3/experiment2_granny_time_to_get_child.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment3/children/mp3/experiment3_granny_time_to_get_child.mp3
+
+======================================================================
+Audio hash: 8489306737b75834da6ea0489c752ca79000f229
+Size: 4454
+Distinct normalized titles: 2
+standardgalactic/typing-tutor	retro-typing/assets/sounds/click.wav
+standardgalactic/typing-tutor	retro-typing/assets/sounds/error.wav
+
+======================================================================
+Audio hash: 866ea5d25752185ec042e0d50bc9e6bcb6ecbcce
+Size: 9117
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/weapons/pepSound1.ogg
+standardgalactic/rivermarsh	dist/audio/sfx/collect.ogg
+standardgalactic/rivermarsh	public/audio/sfx/collect.ogg
+
+======================================================================
+Audio hash: 8aad152b3313d4e57c41759cce40c4f599cb5141
+Size: 193848
+Distinct normalized titles: 3
+standardgalactic/counterfactuals_dev	code/experiments/experiment1/children/mp3/experiment1_child_consent_granny.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment2/children/mp3/experiment2_child_consent_granny.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment3/children/mp3/experiment3_child_consent_granny.mp3
+
+======================================================================
+Audio hash: 943c30d1365152c80a4567e1d16c23ef6138924a
+Size: 8382
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/movement/footstep_carpet_003.ogg
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/movement/footstep_carpet_004.ogg
+
+======================================================================
+Audio hash: 9c111ebadb708f37fb1ad4e171617080a5cfcf84
+Size: 63445
+Distinct normalized titles: 3
+standardgalactic/counterfactuals_dev	code/experiments/experiment1/children/mp3/experiment1_get_started.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment2/children/mp3/experiment2_get_started.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment3/children/mp3/experiment3_get_started.mp3
+
+======================================================================
+Audio hash: a3bedc1559fe313d5e18ae55c37343d4b0e38b67
+Size: 22731
+Distinct normalized titles: 2
+standardgalactic/rivermarsh	dist/audio/footsteps/footstep_water_003.ogg
+standardgalactic/rivermarsh	dist/audio/footsteps/sinkWater4.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/footstep_water_003.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/sinkWater4.ogg
+
+======================================================================
+Audio hash: be663276d32e6471e810e1a83477a6500954224d
+Size: 8389
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/movement/footstep_concrete_001.ogg
+standardgalactic/rivermarsh	dist/audio/footsteps/footstep_rock_001.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/footstep_rock_001.ogg
+
+======================================================================
+Audio hash: d799af591ec2c1a0295ff6cf4369abbb68ead7a7
+Size: 22219
+Distinct normalized titles: 2
+standardgalactic/rivermarsh	dist/audio/footsteps/footstep_water_000.ogg
+standardgalactic/rivermarsh	dist/audio/footsteps/sinkWater1.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/footstep_water_000.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/sinkWater1.ogg
+
+======================================================================
+Audio hash: e36dc72bdb5ff6433cfba07703c2deab31daa9f9
+Size: 318400
+Distinct normalized titles: 3
+standardgalactic/counterfactuals_dev	code/experiments/experiment1/children/mp3/experiment1_granny_welcome.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment2/children/mp3/experiment2_granny_welcome.mp3
+standardgalactic/counterfactuals_dev	code/experiments/experiment3/children/mp3/experiment3_granny_welcome.mp3
+
+======================================================================
+Audio hash: ebf318864d1ffff9f5c132866a3775fd3f7f2fc1
+Size: 21922
+Distinct normalized titles: 2
+standardgalactic/rivermarsh	dist/audio/footsteps/footstep_water_001.ogg
+standardgalactic/rivermarsh	dist/audio/footsteps/sinkWater2.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/footstep_water_001.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/sinkWater2.ogg
+
+======================================================================
+Audio hash: ede94d16a17e1368e5494b552e866e3f13a7e330
+Size: 8336
+Distinct normalized titles: 2
+standardgalactic/pixels-pygame-palace	assets/audio/sfx/movement/footstep_concrete_002.ogg
+standardgalactic/rivermarsh	dist/audio/footsteps/footstep_rock_002.ogg
+standardgalactic/rivermarsh	public/audio/footsteps/footstep_rock_002.ogg
+
+======================================================================
+Audio hash: f4919b753b97159b2555676f881e36f27bf1944e
+Size: 3901006
+Distinct normalized titles: 2
+standardgalactic/guardrails	consciousness/A New Wave of Intelligence.mp3
+standardgalactic/guardrails	consciousness/Building a Digital Organism： The Marine Algorithm and Wave-Based Memory.mp3
+
+SUMMARY
+Distinct audio blobs: 1867
+Cross-title duplicate groups: 23
+Publication associations: 70

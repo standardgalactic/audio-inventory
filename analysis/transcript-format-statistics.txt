@@ -1,0 +1,56 @@
+Distinct lexical TXT variants: 1102
+Variants with timed counterparts: 1011
+
+Lexical similarity distribution:
+  >= 1.00: 613
+  >= 0.99: 953
+  >= 0.95: 1001
+  >= 0.90: 1005
+  >= 0.75: 1006
+  >= 0.50: 1007
+
+Highest repetition fractions:
+   2.72%     8076 words  The_End_of_the_Video_Recording.m4a
+   1.42%     9452 words  Quantum_gravity_forbids_modern_dark_energy_models.m4a
+   1.42%     9452 words  Quantum_gravity_forbids_modern_dark_energy_models.m4a
+   1.18%     2725 words  Manta_de_Markov_y_los_límites_biológicos.m4a
+   0.82%     3690 words  Why_Our_Economy_Rewards_Structural_Waste.m4a
+   0.75%     9202 words  The_physics_of_the_austerity_trap.m4a
+   0.75%     9202 words  The_physics_of_the_austerity_trap.m4a
+   0.74%     9154 words  The_Geometry_of_Spherepop.m4a
+   0.71%     4230 words  The_Four_Layers_of_System_Decisions.m4a
+   0.71%     4230 words  The_Four_Layers_of_System_Decisions.m4a
+   0.71%     7612 words  Ending_computational_amnesia_with_disposition_calculus.m4a
+   0.67%     8315 words  Why_the_universe_is_made_of_verbs.m4a
+   0.62%     5362 words  The_Geometry_of_Computation_and_Memory.m4a
+   0.48%     5471 words  Computing_with_Circulating_Fluid_Pods.m4a
+   0.46%     7544 words  Reclaiming_the_Right_to_Finish.m4a
+   0.45%     7530 words  Why_False_Explanations_Feel_Like_Truth.m4a
+   0.44%     9226 words  The_Geometric_Impossibility_of_AI_Alignment.m4a
+   0.44%     9226 words  The_Geometric_Impossibility_of_AI_Alignment.m4a
+   0.37%     5455 words  How_Tech_Flattens_the_Geometry_of_Thought.m4a
+   0.31%     8789 words  How_Systems_Survive_through_Structured_Return.m4a
+
+Lowest lexical agreement:
+ 0.0000        0 /    2985 words  Why_Intelligence_Requires_Irreversible_Causal_History.m4a
+ 0.0000        0 /    8120 words  The_Uncorrupted_Cosmic_Fossil.m4a
+ 0.0222     9154 /    8444 words  The_Geometry_of_Spherepop.m4a
+ 0.4087      888 /    1779 words  Algebra_Contra_Monopolia_Spatii_Curvi.m4a
+ 0.6510     1717 /    1779 words  Algebra_Contra_Monopolia_Spatii_Curvi.m4a
+ 0.8923     2303 /    2303 words  Formatio_idearum_per_densas_coertiones.m4a
+ 0.9130     5342 /    6224 words  Abstraction_as_Reduction_and_Energy.m4a
+ 0.9329     9018 /    9452 words  Quantum_gravity_forbids_modern_dark_energy_models.m4a
+ 0.9490     8978 /    9226 words  The_Geometric_Impossibility_of_AI_Alignment.m4a
+ 0.9491     8979 /    9226 words  The_Geometric_Impossibility_of_AI_Alignment.m4a
+ 0.9552     2046 /    2060 words  نظرية_توحيد_الفيزياء_والإدراك_وإطار_RSVP.m4a
+ 0.9601     1418 /    1467 words  EAIMR_versus_Replayable_Construction_for_Abstraction.m4a
+ 0.9701     1935 /    1945 words  اللاعودة_تحكم_كل_شيء_المعرفة_والذكاء_والجاذبية.m4a
+ 0.9713     1494 /    1498 words  نظرية_كل_شيء_الكون_وعي_الشركات_بالملأ.m4a
+ 0.9772     2545 /    2457 words  Structural_Power_is_Cosmic_Constraint.m4a
+ 0.9818     3417 /    3505 words  Why_saved_data_remains_unreachable.m4a
+ 0.9822     8058 /    8157 words  Why_Deliberate_Friction_Stops_Algorithmic_Capture.m4a
+ 0.9824     8787 /    8754 words  The_Physics_of_the_Clip_Economy.m4a
+ 0.9832     8117 /    8157 words  Time_as_the_shadow_of_missing_information.m4a
+ 0.9836     4751 /    4684 words  Society_is_communication_not_people.m4a
+
+Written: /home/bonobo/audio-inventory/analysis/transcript-format-comparison.tsv
