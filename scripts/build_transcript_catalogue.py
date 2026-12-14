@@ -10,7 +10,7 @@ def read_tsv(name):
 
 originals = read_tsv("combined-chronological.tsv")
 matches = read_tsv("derivative-matches.tsv")
-local = read_tsv("memex-transcripts.tsv")
+local = read_tsv("memex-transcripts.tsv") + read_tsv("volsorium-transcripts.tsv")
 
 original_index = {
     (r["host"], r["filename"]): r

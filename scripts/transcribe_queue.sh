@@ -3,6 +3,7 @@ set -euo pipefail
 
 queue="${1:-queues/memex-whisper.txt}"
 out="${2:-$HOME/audio-transcription/memex}"
+source="${3:-$HOME}"
 
 mkdir -p "$out"
 
@@ -25,12 +26,12 @@ while IFS= read -r file; do
         continue
     fi
 
-    if [[ ! -f "$HOME/$file" ]]; then
+    if [[ ! -f "$source/$file" ]]; then
         echo "Missing original: $file" >&2
         exit 1
     fi
 
-    files+=("$HOME/$file")
+    files+=("$source/$file")
     echo "Queued: $file"
 
 done < "$queue"
