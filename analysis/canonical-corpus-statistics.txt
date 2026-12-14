@@ -1,0 +1,24 @@
+Primary recordings: 748
+Canonical transcripts: 748
+Manual overrides: 11
+Total words: 5,876,344
+Total audio hours: 561.08
+
+Selection status:
+  high-cross-format-agreement: 685
+  manual-selection: 11
+  minor-textual-variation: 5
+  near-identical-textual-variants: 23
+  uncorroborated: 24
+
+Excluded candidate associations:
+  empty-transcript: 2
+  research-monograph: 3
+
+Canonical inventory:
+/home/bonobo/audio-inventory/inventories/canonical-transcripts.tsv
+
+Analytical corpus:
+/home/bonobo/audio-inventory/corpus/text
+
+Recordings requiring review: 24

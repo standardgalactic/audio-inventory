@@ -1,0 +1,36 @@
+0.9931  2 variants  near-identical                    Complexity_Does_Not_Require_Intelligence.m4a
+0.9868  4 variants  minor-variation                   Computation_Is_Merge_and_Collapse.m4a
+0.9980  2 variants  near-identical                    Cómo_el_diseño_parásito_sabotea_tu_mente.m4a
+0.9998  2 variants  near-identical                    El_mundo_no_colapsa_se_está_actualizando.m4a
+0.9946  2 variants  near-identical                    Escaping_the_Digital_Gravity_Well.m4a
+0.9864  3 variants  minor-variation                   Forking_Time_to_Escape_the_Hostile_Interface.m4a
+0.9925  2 variants  near-identical                    How_Tech_Flattens_the_Geometry_of_Thought.m4a
+0.9949  3 variants  near-identical                    Identity_as_a_Trajectory_of_Constraints.m4a
+0.9878  3 variants  minor-variation                   Internet_colapsa_bajo_su_propia_gravedad.m4a
+0.9997  2 variants  near-identical                    Is_the_Universe_a_Shape_or_Ledger.m4a
+0.9901  2 variants  near-identical                    Meaning_Is_Constraint_Not_Description.m4a
+0.9999  2 variants  near-identical                    Memory_is_a_Wave_Not_a_Vault.m4a
+0.9980  2 variants  near-identical                    Razonamiento_como_molécula_geodésica.m4a
+0.9874  3 variants  minor-variation                   Replacing_The_Big_Bang_With_Scalar_Irruption.m4a
+0.9990  2 variants  near-identical                    Ser_complejo_no_requiere_ser_inteligente.m4a
+0.9998  2 variants  near-identical                    Spacetime_is_a_mathematical_hallucination.m4a
+0.9926  2 variants  near-identical                    Text_as_Substrate.m4a
+0.9367  2 variants  substantial-variation             The_End_of_the_Video_Recording.m4a
+0.9999  2 variants  near-identical                    The_Geometry_of_Meaning.m4a
+0.9938  2 variants  near-identical                    The_Mathematical_Inevitability_of_Hollow_Virality.m4a
+0.9921  2 variants  near-identical                    The_Physics_of_Thought.m4a
+0.9999  2 variants  near-identical                    The_brain_treats_negation_as_spatial_geometry.m4a
+0.9972  3 variants  near-identical                    When_Humans_Become_Friction.m4a
+0.9970  2 variants  near-identical                    Why_Hallucination_Is_a_Geometry_Problem.m4a
+0.9999  2 variants  near-identical                    Why_Machines_Turn_Us_Into_Narcissists.m4a
+0.9999  2 variants  near-identical                    Why_Perfect_Memory_Is_A_Dangerous_Liability.m4a
+0.9801  2 variants  minor-variation                   Why_truth_cannot_survive_the_feed.m4a
+0.9902  2 variants  near-identical                    Worldhood_and_the_Architecture_of_Irreversible_Constraint.m4a
+0.9968  2 variants  near-identical                    Your_identity_is_a_dynamic_shape.m4a
+
+SUMMARY
+Recordings examined: 29
+Pairwise comparisons: 44
+minor-variation: 5
+near-identical: 23
+substantial-variation: 1
