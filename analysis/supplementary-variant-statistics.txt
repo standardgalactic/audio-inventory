@@ -1,0 +1,68 @@
+Loading supplementary lexical variants...
+Loaded lexical variants: 260
+Unavailable blobs: 0
+Normalization discrepancies: 1
+NORMALIZATION: bio-relacional.txt
+
+Exact lexical equivalences across titles:
+  anewwaveofintelligence | buildingadigitalorganismthemarinealgorithmandwavebasedmemory
+Exact cross-title groups: 1
+
+Screening 33,670 document pairs...
+Screened 5,000/33,670
+Screened 10,000/33,670
+Screened 15,000/33,670
+Screened 20,000/33,670
+Screened 25,000/33,670
+Screened 30,000/33,670
+
+SUPPLEMENTARY VARIANT STATISTICS
+========================================================================
+Distinct lexical variants: 260
+Pairs screened: 33670
+Full sequence comparisons: 89
+Unavailable blobs: 0
+Normalization discrepancies: 1
+   69  near-identical-transcript
+    8  possible-partial-transcript
+    4  minor-transcription-variation
+    4  same-title-review
+    3  probable-common-recording
+    1  related-content
+
+CROSS-TITLE RECORDING CANDIDATES
+========================================================================
+0.998271  Why-AI-Hallucinates-and-Apps-Hide-Files.txt  <=>  Why_AI_Hallucinates_and_Apps_Hide_Files-large.txt
+0.997660  Why_AI_Hallucinates_and_Apps_Hide_Files-large.txt  <=>  Why_AI_Hallucinates_and_Apps_Hide_Files.txt
+0.995969  How_AI_models_deduce_physical_laws.old.old.txt  <=>  How_AI_models_deduce_physical_laws.txt
+0.994734  How_AI_models_deduce_physical_laws.old.old.txt  <=>  How_AI_models_deduce_physical_laws.old.txt
+0.994713  Why_AI_Hallucinates_and_Apps_Hide_Files-large.txt  <=>  Why-AI-Hallucinates-and-Apps-Hide-Files.txt
+0.994544  The_mathematical_certainty_of_AI_hallucinations_large.txt  <=>  The_mathematical_certainty_of_AI_hallucinations.txt
+0.994181  How_AI_models_deduce_physical_laws.txt  <=>  How_AI_models_deduce_physical_laws.old.txt
+0.992437  The_mathematical_certainty_of_AI_hallucinations_large.txt  <=>  The-mathematical-certainty-of-AI-hallucinations.txt
+0.991869  Old_Cosmic_Connections__Unifying_Galaxies,_Brains,_AI,_and_Ancient_.txt  <=>  Cosmic_Connections__Unifying_Galaxies,_Brains,_AI,_and_Ancient_.txt
+0.991857  How-AI-models-deduce-physical-laws.txt  <=>  How_AI_models_deduce_physical_laws.old.txt
+0.990752  The_mathematical_certainty_of_AI_hallucinations_large.txt  <=>  The-mathematical-certainty-of-AI-hallucinations.txt
+0.990614  How_AI_models_deduce_physical_laws.old.old.txt  <=>  How-AI-models-deduce-physical-laws.txt
+0.990405  The_Paradox_of_Precaution__How_Entropic_Intelligence_Unifies_AG.txt  <=>  The Paradox of Precaution - audio overview.txt
+0.989702  Thermodynamics_of_Thought__Unpacking_the_RSVP_Framework,_the_Pi.txt  <=>  Thermodynamics_of_Thought__Unpacking_the_RSVP_Framework.txt
+0.983838  Old_Cosmic_Connections__Unifying_Galaxies,_Brains,_AI,_and_Ancient_.txt  <=>  Cosmic_Connections__Unifying_Galaxies,_Brains,_AI,_and_Ancient_.txt
+
+SAME-TITLE VARIANTS REQUIRING REVIEW
+========================================================================
+0.942238  containment=0.876033  284/270 words  Bot Parade.srt  <=>  Bot Parade.txt
+0.911153  containment=0.884298  270/259 words  Bot Parade.txt  <=>  Bot Parade.vtt
+0.906077  containment=0.878788  284/259 words  Bot Parade.srt  <=>  Bot Parade.vtt
+0.870826  containment=0.976522  5463/7024 words  The-mathematics-of-hollow-AI-writing.txt  <=>  The-mathematics-of-hollow-AI-writing.txt
+0.870017  containment=0.971178  5493/7024 words  The-mathematics-of-hollow-AI-writing.txt  <=>  The-mathematics-of-hollow-AI-writing.txt
+0.866598  containment=0.973404  7078/5463 words  The_mathematics_of_hollow_AI_writing.txt  <=>  The-mathematics-of-hollow-AI-writing.txt
+0.865007  containment=0.968077  7078/5493 words  The_mathematics_of_hollow_AI_writing.txt  <=>  The-mathematics-of-hollow-AI-writing.txt
+0.752002  containment=0.933880  5381/8728 words  Why-data-centers-must-mimic-trees.txt  <=>  Why-data-centers-must-mimic-trees.txt
+0.751825  containment=0.932390  5381/8726 words  Why-data-centers-must-mimic-trees.txt  <=>  Why_data_centers_must_mimic_trees.txt
+0.711942  containment=0.961243  9814/5485 words  Why_AI_servers_fail_in_space.txt  <=>  Why_AI_servers_fail_in_space.txt
+0.619048  containment=0.308855  467/583 words  Exegesis-Textualis.txt  <=>  Exegesis Textualis.txt
+0.123119  containment=0.058140  366/2558 words  مجرة الفوضى.txt  <=>  مجرة الفوضى.txt
+0.030224  containment=0.003432  4404/7441 words  The Myth of Dual Cognition.txt  <=>  The_Myth_of_Dual_Cognition.txt
+0.027507  containment=0.003432  7375/4404 words  The_Myth_of_Dual_Cognition.txt  <=>  The Myth of Dual Cognition.txt
+
+Output: analysis/supplementary-variant-comparison.tsv

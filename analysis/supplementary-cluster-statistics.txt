@@ -1,0 +1,92 @@
+SUPPLEMENTARY CLUSTER STATISTICS
+========================================================================
+Input lexical variants: 260
+Input transcript associations: 490
+Similarity threshold: 0.95
+Accepted merges: 57
+Blocked merges: 0
+Provisional clusters: 203
+Collapsed lexical variants: 57
+
+CLUSTER SIZE DISTRIBUTION
+  1 variants:  159 clusters
+  2 variants:   34 clusters
+  3 variants:    7 clusters
+  4 variants:    3 clusters
+
+PRESENTATION DISTRIBUTION
+ 103  conversational-overview
+  36  educational-lecture
+  18  song
+   5  archived-ai-exchange
+   4  essay-reproduction
+   4  video-explainer
+   4  probable-video-explainer
+   3  external-talk
+   3  probable-video-explainer|video-explainer
+   3  ai-retrospective-commentary
+   2  book-reproduction
+   2  spoken-monologue
+   2  third-party-podcast
+   2  philosophical-verse
+   2  song-adaptation
+   1  synthetic-literary-narration
+   1  conversational-debate
+   1  essay-draft-narration
+   1  expository-prose
+   1  interactive-ai-experiment
+   1  third-party-audiobook
+   1  literary-reconstruction
+   1  dramatic-dialogue
+   1  synthetic-self-narration
+   1  ai-transliteration-interaction
+
+MULTI-VARIANT CLUSTERS
+ 2 variants  0.999713  Unifying_Reality__From_AI_Minds_to_the_Sun_s_Core_with_RSVP.srt
+ 3 variants  0.996455  Unusual Ideas & Enigmatic Collaborations.srt
+ 2 variants  0.999685  The_Broken_Math_of_Carbon_Offsets.txt
+ 2 variants  0.998926  The_Universe_Is_Just_Relaxing.txt
+ 3 variants  0.990382  From_AI_Debugging_to_Cosmic_Law__How_Federated_Learning_and_Att.txt
+ 4 variants  0.990401  How_AI_models_deduce_physical_laws.txt
+ 2 variants  0.994041  Why-data-centers-must-mimic-trees.txt
+ 2 variants  0.999884  Why_carbon_markets_are_a_mathematical_fiction.txt
+ 2 variants  0.992463  Unpacking_RSVP__How_a_Unified_Field_Theory_Links_Gravity,_Econo.txt
+ 4 variants  0.990752  The-mathematical-certainty-of-AI-hallucinations.txt
+ 2 variants  0.999618  Beyond_Catharsis__How_Universal_Incompleteness_Shapes_Emotion,_Logic,_and_the_Cosmos.txt
+ 2 variants  0.999734  Why_your_smart_speaker_is_legally_deaf.txt
+ 2 variants  0.992036  The_Myth_of_Dual_Cognition.txt
+ 2 variants  0.999580  The_Geometry_of_Human_Intuition.txt
+ 2 variants  0.993760  The_mathematics_of_hollow_AI_writing.txt
+ 2 variants  0.998983  Space_is_the_residue_of_persistent_structure.txt
+ 3 variants  0.983838  Cosmic_Connections__Unifying_Galaxies,_Brains,_AI,_and_Ancient_.txt
+ 2 variants  0.990405  The Paradox of Precaution - audio overview.txt
+ 2 variants  0.999694  The_Deep_Logic_of_Incompleteness__From_Cosmic_Voids_to_Human_Emotion_with_RSVP.txt
+ 2 variants  0.992230  Why_gig_platforms_profit_from_your_failure.txt
+ 3 variants  0.961761  Why_Social_Media_Is_Ugly_on_Purpose.txt
+ 2 variants  0.995900  Why_Chess_Is_Easier_Than_Laundry.txt
+ 2 variants  0.989682  The_Aztec_Architecture_of_Sustainable_Violence.txt
+ 2 variants  0.990754  Laplace meets Godel： How Self reference Foils Prediction.txt
+ 2 variants  0.997262  The-mathematics-of-hollow-AI-writing.txt
+ 3 variants  0.993396  Why-your-digital-clone-is-not-you.txt
+ 4 variants  0.994713  Why-AI-Hallucinates-and-Apps-Hide-Files.txt
+ 2 variants  0.989702  Thermodynamics_of_Thought__Unpacking_the_RSVP_Framework,_the_Pi.txt
+ 2 variants  0.999270  The_Universe_s_Secret_Language__How_Incompleteness_Fuels_Order_and_Cosmic_Coherence.txt
+ 2 variants  0.993555  Entropy_ The Engine of Structure and Time.srt
+ 2 variants  0.999485  Three-Tier Dynamics for Controlled AI Takeoff.txt
+ 2 variants  0.999738  Rarely Needed Protocols_ Myth, Technology, and Moral Choice.txt
+ 2 variants  0.994679  Entropy Flux Metrics.vtt
+ 3 variants  0.979348  Fixing_AI_Hallucinations_with_TARTAN.txt
+ 2 variants  0.994357  Defending_human_reasoning_against_synthetic_fluency.txt
+ 2 variants  0.992556  Playcosm_ Unified Play and Prefigurative Simulations.vtt
+ 3 variants  0.994181  Reverse_Dominance_and_Federated_AI__How_Systems_Fight_Entropy_f.txt
+ 2 variants  0.982560  La_ingeniería_de_la_violencia_mexica.txt
+ 2 variants  0.992000  Nuestra_vara_de_la_dificultad_está_chueca.txt
+ 2 variants  0.995370  Thermodynamic_Geography_and_Recursive_Futarchy__Governing_Socie.txt
+ 2 variants  0.989554  La_ilusión_del_pensamiento_dual.txt
+ 2 variants  0.999412  The Song That Doesn't End.txt
+ 2 variants  0.964380  التكنولوجيا_لا_تلغي_الصعوبة_بل_تعيد_توزيعها.txt
+ 2 variants  0.999124  El Meta-Marco Flyxion_ Unificando Física, Cognición e IA a través de RSVP_2025_08_05.txt
+
+CONVERSATIONAL OVERVIEW CLUSTERS
+Provisional overview/debate clusters: 104
+Representative words: 660164

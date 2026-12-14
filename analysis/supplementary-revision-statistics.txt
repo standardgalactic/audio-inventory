@@ -1,0 +1,77 @@
+SUPPLEMENTARY TRANSCRIPTION REVISION ANALYSIS
+========================================================================
+Clusters: 203
+Variant pairs analysed: 73
+Normalization discrepancies: 1
+NORMALIZATION: bio-relacional.txt
+
+REVISION CLASSIFICATION
+  36  distributed-transcript-variation
+  15  minor-lexical-revision
+  10  isolated-lexical-corrections
+   6  probable-model-variation
+   6  substantial-local-revision
+
+AGGREGATE EDIT OPERATIONS
+edit_blocks                  2031
+isolated_substitutions       970
+replaced_words_a             1724
+replaced_words_b             2028
+inserted_words               1325
+deleted_words                829
+terminal_edit_words          826
+
+MOST FREQUENT SINGLE-WORD SUBSTITUTIONS
+  33  1 <=> one
+  29  2 <=> two
+  23  a <=> the
+  20  flickshent <=> flyxion
+  19  ok <=> okay
+  18  10 <=> ten
+  17  and <=> in
+  14  fliction <=> flyxion
+  11  the <=> this
+  11  are <=> re
+  10  friedman <=> friedmann
+   9  3 <=> three
+   9  is <=> s
+   9  it <=> that
+   8  5 <=> five
+   8  an <=> in
+   8  affliction <=> flyxion
+   8  descent <=> dissent
+   7  ex <=> x
+   6  stars <=> starz
+   6  arrow <=> euro
+   6  scadacsec <=> scadaxsec
+   6  medpalm <=> medpolm
+   6  an <=> and
+   6  medpolm <=> medpolym
+   6  state <=> steet
+   5  flyxion <=> infliction
+   5  4 <=> four
+   5  are <=> were
+   5  in <=> on
+   4  toeplitz <=> toplitz
+   4  id <=> iid
+   4  well <=> while
+   4  d <=> g
+   4  addition <=> edition
+   4  sauce <=> sos
+   4  establish <=> established
+   4  what <=> with
+   4  parameterized <=> parametrized
+   4  0 <=> zero
+   4  galerkin <=> gallerkin
+   4  but <=> well
+   4  flying <=> flyxion
+   4  receive <=> received
+   4  tears <=> tiers
+   4  a <=> of
+   4  realevation <=> realization
+   4  hoc <=> talk
+   4  assume <=> assumed
+   4  ixlel <=> ixlil
+
+Output: analysis/supplementary-revision-comparison.tsv
+Examples: analysis/supplementary-revision-examples.txt
