@@ -1,16 +1,16 @@
-Original recordings: 749
-Transcript associations: 2438
-Available associations: 2438
+Original recordings: 748
+Transcript associations: 2436
+Available associations: 2436
 Unavailable associations: 0
-Recordings with available transcripts: 738
+Recordings with available transcripts: 737
 
 Associations by provenance:
   github: 2414
   local-recovery: 14
-  new-transcription: 10
+  new-transcription: 8
 
 Coverage by host:
-  memex: 313/313 (100.00%)
+  memex: 312/312 (100.00%)
   volsorium: 425/436 (97.48%)
 
 Recordings without available transcripts:

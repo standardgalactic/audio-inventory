@@ -1,4 +1,4 @@
-Original recordings:        749
+Original recordings:        748
 Candidate derivative links: 3276
 Matched recordings:         727
 Audio matches:              721
@@ -6,6 +6,6 @@ VTT matches:                671
 TXT matches:                727
 SRT matches:                203
 Any transcript match:       727
-No transcript match:        22
-Completely unmatched:       22
+No transcript match:        21
+Completely unmatched:       21
 Multiple repositories:      494
