@@ -1,8 +1,16 @@
+
+# Local caches and working data
+*.flac
 *.m4a
 *.mp3
-*.wav
-*.flac
 *.ogg
 *.opus
-__pycache__/
+*.wav
 .venv/
+/blobs/
+__pycache__/
+analysis/*-local-recovery.txt
+analysis/github-scan.log
+blobs/
+cache/
+inventories/source-repos.txt
