@@ -26,3 +26,7 @@ inventories/source-repos.txt
 
 /analysis/supplementary-revision-examples.txt
 /analysis/partial-transcript-inspection.txt
+
+# Temporary diagnostics and transcript excerpts
+/screenshot.txt
+/analysis/txt-only-inspection.txt
