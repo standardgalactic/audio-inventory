@@ -1,0 +1,13 @@
+SUPPLEMENTARY CHRONOLOGY SURVEY
+
+Recording families: 102
+
+audio-publication-available: 99
+plain-text-publication-only: 1
+timed-transcript-available: 2
+
+Audio publication associations: 141
+Timed transcript publication associations: 146
+Plain-text publication associations: 145
+
+Output: inventories/supplementary-chronology-survey.tsv

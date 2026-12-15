@@ -1,0 +1,36 @@
+SUPPLEMENTARY DURATION SUMMARY
+
+closely-consistent: 49
+moderate-duration-variation: 3
+no-timed-evidence: 22
+single-timed-source: 27
+substantial-duration-variation: 1
+
+SUBSTANTIAL DURATION VARIATIONS
+Fixing_AI_Hallucinations_with_TARTAN.txt	1180.090	1424.900	1.207450
+
+FAMILIES WITHOUT TIMED EVIDENCE
+How_synthetic_media_hacks_human_memory.txt
+Why_AI_servers_fail_in_space.txt
+Why_AI_code_and_essays_fail.txt
+Why_AI_Fragility_Is_Geometrically_Inevitable.txt
+How_AI_models_deduce_physical_laws.txt
+The_neurobiology_of_Lacanian_psychoanalysis.txt
+How_AI_ignores_your_input_to_guess.txt
+Why-data-centers-must-mimic-trees.txt
+Perception_as_physical_constraint_closure.txt
+Fixed-Point_Causality__The_Universal_Grammar_Unifying_Spacetime.txt
+Why_AI_filters_and_the_universe_fail.txt
+The_Geometry_of_Nested_Mental_Bubbles.txt
+The_mathematics_of_hollow_AI_writing.txt
+Entropy_and_Agency.txt
+Context_Sequence_Drives_Massive_AI_Gains.txt
+Why_GitHub_Careers_Only_Last_Ten_Years.txt
+Identity_Is_A_Low_Entropy_History.txt
+hierarchical-swarm-piloting.txt
+RSVP_ A Universal Semantic Physics Engine.txt
+Architectural Layers of Reality.txt
+Cómo_la_IA_contamina_tus_recuerdos.txt
+El_diseño_feo_de_tu_feed_es_intencional.txt
+
+Output: inventories/supplementary-duration-summary.tsv

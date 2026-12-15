@@ -1,0 +1,36 @@
+SUPPLEMENTARY HISTORY TARGETS
+
+Recording families: 102
+Families represented: 102
+Publication associations: 442
+Distinct historical target blobs: 431
+Repositories: 23
+
+PUBLICATION ASSOCIATIONS BY REPOSITORY
+standardgalactic/guardrails: 138
+standardgalactic/kitbash: 63
+standardgalactic/alphabet: 44
+standardgalactic/audio-explorer: 28
+standardgalactic/memnet: 24
+standardgalactic/playfloor: 24
+standardgalactic/antivenom: 23
+standardgalactic/paracosm: 20
+standardgalactic/TARTAN: 16
+standardgalactic/HYDRA: 9
+standardgalactic/computation: 9
+standardgalactic/supercube: 6
+standardgalactic/earth-mode: 5
+standardgalactic/library: 5
+standardgalactic/abraxas: 4
+standardgalactic/human: 4
+standardgalactic/mind-uploading: 4
+standardgalactic/cosmology: 3
+standardgalactic/epistemology: 3
+standardgalactic/photonics: 3
+standardgalactic/userland: 3
+standardgalactic/arcanum: 2
+standardgalactic/spherepop: 2
+
+UNREPRESENTED FAMILIES
+
+Output: inventories/supplementary-history-targets.tsv

@@ -1,0 +1,51 @@
+INTEGRATED SUPPLEMENTARY DURATIONS
+
+published-audio-median: 22 families, 14.71 hours
+timed-transcript-median: 79 families, 49.02 hours
+unavailable: 1 families, 0.00 hours
+
+Supplementary duration: 63.73 hours
+Combined duration: 624.81 hours
+
+UNRESOLVED DURATIONS
+hierarchical-swarm-piloting.txt
+
+AUDIO VARIANT REVIEW
+Fixing_AI_Hallucinations_with_TARTAN.txt	1180.584000	1395.382857
+
+TARTAN DURATION EVIDENCE
+cluster_id: eb885b79ace27ea9741646f6
+representative_filename: From_Cosmic_Cycles_to_AI_Cognition__Unpacking_the_RSVP-TARTAN-HYDRA_Unification_Theory.txt
+representative_words: 8737
+timed_minimum_seconds: 3145.500
+timed_median_seconds: 3145.500
+timed_maximum_seconds: 3145.500
+distinct_audio_objects: 0
+representative_duration_seconds: 3145.500000
+duration_source: timed-transcript-median
+duration_status: closely-consistent
+cluster_id: 5d0bb0b0d341a9079cb19b1e
+representative_filename: Fixing_AI_Hallucinations_with_TARTAN.txt
+representative_words: 3514
+timed_minimum_seconds: 1180.090
+timed_median_seconds: 1302.495
+timed_maximum_seconds: 1424.900
+distinct_audio_objects: 2
+audio_minimum_seconds: 1180.584000
+audio_median_seconds: 1287.983429
+audio_maximum_seconds: 1395.382857
+representative_duration_seconds: 1287.983429
+duration_source: published-audio-median
+duration_status: multiple-audio-variants-review
+cluster_id: 8a9ac909c28516286c3a988d
+representative_filename: Decoding_Reality__How_RSVP,_TARTAN,_and_HYDRA_are_Forging_a_New_Physics_of_AI_and_the_Cosmos.txt
+representative_words: 3454
+timed_minimum_seconds: 1219.520
+timed_median_seconds: 1219.520
+timed_maximum_seconds: 1219.520
+distinct_audio_objects: 0
+representative_duration_seconds: 1219.520000
+duration_source: timed-transcript-median
+duration_status: closely-consistent
+
+Output: inventories/supplementary-integrated-durations.tsv

@@ -1,0 +1,9 @@
+SUPPLEMENTARY DURATION EVIDENCE
+
+Timed publication associations: 146
+Distinct timed transcript blobs: 142
+Families with duration evidence: 80
+Families without duration evidence: 22
+timed-transcript-endpoint: 146
+
+Output: inventories/supplementary-duration-evidence.tsv
