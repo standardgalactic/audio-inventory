@@ -1,0 +1,12 @@
+# Regenerable embedding cache
+representations/embedding-cache/
+
+# Individual recording checkpoints
+representations/**/completed/
+
+# Preliminary pilot representations
+representations/**/pilot-*/
+
+# Python interpreter artefacts
+__pycache__/
+*.pyc
