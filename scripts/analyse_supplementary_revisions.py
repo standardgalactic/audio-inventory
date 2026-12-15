@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import csv
+from transcript_normalization import read_words
 import re
 import html
 import hashlib
@@ -28,51 +29,8 @@ def write_tsv(path, fields, rows):
         writer.writerows(rows)
 
 
-def extract_words(raw, extension):
-    if extension.lower().lstrip(".") in {"srt", "vtt"}:
-        parts = []
-
-        for block in re.split(r"\n\s*\n", raw):
-            lines = block.splitlines()
-
-            for i, line in enumerate(lines):
-                if "-->" in line:
-                    parts.extend(lines[i + 1:])
-                    break
-
-        raw = " ".join(parts)
-        raw = html.unescape(re.sub(r"<[^>]+>", "", raw))
-
-    else:
-        raw = re.sub(
-            r"\A---\s*\n.*?\n---\s*\n",
-            "",
-            raw,
-            flags=re.S,
-        )
-
-        raw = raw.replace("{% raw %}", "")
-        raw = raw.replace("{% endraw %}", "")
-
-    raw = unicodedata.normalize("NFKC", raw).casefold()
-
-    return re.findall(r"\b\w+\b", raw)
 
 
-def load_words(row):
-    sha = row["content_hash"]
-    path = Path("blobs") / sha[:2] / sha
-
-    data = path.read_bytes()
-
-    for encoding in ("utf-8-sig", "cp1252", "latin-1"):
-        try:
-            raw = data.decode(encoding)
-            break
-        except UnicodeDecodeError:
-            continue
-
-    return extract_words(raw, row["extension"])
 
 
 def filename_evidence(filename):
@@ -116,7 +74,9 @@ for lexical, rows in variants.items():
     )
 
     r = rows[0]
-    words = load_words(r)
+    sha = r["content_hash"]
+    path = Path("blobs") / sha[:2] / sha
+    words = read_words(path, r["extension"])
 
     calculated = hashlib.sha256(
         " ".join(words).encode("utf-8")

@@ -1,8 +1,7 @@
 Loading supplementary lexical variants...
 Loaded lexical variants: 260
 Unavailable blobs: 0
-Normalization discrepancies: 1
-NORMALIZATION: bio-relacional.txt
+Normalization discrepancies: 0
 
 Exact lexical equivalences across titles:
   anewwaveofintelligence | buildingadigitalorganismthemarinealgorithmandwavebasedmemory
@@ -22,7 +21,7 @@ Distinct lexical variants: 260
 Pairs screened: 33670
 Full sequence comparisons: 89
 Unavailable blobs: 0
-Normalization discrepancies: 1
+Normalization discrepancies: 0
    69  near-identical-transcript
     8  possible-partial-transcript
     4  minor-transcription-variation

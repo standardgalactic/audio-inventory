@@ -2,8 +2,7 @@ SUPPLEMENTARY TRANSCRIPTION REVISION ANALYSIS
 ========================================================================
 Clusters: 203
 Variant pairs analysed: 73
-Normalization discrepancies: 1
-NORMALIZATION: bio-relacional.txt
+Normalization discrepancies: 0
 
 REVISION CLASSIFICATION
   36  distributed-transcript-variation
