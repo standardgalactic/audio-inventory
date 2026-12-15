@@ -1,0 +1,1642 @@
+{
+  "method": "tfidf-nmf",
+  "topic_count": 24,
+  "recording_count": 839,
+  "feature_count": 60000,
+  "iterations": 218,
+  "reconstruction_error": 26.079050064086914,
+  "topics": [
+    {
+      "topic": 0,
+      "dominant_recordings": 55,
+      "terms": [
+        "psychological",
+        "social",
+        "moral",
+        "narrative",
+        "person",
+        "people",
+        "evidence",
+        "emotional",
+        "audience",
+        "media",
+        "political",
+        "institutional",
+        "public",
+        "society",
+        "feel",
+        "truth",
+        "argument",
+        "feeling",
+        "authority",
+        "life"
+      ],
+      "representatives": [
+        {
+          "recording_id": "1e73c53efeed701755197154",
+          "title": "The_Math_Behind_Internet_Cancel_Culture",
+          "topic_weight": 0.6598799228668213
+        },
+        {
+          "recording_id": "113253884cc71edfee1c0079",
+          "title": "Empathy_Teaches_the_Torturer_Where_to_Press",
+          "topic_weight": 0.6494389176368713
+        },
+        {
+          "recording_id": "e0ddfae8c2f45011c4029e87",
+          "title": "Why_Fake_Authority_Looks_Real",
+          "topic_weight": 0.6350271701812744
+        },
+        {
+          "recording_id": "c39ddd358f81f1f48ed47db2",
+          "title": "Why_Absolute_Safety_Ends_Human_History",
+          "topic_weight": 0.5667504072189331
+        },
+        {
+          "recording_id": "1cb0bd81a8d236261ee73152",
+          "title": "Al-Biruni_and_the_cost_of_objective_truth",
+          "topic_weight": 0.5645243525505066
+        },
+        {
+          "recording_id": "3adce6bbd6b8d38796425fb2",
+          "title": "Why_Machines_Turn_Us_Into_Narcissists",
+          "topic_weight": 0.5246545076370239
+        },
+        {
+          "recording_id": "8f24d350766e7736a8b32505",
+          "title": "How_tech_giants_manufacture_your_credulity",
+          "topic_weight": 0.5028851628303528
+        },
+        {
+          "recording_id": "efd050dff8e383fda6c8594b",
+          "title": "When_Tools_Become_Obstacles",
+          "topic_weight": 0.4915612041950226
+        }
+      ]
+    },
+    {
+      "topic": 1,
+      "dominant_recordings": 38,
+      "terms": [
+        "que",
+        "la",
+        "el",
+        "es",
+        "una",
+        "en",
+        "para",
+        "se",
+        "por",
+        "como",
+        "las",
+        "del",
+        "lo",
+        "los",
+        "pero",
+        "si",
+        "más",
+        "esa",
+        "su",
+        "sí"
+      ],
+      "representatives": [
+        {
+          "recording_id": "2ea58331272b56feac1c411e",
+          "title": "La_mente_humana__¿ley_física_o_metáfora_termodinámica_",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "b9381fd117bac1ca5516ef83",
+          "title": "Razonamiento_como_molécula_geodésica",
+          "topic_weight": 0.9989415407180786
+        },
+        {
+          "recording_id": "ca2c64cb7a3ca382c2c37a92",
+          "title": "La_estabilidad_es_un_logro_dinámico",
+          "topic_weight": 0.998768150806427
+        },
+        {
+          "recording_id": "60f555f27415db649f99a984",
+          "title": "Nuestra_civilización_es_un_error_de_ingeniería",
+          "topic_weight": 0.99826580286026
+        },
+        {
+          "recording_id": "19c274c1a6271eea183919cd",
+          "title": "Nuestra_vara_de_la_dificultad_está_chueca",
+          "topic_weight": 0.9977315664291382
+        },
+        {
+          "recording_id": "ee6264d52cb7f6f0fe3725a1",
+          "title": "La_ingeniería_de_la_violencia_mexica",
+          "topic_weight": 0.9975046515464783
+        },
+        {
+          "recording_id": "343fc1f1a1db01149e677408",
+          "title": "El_presente_es_una_ilusión_óptica",
+          "topic_weight": 0.9974765777587891
+        },
+        {
+          "recording_id": "a7fdd671b2a50a7b84512995",
+          "title": "Cómo_el_diseño_parásito_sabotea_tu_mente",
+          "topic_weight": 0.9971761107444763
+        }
+      ]
+    },
+    {
+      "topic": 2,
+      "dominant_recordings": 13,
+      "terms": [
+        "manifold",
+        "tangent",
+        "gradient",
+        "tangent space",
+        "curvature",
+        "sgdm",
+        "semantic manifold",
+        "mgi",
+        "geometric",
+        "morse",
+        "semantic",
+        "magi",
+        "normal component",
+        "normal space",
+        "rsvp",
+        "spectral",
+        "stability",
+        "prediction",
+        "stratum",
+        "variational"
+      ],
+      "representatives": [
+        {
+          "recording_id": "447a8391f7bda0e64a381ba8",
+          "title": "01_Universal_Laws_Govern_Motivation_Knowledge_Consciousness",
+          "topic_weight": 0.9995869398117065
+        },
+        {
+          "recording_id": "5f5f96b2cc4b5107d7367fde",
+          "title": "Agency_Requires_Field_Theory_or_Geometry",
+          "topic_weight": 0.9902949333190918
+        },
+        {
+          "recording_id": "fcc5b50b68f50a18f64de621",
+          "title": "Matter_Math_Mind_Same_Statistical_Laws",
+          "topic_weight": 0.940263032913208
+        },
+        {
+          "recording_id": "62cfcb3a21abd77c7fff92ec",
+          "title": "03_SGDM_Is_MAGI_s_Geometry-Free_Limit",
+          "topic_weight": 0.9072815179824829
+        },
+        {
+          "recording_id": "c583f1d534831b8de53fac5e",
+          "title": "02_Deep_Learning_Needs_Geometric_Structure_Not_Noise",
+          "topic_weight": 0.9039283990859985
+        },
+        {
+          "recording_id": "16a4cfc8e67d6b09f0b135f8",
+          "title": "Agency_is_Transient_Geometric_Collapse",
+          "topic_weight": 0.592233419418335
+        },
+        {
+          "recording_id": "07f672198d0eba129736f561",
+          "title": "Unifying_Physics_Geometry_Identity_Free_Energy",
+          "topic_weight": 0.5659719705581665
+        },
+        {
+          "recording_id": "1ee40c3d14d3e12582f96e58",
+          "title": "Invariant_Alignment",
+          "topic_weight": 0.4352276623249054
+        }
+      ]
+    },
+    {
+      "topic": 3,
+      "dominant_recordings": 8,
+      "terms": [
+        "في",
+        "اللي",
+        "من",
+        "هو",
+        "على",
+        "مش",
+        "هي",
+        "كل",
+        "أو",
+        "ما",
+        "ده",
+        "يعني",
+        "دي",
+        "جدا",
+        "إن",
+        "عن",
+        "ممكن",
+        "مجرد",
+        "لا",
+        "لو"
+      ],
+      "representatives": [
+        {
+          "recording_id": "ea6318be4c9806f647916320",
+          "title": "الهوية_الرقمية_مرساة_المعنى_المفقود",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "8e9fd07029b628c6cfda4612",
+          "title": "لماذا_يستقر_اللهب_وينهار_الحجر",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "0302f37345e32d7b5fd019a4",
+          "title": "ميكانيكا_اللغة_بين_العمق_زيرو_وواحد",
+          "topic_weight": 0.9998738765716553
+        },
+        {
+          "recording_id": "3ee7e5811474c8d42a378734",
+          "title": "التكنولوجيا_لا_تلغي_الصعوبة_بل_تعيد_توزيعها",
+          "topic_weight": 0.9992873072624207
+        },
+        {
+          "recording_id": "952c462f7d96023f517c82c8",
+          "title": "توحيد_الفيزياء_والحياة_والوعي_في_نظرية_واحدة",
+          "topic_weight": 0.9974513649940491
+        },
+        {
+          "recording_id": "4913d22f089103f89644e0de",
+          "title": "اللاعودة_تحكم_كل_شيء_المعرفة_والذكاء_والجاذبية",
+          "topic_weight": 0.9968339800834656
+        },
+        {
+          "recording_id": "59b5aec77fdbc9745fd1f676",
+          "title": "نظرية_كل_شيء_الكون_وعي_الشركات_بالملأ",
+          "topic_weight": 0.9954349398612976
+        },
+        {
+          "recording_id": "d564ecab549c55b0301806a7",
+          "title": "نظرية_توحيد_الفيزياء_والإدراك_وإطار_RSVP",
+          "topic_weight": 0.994035005569458
+        }
+      ]
+    },
+    {
+      "topic": 4,
+      "dominant_recordings": 61,
+      "terms": [
+        "labor",
+        "platform",
+        "market",
+        "economic",
+        "money",
+        "economy",
+        "platforms",
+        "public",
+        "financial",
+        "pay",
+        "capital",
+        "price",
+        "workers",
+        "revenue",
+        "profit",
+        "costs",
+        "paid",
+        "people",
+        "society",
+        "company"
+      ],
+      "representatives": [
+        {
+          "recording_id": "83ac1bf1fec32bcf43d41770",
+          "title": "How_Algorithms_Unbundled_Work_From_Employment",
+          "topic_weight": 0.9140328168869019
+        },
+        {
+          "recording_id": "cdbcc26a9e976e450932935d",
+          "title": "How_Platforms_Profit_From_Your_Failure",
+          "topic_weight": 0.7662795782089233
+        },
+        {
+          "recording_id": "c950855bd821dab48f0c4723",
+          "title": "How_Algorithms_Auction_Your_Attention",
+          "topic_weight": 0.7257451415061951
+        },
+        {
+          "recording_id": "de167f3df6b54d269ee88794",
+          "title": "The_Price_of_Getting_Away",
+          "topic_weight": 0.7086507081985474
+        },
+        {
+          "recording_id": "04edf6e20b253ffb923e61fe",
+          "title": "How_Platforms_Turn_Creators_Into_Customers",
+          "topic_weight": 0.6993082761764526
+        },
+        {
+          "recording_id": "6ca49ba1da0ee3fb845d47f7",
+          "title": "Why_digital_platforms_mimic_war_economies",
+          "topic_weight": 0.678825855255127
+        },
+        {
+          "recording_id": "001f48ffcb719ca900618c4a",
+          "title": "Why_the_Best_Infrastructure_Is_Bad_for_Business",
+          "topic_weight": 0.6589159369468689
+        },
+        {
+          "recording_id": "60e71e1dbe1804465d9f1ea8",
+          "title": "Why_apps_get_worse_on_purpose",
+          "topic_weight": 0.6562403440475464
+        }
+      ]
+    },
+    {
+      "topic": 5,
+      "dominant_recordings": 49,
+      "terms": [
+        "cryptographic",
+        "database",
+        "ledger",
+        "hash",
+        "record",
+        "file",
+        "server",
+        "verification",
+        "git",
+        "commit",
+        "authority",
+        "immutable",
+        "evidence",
+        "security",
+        "provenance",
+        "verify",
+        "log",
+        "history",
+        "software",
+        "user"
+      ],
+      "representatives": [
+        {
+          "recording_id": "7604ddab576e42d4ceb0ca11",
+          "title": "The_Witness_Plane_and_the_handled_lie",
+          "topic_weight": 0.8210201859474182
+        },
+        {
+          "recording_id": "bbb541681b52b8bfe6bde223",
+          "title": "Why_5,000_AI_Agents_Break_Git",
+          "topic_weight": 0.7328080534934998
+        },
+        {
+          "recording_id": "389ae249bc51f36766d51e87",
+          "title": "The_Spherepop_Protocol_for_AI_Code_Maintenance",
+          "topic_weight": 0.7178802490234375
+        },
+        {
+          "recording_id": "944b761c6305ee4d567e26a5",
+          "title": "Digital_Integrity_Is_Not_Truth",
+          "topic_weight": 0.713498592376709
+        },
+        {
+          "recording_id": "fbcdf5bd02967795cf59f81f",
+          "title": "Software_Refusals_Define_Digital_Reality",
+          "topic_weight": 0.6789001822471619
+        },
+        {
+          "recording_id": "b92cf3987274e848f2c66303",
+          "title": "Why_tokens_destroy_the_value_of_work",
+          "topic_weight": 0.664029598236084
+        },
+        {
+          "recording_id": "86bbf09f1b4ee39d1c2f435a",
+          "title": "The_Hidden_Machinery_of_Trust",
+          "topic_weight": 0.6131941676139832
+        },
+        {
+          "recording_id": "85e027215b13011f18182034",
+          "title": "How_Memory_Compression_Breaks_AI_Safety_Rules",
+          "topic_weight": 0.6095247864723206
+        }
+      ]
+    },
+    {
+      "topic": 6,
+      "dominant_recordings": 9,
+      "terms": [
+        "complex numbers",
+        "real numbers",
+        "local tomography",
+        "real number",
+        "quaternions",
+        "imaginary",
+        "quantum mechanics",
+        "tomography",
+        "bistochastic",
+        "hermitian",
+        "mutually unbiased",
+        "quantum",
+        "amplitudes",
+        "entanglement",
+        "partial trace",
+        "unbiased",
+        "matrices",
+        "triangle",
+        "using real",
+        "tensor"
+      ],
+      "representatives": [
+        {
+          "recording_id": "fefa20c1cac35f30c348c4a1",
+          "title": "The_century-old_quantum_math_typo",
+          "topic_weight": 0.9999620318412781
+        },
+        {
+          "recording_id": "400af9e2d083dda233a51b17",
+          "title": "Is_quantum_entanglement_a_mathematical_illusion",
+          "topic_weight": 0.9996524453163147
+        },
+        {
+          "recording_id": "6079a76f4d4b08c530c26c22",
+          "title": "Why_Geometry_Demands_a_Quantum_Universe",
+          "topic_weight": 0.9979532957077026
+        },
+        {
+          "recording_id": "ba008da0213ee39eb3638e39",
+          "title": "Why_the_Universe_Rejects_Real_Numbers",
+          "topic_weight": 0.9885717034339905
+        },
+        {
+          "recording_id": "b0a9e9ea5e0aa4158caa9248",
+          "title": "Quantum_Mechanics_as_Compositional_Memory-detailed",
+          "topic_weight": 0.9678065776824951
+        },
+        {
+          "recording_id": "c7885b0989904ee73e51b7f6",
+          "title": "Quantum_mechanics_as_compositional_memory",
+          "topic_weight": 0.7709440588951111
+        },
+        {
+          "recording_id": "2fd8b6b114278702774f8fd4",
+          "title": "Quantum_mechanics_without_imaginary_numbers",
+          "topic_weight": 0.5037689208984375
+        },
+        {
+          "recording_id": "e82bb93c38ca7f80cf08f76d",
+          "title": "Amplitwist_Geometry_from_Circuits_to_Culture",
+          "topic_weight": 0.2804938554763794
+        }
+      ]
+    },
+    {
+      "topic": 7,
+      "dominant_recordings": 74,
+      "terms": [
+        "reachability",
+        "repair",
+        "distinctions",
+        "admissibility",
+        "noun",
+        "futures",
+        "trajectory",
+        "reachable",
+        "nouns",
+        "objects",
+        "universe",
+        "civilization",
+        "distinction",
+        "trajectories",
+        "biological",
+        "survival",
+        "river",
+        "memory",
+        "future",
+        "object"
+      ],
+      "representatives": [
+        {
+          "recording_id": "620d2e4bc7ec44f353bb9f8c",
+          "title": "How_Boundaries_Create_the_Objects_We_See",
+          "topic_weight": 0.9374006390571594
+        },
+        {
+          "recording_id": "bd61fb0cc48cefa4417d934f",
+          "title": "Solid_objects_are_a_biological_illusion",
+          "topic_weight": 0.846900999546051
+        },
+        {
+          "recording_id": "1c77eb317cdad9af60767bb6",
+          "title": "Why_objects_are_just_stable_boundaries",
+          "topic_weight": 0.8104724884033203
+        },
+        {
+          "recording_id": "ab62f8416517d12cffb3b95b",
+          "title": "Solid_objects_are_a_cognitive_illusion",
+          "topic_weight": 0.7586981654167175
+        },
+        {
+          "recording_id": "0e9d0d4d27bee1728d0ddb89",
+          "title": "Identity_Is_a_Trajectory_Not_a_State",
+          "topic_weight": 0.738383948802948
+        },
+        {
+          "recording_id": "023a7f06529c39ce83de9ae8",
+          "title": "Reality_is_a_trajectory_not_an_object",
+          "topic_weight": 0.7311019897460938
+        },
+        {
+          "recording_id": "f549137bc1be4b62ee9e8555",
+          "title": "Why_the_universe_is_made_of_verbs",
+          "topic_weight": 0.7308799624443054
+        },
+        {
+          "recording_id": "cd48e1f025996bd67aac3e99",
+          "title": "How_systems_survive_their_own_degradation",
+          "topic_weight": 0.717782735824585
+        }
+      ]
+    },
+    {
+      "topic": 8,
+      "dominant_recordings": 24,
+      "terms": [
+        "vim",
+        "command",
+        "cursor",
+        "editor",
+        "files",
+        "file",
+        "commands",
+        "unix",
+        "keystrokes",
+        "keyboard",
+        "typing",
+        "windows",
+        "interface",
+        "delete",
+        "document",
+        "type",
+        "insert mode",
+        "buffer",
+        "editing",
+        "user"
+      ],
+      "representatives": [
+        {
+          "recording_id": "9ff5f9a9726a4b91d22ef9c1",
+          "title": "The_Structural_Grammar_of_Vim",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "a704e5437e7851cf0cfb9ca3",
+          "title": "Why_Your_Keyboard_Is_an_Instrument",
+          "topic_weight": 0.8791078329086304
+        },
+        {
+          "recording_id": "d1c4e50495e46afc24ac1f95",
+          "title": "The_True_Cost_of_a_Keystroke",
+          "topic_weight": 0.8430796265602112
+        },
+        {
+          "recording_id": "2375a52bc852eda1e0177000",
+          "title": "Turning_Vim_into_a_3D_game",
+          "topic_weight": 0.8116270899772644
+        },
+        {
+          "recording_id": "30963d32896eb3f9935d604b",
+          "title": "How_Microsoft_s_vocabulary_built_a_corporate_moat",
+          "topic_weight": 0.7260814905166626
+        },
+        {
+          "recording_id": "d549f8a4b681ddc11fd94aa5",
+          "title": "How_antique_hardware_shaped_software_grammar",
+          "topic_weight": 0.7144101858139038
+        },
+        {
+          "recording_id": "88ab64dd8d98a6c94549a33a",
+          "title": "Unfreezing_digital_media_with_source_first_architecture",
+          "topic_weight": 0.63779217004776
+        },
+        {
+          "recording_id": "d335e2ee3f6b2fbfa875d709",
+          "title": "Stop_Being_Your_Computer_s_Middle_Manager",
+          "topic_weight": 0.5911579728126526
+        }
+      ]
+    },
+    {
+      "topic": 9,
+      "dominant_recordings": 30,
+      "terms": [
+        "thermal",
+        "heat",
+        "heating",
+        "cooling",
+        "data center",
+        "heater",
+        "xylomorphic",
+        "waste",
+        "temperature",
+        "hot",
+        "energy",
+        "waste heat",
+        "celsius",
+        "electricity",
+        "degrees celsius",
+        "liquid",
+        "water",
+        "thermal energy",
+        "warm",
+        "electrical"
+      ],
+      "representatives": [
+        {
+          "recording_id": "7b9260a21e09d872ae1dbff5",
+          "title": "Heating_homes_with_data_center_waste_heat",
+          "topic_weight": 0.9994516372680664
+        },
+        {
+          "recording_id": "82d4ae510e5749671ff23917",
+          "title": "Heating_Your_Home_With_Computation",
+          "topic_weight": 0.9985213875770569
+        },
+        {
+          "recording_id": "3c7e6ee1d6986582d0006815",
+          "title": "Cooling_Processors_With_Sliding_Solid_Metal",
+          "topic_weight": 0.9706180095672607
+        },
+        {
+          "recording_id": "1042455bbf3e8d9a01b416fd",
+          "title": "Why-data-centers-must-mimic-trees",
+          "topic_weight": 0.9543637633323669
+        },
+        {
+          "recording_id": "48779a8f7690d4e19eae1ede",
+          "title": "Why_Flat_Roofs_Are_Mathematically_Broken",
+          "topic_weight": 0.8504710793495178
+        },
+        {
+          "recording_id": "02570e2628c39da9e556a5f3",
+          "title": "Computing_with_Circulating_Fluid_Pods",
+          "topic_weight": 0.8111830353736877
+        },
+        {
+          "recording_id": "b3e53055e5d5bc1de7a4c6cb",
+          "title": "Why_AI_servers_fail_in_space",
+          "topic_weight": 0.7562928795814514
+        },
+        {
+          "recording_id": "8cd5e3f78cf178f998db3aad",
+          "title": "Buildings_that_think_with_wax_and_heat",
+          "topic_weight": 0.7387469410896301
+        }
+      ]
+    },
+    {
+      "topic": 10,
+      "dominant_recordings": 29,
+      "terms": [
+        "cosmic",
+        "galaxies",
+        "cosmology",
+        "big bang",
+        "bang",
+        "cosmological",
+        "redshift",
+        "galaxy",
+        "dark energy",
+        "gravity",
+        "quantum",
+        "expansion",
+        "universe",
+        "plenum",
+        "cosmos",
+        "particle",
+        "relativity",
+        "early universe",
+        "standard model",
+        "gravitational"
+      ],
+      "representatives": [
+        {
+          "recording_id": "5c407ddd29b3731699749ee2",
+          "title": "Scalar_Irruption_in_a_Static_Universe_-_Debate",
+          "topic_weight": 0.9878727793693542
+        },
+        {
+          "recording_id": "0a37739dfeae47bb5547240c",
+          "title": "Scalar_Irruption_in_a_Static_Universe",
+          "topic_weight": 0.9669569134712219
+        },
+        {
+          "recording_id": "1895127583e4d9224d5218cf",
+          "title": "Why_the_Universe_Never_Actually_Expanded",
+          "topic_weight": 0.9613366723060608
+        },
+        {
+          "recording_id": "594b6a61022568590a05919f",
+          "title": "Refining_Flyxion’s_Non-Expanding_Universe_Theory",
+          "topic_weight": 0.8832008242607117
+        },
+        {
+          "recording_id": "57e63f39cd446e1539fe6e70",
+          "title": "The_Universe_Is_Just_Relaxing",
+          "topic_weight": 0.8757906556129456
+        },
+        {
+          "recording_id": "aa8cbcb65446f53ed4460457",
+          "title": "Replacing_The_Big_Bang_With_Scalar_Irruption",
+          "topic_weight": 0.8656978011131287
+        },
+        {
+          "recording_id": "22ae0165c36ae31853ab827d",
+          "title": "Quantum_gravity_forbids_modern_dark_energy_models",
+          "topic_weight": 0.8211784362792969
+        },
+        {
+          "recording_id": "33406b62e7db92f96d4ba104",
+          "title": "Why_the_End_Forgets_the_Beginning",
+          "topic_weight": 0.7831862568855286
+        }
+      ]
+    },
+    {
+      "topic": 11,
+      "dominant_recordings": 68,
+      "terms": [
+        "sheaf",
+        "obstruction",
+        "rsvp",
+        "entropy",
+        "topological",
+        "constraint",
+        "phi",
+        "projection",
+        "field",
+        "coherence",
+        "manifold",
+        "clio",
+        "admissibility",
+        "global",
+        "trajectory",
+        "local",
+        "geometry",
+        "constraints",
+        "vector",
+        "topology"
+      ],
+      "representatives": [
+        {
+          "recording_id": "5d0bb0b0d341a9079cb19b1e",
+          "title": "Fixing_AI_Hallucinations_with_TARTAN",
+          "topic_weight": 0.6788340210914612
+        },
+        {
+          "recording_id": "26215834e5cc6f09b70687e4",
+          "title": "The_physics_of_toxic_digital_platforms",
+          "topic_weight": 0.6716687679290771
+        },
+        {
+          "recording_id": "3e873683543b348460be7472",
+          "title": "The_Geometry_of_Brain_Fog_and_AI",
+          "topic_weight": 0.6688326597213745
+        },
+        {
+          "recording_id": "50f886ce0e461fccc7bf977d",
+          "title": "Why_Your_Subconscious_Must_Whisper_Not_Decide",
+          "topic_weight": 0.6369791030883789
+        },
+        {
+          "recording_id": "2fc6beb7cc79972eddbb742a",
+          "title": "Why_AI_Hallucinations_and_Meritocracy_Align",
+          "topic_weight": 0.6330177187919617
+        },
+        {
+          "recording_id": "9062ff235b8ed94deb98630c",
+          "title": "The-mathematical-certainty-of-AI-hallucinations",
+          "topic_weight": 0.6150908470153809
+        },
+        {
+          "recording_id": "de6c1c31fc1f723be0b380d3",
+          "title": "The_Universal_Topology_of_Failure",
+          "topic_weight": 0.5901090502738953
+        },
+        {
+          "recording_id": "7969d183bbdce11b11646bf3",
+          "title": "Your_Brain_Is_a_Refractive_Prism",
+          "topic_weight": 0.5804787278175354
+        }
+      ]
+    },
+    {
+      "topic": 12,
+      "dominant_recordings": 3,
+      "terms": [
+        "est",
+        "ut",
+        "sed",
+        "ubi",
+        "ita",
+        "sicut",
+        "illa",
+        "ipsa",
+        "hic",
+        "cum",
+        "quod",
+        "quae",
+        "solum",
+        "valde",
+        "ex",
+        "sunt",
+        "quid",
+        "tantum",
+        "unum",
+        "et"
+      ],
+      "representatives": [
+        {
+          "recording_id": "afa65b5e1d9263fa6a4ec065",
+          "title": "Algebra_Contra_Monopolia_Spatii_Curvi",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "3e7430864109def7806095b5",
+          "title": "Undeviginti_milliones_textuum_et_mens_humana",
+          "topic_weight": 0.9995746612548828
+        },
+        {
+          "recording_id": "cad81f8c6855480a348e7d0b",
+          "title": "Formatio_idearum_per_densas_coertiones",
+          "topic_weight": 0.9937471151351929
+        },
+        {
+          "recording_id": "0baaee7172341f393bd0fd44",
+          "title": "A_amnésia_da_IA_quebra_sistemas",
+          "topic_weight": 0.4127967655658722
+        },
+        {
+          "recording_id": "4c36bf5a8205b9f1e2cdae75",
+          "title": "O_colapso_dos_caminhos_da_informação",
+          "topic_weight": 0.3851068913936615
+        },
+        {
+          "recording_id": "38a6b9ea0caaa52b731e4570",
+          "title": "How_AI_breaks_the_capitalist_engine",
+          "topic_weight": 0.04169456660747528
+        },
+        {
+          "recording_id": "9ac0f0eadeb2fc2c8c50d9df",
+          "title": "The_Universal_Geometry_of_Possibility",
+          "topic_weight": 0.03041466511785984
+        },
+        {
+          "recording_id": "6aeab182416fbbf5974f3f39",
+          "title": "Why_Social_Media_Is_Ugly_on_Purpose",
+          "topic_weight": 0.02703620307147503
+        }
+      ]
+    },
+    {
+      "topic": 13,
+      "dominant_recordings": 9,
+      "terms": [
+        "admissibility distortion",
+        "reachable futures",
+        "distortion",
+        "reachability",
+        "futures",
+        "interventional",
+        "beam",
+        "passive observation",
+        "reachable",
+        "safety classifier",
+        "guardrail",
+        "observational",
+        "admissibility",
+        "crack",
+        "planning",
+        "latent",
+        "beams",
+        "safety",
+        "latent space",
+        "ai"
+      ],
+      "representatives": [
+        {
+          "recording_id": "956dec482ce56c56e26e7749",
+          "title": "Why_predictive_AI_misses_reachable_futures",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "5aa3f11da8f9d7a0b819d6e2",
+          "title": "The_mathematical_blind_spot_in_AI_safety",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "a485198ef0ddd3e5503a7180",
+          "title": "Why_AI_Models_Fail_Physical_Planning",
+          "topic_weight": 0.9722899198532104
+        },
+        {
+          "recording_id": "19b1679ebbab3555f25c4ef4",
+          "title": "Why_AI_confuses_appearance_with_physical_behavior",
+          "topic_weight": 0.9686378836631775
+        },
+        {
+          "recording_id": "b34132f4e5c46ecdaf6837d3",
+          "title": "AI_models_are_optimizing_away_reality",
+          "topic_weight": 0.9205400347709656
+        },
+        {
+          "recording_id": "264132a66d47017d07d318a9",
+          "title": "Why_robots_fail_despite_perfect_prediction",
+          "topic_weight": 0.8391939401626587
+        },
+        {
+          "recording_id": "ac21e3fe8982883a0ef8be73",
+          "title": "The_Geometry_of_Admissible_Data_Compression",
+          "topic_weight": 0.6115167140960693
+        },
+        {
+          "recording_id": "f470a94bf5d75a40080d6283",
+          "title": "Reality_as_a_Structure_of_Accessible_Futures",
+          "topic_weight": 0.4200155436992645
+        }
+      ]
+    },
+    {
+      "topic": 14,
+      "dominant_recordings": 16,
+      "terms": [
+        "gesture",
+        "finger",
+        "fingers",
+        "keyboard",
+        "motor",
+        "arabic",
+        "typing",
+        "qwerty",
+        "letters",
+        "pinky",
+        "index finger",
+        "keys",
+        "slingshot",
+        "typist",
+        "alphabet",
+        "letter",
+        "gestures",
+        "canonical gesture",
+        "piano",
+        "symbol"
+      ],
+      "representatives": [
+        {
+          "recording_id": "cb91908f3aabffcee3aa957d",
+          "title": "The_hidden_motor_grammar_of_your_hands",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "05f5a9faaa9e8b6e83b5d837",
+          "title": "Your_Keyboard_Is_a_Civilizational_Ark",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "a953d268b1074611d138cd18",
+          "title": "Your_Fingers_Are_an_Eight-Letter_Keyboard",
+          "topic_weight": 0.9229456782341003
+        },
+        {
+          "recording_id": "29c25302d4d250b27b4f2d11",
+          "title": "Your_hands_are_not_typing_symbols",
+          "topic_weight": 0.8247917294502258
+        },
+        {
+          "recording_id": "4643f664750c5b97fc63a69a",
+          "title": "The_secret_geometric_dance_of_typing",
+          "topic_weight": 0.8199315071105957
+        },
+        {
+          "recording_id": "f92a0099be561b8e4754dc83",
+          "title": "Emphatic_Consonants_in_Arabic",
+          "topic_weight": 0.7770485877990723
+        },
+        {
+          "recording_id": "8990d75278d57a9136912051",
+          "title": "Articulatory_Ease_in_the_Arabic_Script",
+          "topic_weight": 0.6571683287620544
+        },
+        {
+          "recording_id": "5fedfc06b0383ca779c69652",
+          "title": "How_motor_gestures_reconstruct_our_reality",
+          "topic_weight": 0.6385018229484558
+        }
+      ]
+    },
+    {
+      "topic": 15,
+      "dominant_recordings": 32,
+      "terms": [
+        "audio",
+        "acoustic",
+        "video",
+        "camera",
+        "scene",
+        "pixels",
+        "viewer",
+        "file",
+        "pixel",
+        "movie",
+        "voice",
+        "encoder",
+        "codec",
+        "visual",
+        "generative",
+        "film",
+        "lighting",
+        "media",
+        "rendering",
+        "music"
+      ],
+      "representatives": [
+        {
+          "recording_id": "394f7fc8e78e653d9067f42d",
+          "title": "Text_as_Substrate",
+          "topic_weight": 0.9598681926727295
+        },
+        {
+          "recording_id": "a66dd9b21ba517adb4667dc4",
+          "title": "The_End_of_the_Video_Recording",
+          "topic_weight": 0.919933557510376
+        },
+        {
+          "recording_id": "6e1e4d457faa7d6e784cbcfe",
+          "title": "How_files_rewrite_their_own_history",
+          "topic_weight": 0.8009477853775024
+        },
+        {
+          "recording_id": "c97eb1537361ddd1340481fe",
+          "title": "Why_modern_movies_sound_punishing_at_home",
+          "topic_weight": 0.7123399376869202
+        },
+        {
+          "recording_id": "88a91762738c51947491f39d",
+          "title": "Semantic_compression_and_the_thermodynamics_of_trust",
+          "topic_weight": 0.7100449800491333
+        },
+        {
+          "recording_id": "ba9d7ced4f9a51cc63c7e7c0",
+          "title": "The_Math_That_Breaks_Generative_Cinema",
+          "topic_weight": 0.6535643339157104
+        },
+        {
+          "recording_id": "75ea0ceb2d8726f85a8f4277",
+          "title": "Replacing_flat_frames_with_persistent_worlds",
+          "topic_weight": 0.6435635089874268
+        },
+        {
+          "recording_id": "d1574d3d25c75fd232c7cd79",
+          "title": "The_Underdetermination_of_Input",
+          "topic_weight": 0.6412346959114075
+        }
+      ]
+    },
+    {
+      "topic": 16,
+      "dominant_recordings": 79,
+      "terms": [
+        "ai",
+        "training",
+        "prompt",
+        "researchers",
+        "reasoning",
+        "models",
+        "training data",
+        "trained",
+        "language model",
+        "weights",
+        "score",
+        "test",
+        "tokens",
+        "output",
+        "neural",
+        "statistical",
+        "words",
+        "token",
+        "neural network",
+        "language models"
+      ],
+      "representatives": [
+        {
+          "recording_id": "a811c26ab39f31d43e7af3ad",
+          "title": "How_AI_Learns_From_Its_Own_Garbage",
+          "topic_weight": 0.8355317115783691
+        },
+        {
+          "recording_id": "80961e8f4700134726d7ee8c",
+          "title": "Can_AI_Rewrite_Neural_Network_Weights",
+          "topic_weight": 0.8315051198005676
+        },
+        {
+          "recording_id": "95fb8129251525ddbc001c2e",
+          "title": "AI_memory_is_a_hiking_trail",
+          "topic_weight": 0.7342081069946289
+        },
+        {
+          "recording_id": "dc4dafff3ea1d17bdc6343ed",
+          "title": "How_AI_Fakes_Its_Reasoning",
+          "topic_weight": 0.731148898601532
+        },
+        {
+          "recording_id": "726f762575147864720317a7",
+          "title": "AI_Introspection_Is_Just_a_Reflex",
+          "topic_weight": 0.7267722487449646
+        },
+        {
+          "recording_id": "e97914e2c6b94ddc3e4dfffe",
+          "title": "How_AI_ignores_your_input_to_guess",
+          "topic_weight": 0.6621997356414795
+        },
+        {
+          "recording_id": "8b0368694b60e4d8b707d03c",
+          "title": "Why_One_Layer_Is_Enough_for_AI",
+          "topic_weight": 0.6316600441932678
+        },
+        {
+          "recording_id": "a0c7aa1c525641eba4af2e99",
+          "title": "Beyond_the_Simulation",
+          "topic_weight": 0.6087455153465271
+        }
+      ]
+    },
+    {
+      "topic": 17,
+      "dominant_recordings": 52,
+      "terms": [
+        "biological",
+        "biology",
+        "cells",
+        "tissue",
+        "brain",
+        "neurons",
+        "cell",
+        "body",
+        "chemical",
+        "cortex",
+        "neuron",
+        "organism",
+        "blood",
+        "proteins",
+        "researchers",
+        "wave",
+        "neuroscience",
+        "activity",
+        "firing",
+        "protein"
+      ],
+      "representatives": [
+        {
+          "recording_id": "12343a3742d3741be1628c78",
+          "title": "Your_collagen_is_a_mechanical_hard_drive",
+          "topic_weight": 0.9581482410430908
+        },
+        {
+          "recording_id": "8663c9eb866f42646c11d2be",
+          "title": "Your_emotions_are_body_budget_predictions",
+          "topic_weight": 0.9010751843452454
+        },
+        {
+          "recording_id": "e49154a75af98b2442299cdd",
+          "title": "How_Your_Brain_Constructs_Emotions",
+          "topic_weight": 0.8373331427574158
+        },
+        {
+          "recording_id": "67c45edde5f6f69489833027",
+          "title": "You_Do_Not_Actually_Crave_Oxytocin",
+          "topic_weight": 0.8269842863082886
+        },
+        {
+          "recording_id": "caefd853a14e9a553a24cd36",
+          "title": "Your_Body_Is_Not_A_Chemistry_Set",
+          "topic_weight": 0.8110657930374146
+        },
+        {
+          "recording_id": "b22b9931fdf04448e03985cd",
+          "title": "Building_the_neocortex_without_a_blueprint",
+          "topic_weight": 0.8041577339172363
+        },
+        {
+          "recording_id": "be898047c894c3e77582768b",
+          "title": "The_neurobiology_of_Lacanian_psychoanalysis",
+          "topic_weight": 0.7351046204566956
+        },
+        {
+          "recording_id": "bcd05c8fd107195863e8e39c",
+          "title": "How_geometric_waves_restart_your_thoughts",
+          "topic_weight": 0.7331660389900208
+        }
+      ]
+    },
+    {
+      "topic": 18,
+      "dominant_recordings": 44,
+      "terms": [
+        "rsvp",
+        "potentially",
+        "entropy",
+        "fields",
+        "sources",
+        "ideas",
+        "maybe",
+        "things like",
+        "coherence",
+        "recursive",
+        "scalar",
+        "plenum",
+        "potential",
+        "tartan",
+        "field",
+        "mentioned",
+        "field dynamics",
+        "disorder",
+        "vector",
+        "dynamics"
+      ],
+      "representatives": [
+        {
+          "recording_id": "ea27670caea22a8f2b0b8c58",
+          "title": "Societal Mesh Organs_ Civilizational Memory Infrastructure",
+          "topic_weight": 0.96715247631073
+        },
+        {
+          "recording_id": "f53b47cd71f12031aedae2fe",
+          "title": "Temporality in Recursive Dynamics",
+          "topic_weight": 0.966340184211731
+        },
+        {
+          "recording_id": "8acaef3a22203b972835b043",
+          "title": "Rarely Needed Protocols_ Myth, Technology, and Moral Choice",
+          "topic_weight": 0.9260621070861816
+        },
+        {
+          "recording_id": "e2a3ea32aac3ae77932850cd",
+          "title": "Three-Tier Dynamics for Controlled AI Takeoff",
+          "topic_weight": 0.8715276718139648
+        },
+        {
+          "recording_id": "c7773e917eb790adbd6fac58",
+          "title": "Entropy Flux Metrics",
+          "topic_weight": 0.8529229164123535
+        },
+        {
+          "recording_id": "733058fc75a98ecf35df9a7e",
+          "title": "Unpacking_RSVP_Theory__From_Cosmic_Fields_to_AI_Ethics_and_Interface_Dignity",
+          "topic_weight": 0.7916736602783203
+        },
+        {
+          "recording_id": "670ef8cd3530adaaba41ab07",
+          "title": "Complexity from Constraint",
+          "topic_weight": 0.7915092706680298
+        },
+        {
+          "recording_id": "cf58637e06d8288af528dc4f",
+          "title": "Beyond_Git__Unlocking_Semantic_Infrastructure_and_a_Universal_Computable_Multiverse",
+          "topic_weight": 0.7572916746139526
+        }
+      ]
+    },
+    {
+      "topic": 19,
+      "dominant_recordings": 7,
+      "terms": [
+        "1b",
+        "lap 1b",
+        "lap",
+        "galaxy",
+        "solar masses",
+        "lap1b",
+        "dark matter",
+        "stars",
+        "reionization",
+        "300 solar",
+        "faint",
+        "jwst",
+        "oxygen",
+        "masses",
+        "halo",
+        "star formation",
+        "mediated extraction",
+        "solar",
+        "carbon oxygen",
+        "baryonic"
+      ],
+      "representatives": [
+        {
+          "recording_id": "ff2ebfe8671f3fe415a31288",
+          "title": "A_Pristine_Fossil_Galaxy",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "d38d6c437ea25bfcb071307b",
+          "title": "Pristine_Cosmic_Blueprints_the_Early_Universe",
+          "topic_weight": 0.9872653484344482
+        },
+        {
+          "recording_id": "90063798ed085d883f58a344",
+          "title": "The_Uncorrupted_Cosmic_Fossil",
+          "topic_weight": 0.9797673225402832
+        },
+        {
+          "recording_id": "a19d81366c3a5342840dcd54",
+          "title": "Information_Theory_Frameworks_for_Astrophysics",
+          "topic_weight": 0.9035174250602722
+        },
+        {
+          "recording_id": "32b0a3792318104936952236",
+          "title": "One_equation_for_galaxies_and_bureaucracies",
+          "topic_weight": 0.6657283902168274
+        },
+        {
+          "recording_id": "2d2f3a0701d5d021fdb14a94",
+          "title": "The_RSVP_physics_of_fluid_reality",
+          "topic_weight": 0.5338282585144043
+        },
+        {
+          "recording_id": "6a0b78dfd356ae115f4ffabc",
+          "title": "The_death_of_the_uniform_object",
+          "topic_weight": 0.363412469625473
+        },
+        {
+          "recording_id": "4893c8c1c6a71c7b7489e19b",
+          "title": "Galactic_spin_preserves_primordial_memory",
+          "topic_weight": 0.2882615327835083
+        }
+      ]
+    },
+    {
+      "topic": 20,
+      "dominant_recordings": 7,
+      "terms": [
+        "positive geometry",
+        "pentagon",
+        "hamed",
+        "scattering",
+        "kes",
+        "virtual particles",
+        "hexagon",
+        "feynman",
+        "anti interior",
+        "feynman diagrams",
+        "associahedron",
+        "scattering amplitudes",
+        "arkani",
+        "virtual",
+        "particle",
+        "amplitudes",
+        "mandelstam",
+        "cosmohedron",
+        "geometries",
+        "diagonal"
+      ],
+      "representatives": [
+        {
+          "recording_id": "50ee13ee183b1b32428c1596",
+          "title": "Dynamic_Histories_of_Positive_Geometries",
+          "topic_weight": 0.9992519617080688
+        },
+        {
+          "recording_id": "f1ea3f0146795d714fc544b2",
+          "title": "Is_the_Universe_a_Shape_or_Ledger",
+          "topic_weight": 0.9992014169692993
+        },
+        {
+          "recording_id": "64c14bca512225542bd8dd4b",
+          "title": "Spacetime_is_a_mathematical_hallucination",
+          "topic_weight": 0.9662301540374756
+        },
+        {
+          "recording_id": "6560d1f18f05e84c4e7e2f3d",
+          "title": "Why_Spacetime_is_a_Mathematical_Illusion",
+          "topic_weight": 0.9279109239578247
+        },
+        {
+          "recording_id": "64077a794b05428336845a7a",
+          "title": "Discrete_Associahedra_and_the_Amplituhedron_Conjecture",
+          "topic_weight": 0.9249120354652405
+        },
+        {
+          "recording_id": "d92cbe0bf4f37f6cb75339be",
+          "title": "The_Illusions_of_Reality",
+          "topic_weight": 0.7173379063606262
+        },
+        {
+          "recording_id": "37f2fa112dc4e1add7b655f5",
+          "title": "The_universe_is_a_relaxing_spring",
+          "topic_weight": 0.4010372757911682
+        },
+        {
+          "recording_id": "0f37a851ac7ece3f7d493130",
+          "title": "Geometric_Defense_Mechanisms",
+          "topic_weight": 0.1390969604253769
+        }
+      ]
+    },
+    {
+      "topic": 21,
+      "dominant_recordings": 27,
+      "terms": [
+        "irreversible",
+        "commitment",
+        "sources",
+        "coherence",
+        "irreversible commitment",
+        "history",
+        "histories",
+        "constraint",
+        "structural",
+        "abstraction",
+        "identity",
+        "entropy",
+        "event",
+        "irreversibility",
+        "actions",
+        "constraints",
+        "stability",
+        "cost",
+        "defined",
+        "enforce"
+      ],
+      "representatives": [
+        {
+          "recording_id": "ea383abf668cfcc5b9b902f3",
+          "title": "EAIMR_versus_Replayable_Construction_for_Abstraction",
+          "topic_weight": 1.0
+        },
+        {
+          "recording_id": "d7d7a2b5def41d1334cff16b",
+          "title": "Analyzing_Structure_or_Irreversible_History",
+          "topic_weight": 0.9999569654464722
+        },
+        {
+          "recording_id": "2c16caa82390a5431efd440e",
+          "title": "Meaning_Is_Constraint_Not_Description",
+          "topic_weight": 0.8793025612831116
+        },
+        {
+          "recording_id": "344f86b0448a3da4cf825cd5",
+          "title": "Memory_Failure_is_Structural_by_Design",
+          "topic_weight": 0.8673956394195557
+        },
+        {
+          "recording_id": "4c0033cffa58aa1db98e0759",
+          "title": "Structural_Assembly_Defines_Genuine_Abstraction",
+          "topic_weight": 0.844918966293335
+        },
+        {
+          "recording_id": "aa8208d431ab9c5c1be3c3a7",
+          "title": "Structural_Power_is_Cosmic_Constraint",
+          "topic_weight": 0.8402955532073975
+        },
+        {
+          "recording_id": "3915308cb2bfb954568d1569",
+          "title": "Worldhood_and_the_Architecture_of_Irreversible_Constraint",
+          "topic_weight": 0.8401141166687012
+        },
+        {
+          "recording_id": "e6174ed5f66a0aad787633cf",
+          "title": "Irreversible_Commitment_Defines_Time_and_Intelligence",
+          "topic_weight": 0.793501615524292
+        }
+      ]
+    },
+    {
+      "topic": 22,
+      "dominant_recordings": 63,
+      "terms": [
+        "squared",
+        "distance",
+        "number",
+        "numbers",
+        "theorem",
+        "algebra",
+        "plus",
+        "square",
+        "circle",
+        "formula",
+        "equals",
+        "draw",
+        "mathematicians",
+        "negative",
+        "coordinates",
+        "map",
+        "infinity",
+        "minus",
+        "mathematics",
+        "algebraic"
+      ],
+      "representatives": [
+        {
+          "recording_id": "4dc3f55087543e9e8d891836",
+          "title": "The_59_Mystery_of_Prime_Simplices",
+          "topic_weight": 0.8869257569313049
+        },
+        {
+          "recording_id": "948c4875f0524f10098e0120",
+          "title": "The_Absurd_Math_of_an_Ajar_Door",
+          "topic_weight": 0.877441942691803
+        },
+        {
+          "recording_id": "77081d6b04a0a1ee58e1fe00",
+          "title": "How_Mathematical_Constraints_Generate_Structure",
+          "topic_weight": 0.8657816052436829
+        },
+        {
+          "recording_id": "3c90d2d8fbb90a747850389d",
+          "title": "Mathematics_is_structure_surviving_transformation",
+          "topic_weight": 0.8164481520652771
+        },
+        {
+          "recording_id": "99543f7b01f2b4cdab9ea8df",
+          "title": "The_Geometry_of_Computational_Obstruction",
+          "topic_weight": 0.7872437834739685
+        },
+        {
+          "recording_id": "acc29b5dd74c0c601aff3a66",
+          "title": "Math_is_structure_surviving_transformation",
+          "topic_weight": 0.7818770408630371
+        },
+        {
+          "recording_id": "f07f66332009404c1c99d34c",
+          "title": "The_blessing_of_infinite_dimensionality",
+          "topic_weight": 0.708818793296814
+        },
+        {
+          "recording_id": "9016204a60f72f8902eaa4b1",
+          "title": "The_Moment_Randomness_Snaps_Into_Order",
+          "topic_weight": 0.6802430748939514
+        }
+      ]
+    },
+    {
+      "topic": 23,
+      "dominant_recordings": 42,
+      "terms": [
+        "spherepop",
+        "pop",
+        "sphere pop",
+        "sphere",
+        "computation",
+        "calculus",
+        "refusal",
+        "programming",
+        "lambda calculus",
+        "program",
+        "bind",
+        "compiler",
+        "refuse",
+        "primitive",
+        "collapse",
+        "type",
+        "history",
+        "bubbles",
+        "parentheses",
+        "lambda"
+      ],
+      "representatives": [
+        {
+          "recording_id": "4fb226645fb9d3f68729812c",
+          "title": "Spherepop_and_the_Mathematics_of_Permanent_History",
+          "topic_weight": 0.9452871680259705
+        },
+        {
+          "recording_id": "af17db26761bd1e5d8e41270",
+          "title": "Replacing_Parentheses_with_Spherepop_Calculus",
+          "topic_weight": 0.9270104169845581
+        },
+        {
+          "recording_id": "9a829c90f888f9bdee872485",
+          "title": "Spherepop_replaces_state_with_permanent_history",
+          "topic_weight": 0.9241653680801392
+        },
+        {
+          "recording_id": "6c47b14860e20266aa854516",
+          "title": "The_Geometry_of_Spherepop",
+          "topic_weight": 0.8978963494300842
+        },
+        {
+          "recording_id": "eb4fc7c27a6445f70d126ab4",
+          "title": "Why_Spherepop_Gives_Math_a_Memory",
+          "topic_weight": 0.8611542582511902
+        },
+        {
+          "recording_id": "3d280b1419b9c9b267a4928a",
+          "title": "Building_Forth_from_Spherepop_primitives",
+          "topic_weight": 0.7975353002548218
+        },
+        {
+          "recording_id": "9bd11f73c3d2b57768de2ac8",
+          "title": "Computation_Is_the_Progressive_Restriction_of_Possibility",
+          "topic_weight": 0.7970166802406311
+        },
+        {
+          "recording_id": "8b41c3ff4dd3cfa216c96075",
+          "title": "Computation_Is_Merge_and_Collapse",
+          "topic_weight": 0.7752758264541626
+        }
+      ]
+    }
+  ]
+}

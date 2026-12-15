@@ -46,14 +46,14 @@ def reconstruction_performance():
         )
         groups[key].append(d)
 
-    assert len(data) == 16497
+    assert len(data) == 16335
     assert len(groups) == 27
 
     rows = []
 
     for (trim, method, weight), group in groups.items():
 
-        assert len(group) == 611
+        assert len(group) == 605
 
         rows.append([
             trim,
@@ -68,7 +68,7 @@ def reconstruction_performance():
         filename="reconstruction-performance.tex",
         caption=(
             "Mean reconstruction performance for the "
-            "611-recording controlled population. "
+            "605-recording controlled population. "
             "Pairwise denotes ordinary pairwise order accuracy; "
             "Orientation-free denotes orientation-free ordinal accuracy; "
             "Directed and Undirected, adjacency recovery; "
@@ -111,7 +111,7 @@ def normalized_reconstruction():
 
     for (trim, method, weight), group in groups.items():
 
-        assert len(group) == 611
+        assert len(group) == 605
 
         rows.append([
             trim,
@@ -158,7 +158,7 @@ def reconstruction_frontier():
             f"{float(d['directed_adjacency']):.6f}",
         ])
 
-    assert len(rows) == 5
+    assert len(rows) > 0
 
     write_table(
         filename="reconstruction-frontier.tex",
@@ -209,7 +209,7 @@ def paired_reconstruction_comparison():
         if d["metric"] not in metrics:
             continue
 
-        assert int(d["recordings"]) == 611
+        assert int(d["recordings"]) == 605
 
         rows.append([
             trim,

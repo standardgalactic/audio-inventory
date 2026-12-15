@@ -1,0 +1,11 @@
+{
+  "recordings": 839,
+  "segments": 12719,
+  "dimensions": 768,
+  "computed_recordings": 0,
+  "reused_recordings": 839,
+  "elapsed_seconds": 2.3439559700000245,
+  "mean_segments_per_recording": 15.159713945172825,
+  "mean_semantic_dispersion": 0.11403911817026084,
+  "configuration_hash": "10cfdf540e5ffea6deee7da810dee580a51e1399a06b284844da96ffd38b1118"
+}

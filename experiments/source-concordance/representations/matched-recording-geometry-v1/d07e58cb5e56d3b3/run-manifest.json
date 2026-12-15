@@ -1,0 +1,23 @@
+{
+  "version": "matched-recording-geometry-v1",
+  "population_sha256": "5071cff075fb1354df1772c7f75596664b6f2c31f30c10bdc0076d4835e929a4",
+  "manuscript_run_identity": "a57dfb4a3a9844914ac0e6d2c99f414f758bcacd43f459e5bdb3424ada1927bd",
+  "embedding": {
+    "model": "nomic-embed-text:latest",
+    "model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "ollama_version": "0.32.3",
+    "prefix": "clustering: ",
+    "truncate": false
+  },
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "chunk_size": 512,
+  "overlap": 64,
+  "chunking_policy": "continuous_fulltext",
+  "pooling": "normalized_mean",
+  "dimension": 768,
+  "runner_sha256": "624f8ee53a8d0e757e9bcaa2efb7e04856cdc1f1ef999f75d4fc84a8879f4d38",
+  "chunking_module_sha256": "515de821796771791c6037d7825e5f6ee54f6728d99667792b3d6a3aa6a68095",
+  "embedding_module_sha256": "21a53bbdbc2a6b08d602082f3a33558f46ccc8ad1b0ad7891d7c63ac801d29d8",
+  "tokenization_module_sha256": "df6300d9e27ea0615dc7176bea083ddcb9d3419133ba11f31f237bf68867d382",
+  "run_identity": "d07e58cb5e56d3b3ed3a3c837065b57def58f0d50da4e85c1de9638f5fa9ee78"
+}

@@ -62,6 +62,7 @@ def validate(vectors, count):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--reuse-only", action="store_true")
     parser.add_argument("--batch-size", type=int, default=16)
     args = parser.parse_args()
 
@@ -130,10 +131,10 @@ def main():
 
     population.sort(key=lambda r: r["recording_id"])
 
-    assert len(population) == 850
+    assert len(population) == 839
     assert len({
         r["recording_id"] for r in population
-    }) == 850
+    }) == 839
 
     identity = {
         "version": VERSION,
@@ -170,6 +171,91 @@ def main():
 
     if args.limit is not None:
         population = population[:args.limit]
+
+
+    previous = (
+        DEST / "representations" / VERSION
+        / "67b5c2f1e8e2f8e8"
+    )
+
+    if previous.exists() and previous != output:
+        import shutil
+
+        old = json.loads(
+            (previous / "run-manifest.json").read_text()
+        )
+
+        ignored = {
+            "population_sha256",
+            "runner_sha256",
+            "run_identity",
+        }
+
+        assert {
+            k: v for k, v in old.items()
+            if k not in ignored
+        } == {
+            k: v for k, v in identity.items()
+            if k not in ignored
+        }, "Representation policy mismatch"
+
+        migrated = 0
+
+        for r in population:
+            rid = r["recording_id"]
+            src = previous / "completed" / f"{rid}.npz"
+            meta = src.with_suffix(".json")
+
+            record = json.loads(meta.read_text())
+
+            assert record["recording_id"] == rid
+            assert record["run_identity"] == old["run_identity"]
+            assert record["vectors_file"] == src.name
+
+            assert (
+                record["text_sha256"]
+                == r["analytical_sha256"]
+                == file_sha256(ROOT / r["analytical_path"])
+            ), rid
+
+            assert (
+                file_sha256(src)
+                == record["vectors_sha256"]
+            ), rid
+
+            with np.load(src, allow_pickle=False) as z:
+                validate(z["chunks"], record["chunk_count"])
+                validate(z["normalized_mean"][None, :], 1)
+                validate(z["componentwise_max"][None, :], 1)
+
+                assert len(record["chunks"]) == len(z["chunks"])
+                assert np.allclose(
+                    z["centroid_distances"],
+                    1.0 - np.clip(
+                        z["chunks"] @ z["normalized_mean"],
+                        -1.0, 1.0
+                    ),
+                    atol=1e-6,
+                )
+
+            target = completed / src.name
+            shutil.copyfile(src, target)
+
+            assert file_sha256(target) == record["vectors_sha256"]
+
+            record.update({
+                "run_identity": run_id,
+                "title": r["title"],
+                "population": r["population"],
+                "chronology_time": r["chronology_time"],
+                "chronology_source": r["chronology_source"],
+                "text_path": r["analytical_path"],
+            })
+
+            write_json(target.with_suffix(".json"), record)
+            migrated += 1
+
+        print(f"Migrated {migrated} validated checkpoints.")
 
     records = []
     started = time.monotonic()
@@ -233,6 +319,9 @@ def main():
                 flush=True,
             )
             continue
+
+        if args.reuse_only:
+            raise RuntimeError(f"No validated checkpoint for {rid}")
 
         before = time.monotonic()
 

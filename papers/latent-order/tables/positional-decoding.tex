@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\caption{Recording-level positional decoding performance under boundary removal. All conditions use the same 605 recordings. MAE denotes mean absolute positional error; null MAE denotes the constant midpoint prediction baseline.}
+\label{tab:positional-decoding}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Representation & Trim & $\rho$ & $\tau$ & Order & MAE & Null MAE \\
+\midrule
+Absolute & 0 & 0.7532 & 0.6022 & 0.8011 & 0.1770 & 0.2651 \\
+Absolute & 1 & 0.6714 & 0.5213 & 0.7606 & 0.2021 & 0.2672 \\
+Absolute & 2 & 0.5745 & 0.4416 & 0.7208 & 0.2247 & 0.2700 \\
+Absolute & 3 & 0.4502 & 0.3427 & 0.6714 & 0.2467 & 0.2741 \\
+Absolute & 4 & 0.2961 & 0.2283 & 0.6141 & 0.2677 & 0.2802 \\
+Centred & 0 & 0.7597 & 0.6074 & 0.8037 & 0.1616 & 0.2651 \\
+Centred & 1 & 0.6821 & 0.5322 & 0.7661 & 0.1845 & 0.2672 \\
+Centred & 2 & 0.5857 & 0.4512 & 0.7256 & 0.2081 & 0.2700 \\
+Centred & 3 & 0.4674 & 0.3586 & 0.6793 & 0.2334 & 0.2741 \\
+Centred & 4 & 0.3243 & 0.2475 & 0.6238 & 0.2579 & 0.2802 \\
+\bottomrule
+\end{tabular}
+\end{table}

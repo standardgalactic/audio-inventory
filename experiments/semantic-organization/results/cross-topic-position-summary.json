@@ -1,0 +1,20 @@
+[
+  {
+    "trim_segments": 0,
+    "recordings": 605,
+    "mean_spearman_rho": 0.757787088135793,
+    "mean_pairwise_order_accuracy": 0.802649581988356
+  },
+  {
+    "trim_segments": 2,
+    "recordings": 605,
+    "mean_spearman_rho": 0.5798811442654257,
+    "mean_pairwise_order_accuracy": 0.7234285804061665
+  },
+  {
+    "trim_segments": 4,
+    "recordings": 605,
+    "mean_spearman_rho": 0.33317987298886925,
+    "mean_pairwise_order_accuracy": 0.6292935336688376
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "total_recordings": 839,
+  "eligible_recordings": 831,
+  "excluded_short_recordings": 8,
+  "minimum_segments": 4,
+  "permutations_per_recording": 2000,
+  "random_seed": 42,
+  "mean_observed_coherence": 0.800474609921973,
+  "mean_expected_random_coherence": 0.7633971782139104,
+  "mean_coherence_excess": 0.0370774317080626,
+  "median_coherence_excess": 0.03714581161540398,
+  "bootstrap_95_percent_interval": [
+    0.03595775783017157,
+    0.038181729321310524
+  ],
+  "positive_excess_recordings": 821,
+  "positive_excess_fraction": 0.9879663056558363,
+  "significant_uncorrected": 753,
+  "significant_fdr_corrected": 748
+}

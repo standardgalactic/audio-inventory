@@ -82,7 +82,7 @@ def global_semantic_organization():
             for cluster in data["clusters"]
         ]
 
-        assert sum(sizes) == 850
+        assert sum(sizes) == 839
         assert len(sizes) == k
 
         rows.append([
@@ -318,7 +318,7 @@ def interior_directionality():
         caption=(
             "Held-out directional alignment under "
             "progressive boundary removal within "
-            "the fixed 611-recording population. "
+            "the fixed 605-recording population. "
             "Trim denotes the number of segments "
             "removed from each end."
         ),
@@ -350,7 +350,7 @@ def directional_transfer():
     }
 
     assert len(matrix) == 25
-    assert all(int(d["recordings"]) == 611 for d in data)
+    assert all(int(d["recordings"]) == 605 for d in data)
 
     rows = []
 
@@ -409,7 +409,7 @@ def positional_decoding():
 
         for d in group:
 
-            assert int(d["recordings"]) == 611
+            assert int(d["recordings"]) == 605
 
             rows.append([
                 (
@@ -430,7 +430,7 @@ def positional_decoding():
         caption=(
             "Recording-level positional decoding "
             "performance under boundary removal. "
-            "All conditions use the same 611 recordings. "
+            "All conditions use the same 605 recordings. "
             "MAE denotes mean absolute positional error; "
             "null MAE denotes the constant midpoint "
             "prediction baseline."

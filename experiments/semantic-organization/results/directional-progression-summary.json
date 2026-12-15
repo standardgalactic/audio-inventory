@@ -1,0 +1,11 @@
+{
+  "eligible_recordings": 768,
+  "boundary_window_segments": 3,
+  "cross_validation_folds": 5,
+  "mean_heldout_directional_alignment": 0.2492295937248609,
+  "median_heldout_directional_alignment": 0.2535315486110941,
+  "positive_alignment_fraction": 0.9934895833333334,
+  "random_reversal_null_mean": -8.376775237444932e-05,
+  "random_reversal_null_std": 0.0052287689572164935,
+  "permutation_p": 0.0004997501249375312
+}

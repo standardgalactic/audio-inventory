@@ -1,0 +1,139 @@
+
+FITTING K-MEANS: k=8
+Silhouette: 0.117506
+ARI:        0.382646
+AMI:        0.512092
+NMI:        0.519997
+Entropy:    0.900198
+
+CLUSTER REPRESENTATIVES
+ 3 (219) 0.9441 Thinking_is_a_trajectory_through_constraints
+ 5 (146) 0.9403 The_Universal_Mathematics_of_System_Admissibility
+ 4 (133) 0.9448 Replacing_Files_and_Passwords_with_Continuity_Spaces
+ 1 (121) 0.9508 Why_AI_must_forget_to_think
+ 0 (114) 0.9420 When_the_Dashboard_Eats_the_Engine
+ 7 ( 57) 0.9543 Intelligence_Is_Universal_Entropy_Management
+ 2 ( 41) 0.9445 La_trampa_de_los_sistemas_estáticos
+ 6 (  8) 0.9933 لماذا_يستقر_اللهب_وينهار_الحجر
+
+FITTING K-MEANS: k=12
+Silhouette: 0.110415
+ARI:        0.400852
+AMI:        0.544800
+NMI:        0.559780
+Entropy:    0.924066
+
+CLUSTER REPRESENTATIVES
+ 7 (141) 0.9566 The_Universal_Mathematics_of_System_Admissibility
+10 (121) 0.9495 Everything_Is_A_Continuous_Maintenance_Process
+ 6 (119) 0.9505 Why_Facts_Fail_Without_Corrective_Processes
+ 5 ( 98) 0.9456 Replacing_Files_and_Passwords_with_Continuity_Spaces
+ 9 ( 98) 0.9429 When_the_Dashboard_Eats_the_Engine
+ 1 ( 60) 0.9310 How_motor_gestures_reconstruct_our_reality
+11 ( 49) 0.9567 Intelligence_Is_Universal_Entropy_Management
+ 3 ( 44) 0.9472 Is_quantum_entanglement_a_mathematical_illusion
+ 2 ( 41) 0.9445 La_trampa_de_los_sistemas_estáticos
+ 4 ( 34) 0.9572 The_RSVP_physics_of_fluid_reality
+ 0 ( 26) 0.9394 Why-data-centers-must-mimic-trees
+ 8 (  8) 0.9933 لماذا_يستقر_اللهب_وينهار_الحجر
+
+FITTING K-MEANS: k=16
+Silhouette: 0.104668
+ARI:        0.313347
+AMI:        0.480294
+NMI:        0.508056
+Entropy:    0.934641
+
+CLUSTER REPRESENTATIVES
+ 3 ( 97) 0.9500 Admissible_Trajectories_and_the_Orphic_Egg
+13 ( 93) 0.9609 Thinking_is_a_trajectory_through_constraints
+12 ( 90) 0.9475 Everything_Is_A_Continuous_Maintenance_Process
+ 1 ( 79) 0.9427 When_the_Dashboard_Eats_the_Engine
+15 ( 78) 0.9524 How_AI_Fakes_Its_Reasoning
+ 5 ( 73) 0.9497 Replacing_Files_and_Passwords_with_Continuity_Spaces
+ 2 ( 67) 0.9454 Why_Your_Subconscious_Must_Whisper_Not_Decide
+ 6 ( 53) 0.9531 Intelligence_Is_Universal_Entropy_Management
+ 0 ( 47) 0.9510 The_RSVP_physics_of_fluid_reality
+11 ( 36) 0.9587 La_trampa_de_los_sistemas_estáticos
+14 ( 36) 0.9545 Replacing_Parentheses_with_Spherepop_Calculus
+ 8 ( 26) 0.9623 Why_Systems_Mistake_Consistency_For_Truth
+ 9 ( 26) 0.9421 Why-data-centers-must-mimic-trees
+10 ( 25) 0.9403 The_Real_Bottleneck_in_Modern_Computing
+ 7 (  8) 0.9933 لماذا_يستقر_اللهب_وينهار_الحجر
+ 4 (  5) 0.9394 Undeviginti_milliones_textuum_et_mens_humana
+
+FITTING K-MEANS: k=24
+Silhouette: 0.070527
+ARI:        0.288284
+AMI:        0.485819
+NMI:        0.540653
+Entropy:    0.954317
+
+CLUSTER REPRESENTATIVES
+14 ( 67) 0.9616 Admissible_Trajectories_and_the_Orphic_Egg
+20 ( 66) 0.9602 Intelligence_is_the_geometry_of_constraints
+12 ( 59) 0.9477 Why_the_future_is_becoming_unreachable
+22 ( 54) 0.9513 Why_AI_must_forget_to_think
+ 5 ( 48) 0.9660 Everything_is_a_verb_not_a_noun
+16 ( 48) 0.9493 Why_apps_get_worse_on_purpose
+ 2 ( 47) 0.9602 Intelligence_Is_Universal_Entropy_Management
+ 8 ( 47) 0.9570 How_AI_Fragility_Fuels_the_Metacrisis
+15 ( 46) 0.9563 Why_mental_models_override_reality
+ 9 ( 45) 0.9526 Replacing_Files_and_Passwords_with_Continuity_Spaces
+19 ( 43) 0.9543 Replacing_Parentheses_with_Spherepop_Calculus
+10 ( 33) 0.9399 Friction_is_the_only_proof_of_reality
+ 7 ( 30) 0.9628 La_trampa_de_los_sistemas_estáticos
+13 ( 30) 0.9451 Is_quantum_entanglement_a_mathematical_illusion
+ 0 ( 26) 0.9433 How_Boundaries_Create_Truth_and_Waste
+17 ( 26) 0.9532 The_RSVP_physics_of_fluid_reality
+ 3 ( 25) 0.9496 Maintaining_the_Self
+ 1 ( 23) 0.9343 Your_Mind_as_a_Dynamic_Landscape
+23 ( 23) 0.9595 The_universe_is_a_self-correcting_computation
+21 ( 22) 0.9438 Why_Your_Keyboard_Is_an_Instrument
+11 ( 12) 0.9418 The_Hidden_Physics_of_Grammar
+ 4 (  8) 0.9933 لماذا_يستقر_اللهب_وينهار_الحجر
+ 6 (  6) 0.9647 El_Universo_Se_Relaja_Sin_Energía_Oscura
+18 (  5) 0.9394 Undeviginti_milliones_textuum_et_mens_humana
+
+FITTING K-MEANS: k=32
+Silhouette: 0.093040
+ARI:        0.288316
+AMI:        0.511994
+NMI:        0.588157
+Entropy:    0.952287
+
+CLUSTER REPRESENTATIVES
+ 8 ( 58) 0.9672 The_Universal_Mathematics_of_System_Admissibility
+12 ( 53) 0.9558 How_AI_Agents_Sway_Human_Judgment
+ 2 ( 51) 0.9622 Thinking_is_a_trajectory_through_constraints
+ 3 ( 51) 0.9532 Intelligence_Is_Universal_Entropy_Management
+25 ( 46) 0.9572 Intelligence_is_the_geometry_of_constraints
+24 ( 40) 0.9499 How_nested_bubbles_fix_flat_math
+28 ( 39) 0.9558 Replacing_Files_and_Passwords_with_Continuity_Spaces
+16 ( 37) 0.9531 The_Mathematical_Limits_of_System_Repair
+ 0 ( 36) 0.9587 La_trampa_de_los_sistemas_estáticos
+ 4 ( 34) 0.9453 Why_physical_boundaries_define_intelligence
+30 ( 31) 0.9439 Why_Adult_Curiosity_Needs_Protected_Time
+22 ( 29) 0.9490 Why_apps_get_worse_on_purpose
+ 7 ( 27) 0.9618 The_RSVP_physics_of_fluid_reality
+11 ( 26) 0.9461 Why_the_global_economy_thrives_on_waste
+19 ( 26) 0.9671 How_Unfaithful_Algorithms_Reshape_Reality
+ 1 ( 24) 0.9650 How_rematching_archives_rewrite_the_past
+15 ( 24) 0.9496 What_Automated_Proofs_Throw_Away
+18 ( 23) 0.9577 Is_quantum_entanglement_a_mathematical_illusion
+27 ( 23) 0.9619 Why_Systems_Mistake_Consistency_For_Truth
+21 ( 21) 0.9540 Digital_Decay_and_the_Structural_Cure
+ 5 ( 20) 0.9564 Why_Smarter_AI_Bankrupts_Compute_Budgets
+31 ( 20) 0.9453 Friction_is_the_only_proof_of_reality
+14 ( 16) 0.9517 The_Geometric_Impossibility_of_AI_Alignment
+13 ( 14) 0.9543 Why-data-centers-must-mimic-trees
+26 ( 14) 0.9433 The_math_of_printing_human_voices
+ 9 ( 13) 0.9531 Why_Your_Keyboard_Is_an_Instrument
+10 ( 12) 0.9729 Replacing_Parentheses_with_Spherepop_Calculus
+17 ( 10) 0.9714 Why_AI_Models_Fail_Physical_Planning
+ 6 (  8) 0.9933 لماذا_يستقر_اللهب_وينهار_الحجر
+23 (  5) 0.9394 Undeviginti_milliones_textuum_et_mens_humana
+20 (  4) 0.9763 Pristine_Cosmic_Blueprints_the_Early_Universe
+29 (  4) 0.9649 Articulatory_Ease_in_the_Arabic_Script
+
+All clustering resolutions completed.

@@ -52,11 +52,11 @@ matrix = np.load(
 
 ids = [r["recording_id"] for r in records]
 
-assert len(ids) == len(set(ids)) == 850
+assert len(ids) == len(set(ids)) == 839
 assert ids == [
     r["recording_id"] for r in population
 ]
-assert matrix.shape == (850, 768)
+assert matrix.shape == (839, 768)
 assert np.isfinite(matrix).all()
 assert np.allclose(
     np.linalg.norm(matrix, axis=1),
@@ -156,7 +156,7 @@ for k in RESOLUTIONS:
         for r in lexical_rows
     }
 
-    assert len(lexical_rows) == 850
+    assert len(lexical_rows) == 839
     assert set(lexical) == set(ids)
 
     lexical_labels = np.asarray([

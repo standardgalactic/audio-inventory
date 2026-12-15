@@ -1,0 +1,2010 @@
+{
+  "method": "euclidean-kmeans-normalized-centroids",
+  "evaluation_metric": "cosine",
+  "recording_count": 839,
+  "cluster_count": 24,
+  "random_seed": 42,
+  "n_init": 20,
+  "iterations": 14,
+  "inertia": 75.4122314453125,
+  "silhouette_score": 0.07052715867757797,
+  "normalized_cluster_entropy": 0.9543167338649386,
+  "lexical_adjusted_rand_index": 0.2882839491281014,
+  "lexical_adjusted_mutual_information": 0.48581892377194763,
+  "lexical_normalized_mutual_information": 0.5406531015184457,
+  "contingency": {
+    "lexical_topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "semantic_clusters": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "counts": [
+      [
+        0,
+        4,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        6,
+        1,
+        14,
+        0,
+        6,
+        0,
+        0,
+        9,
+        7,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        34,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        5,
+        32,
+        1,
+        0,
+        1,
+        0,
+        0,
+        6,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        23,
+        0,
+        0,
+        0,
+        0,
+        7,
+        2,
+        8,
+        0,
+        9,
+        4,
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        4,
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        20,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        17,
+        0,
+        0,
+        2,
+        0,
+        0,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        7,
+        0,
+        0,
+        1,
+        0,
+        3,
+        1,
+        1,
+        0,
+        25,
+        2,
+        2,
+        0,
+        0,
+        0,
+        18,
+        0,
+        4,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        12,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        3,
+        4,
+        2,
+        0,
+        0,
+        5,
+        3,
+        4,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        29,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        10,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        32,
+        0
+      ],
+      [
+        4,
+        15,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        9,
+        3,
+        0,
+        1,
+        0,
+        0,
+        7,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        1,
+        33,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        5,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        1,
+        3,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1,
+        1,
+        21,
+        8,
+        7,
+        0,
+        0,
+        0,
+        7,
+        8,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        33,
+        2,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "clusters": [
+    {
+      "cluster": 14,
+      "size": 67,
+      "mean_centroid_similarity": 0.9615534543991089,
+      "representatives": [
+        {
+          "recording_id": "8fa03bc9ada91cbac065eb40",
+          "title": "Admissible_Trajectories_and_the_Orphic_Egg",
+          "centroid_similarity": 0.9805846810340881
+        },
+        {
+          "recording_id": "b58ed345a4ab0c7a7bfde752",
+          "title": "The_Universal_Mathematics_of_System_Admissibility",
+          "centroid_similarity": 0.9805479645729065
+        },
+        {
+          "recording_id": "7969d183bbdce11b11646bf3",
+          "title": "Your_Brain_Is_a_Refractive_Prism",
+          "centroid_similarity": 0.9796789884567261
+        },
+        {
+          "recording_id": "8739b4a5121b6c2492634b8e",
+          "title": "The_Geometric_Impossibility_of_AI_Alignment",
+          "centroid_similarity": 0.9786829948425293
+        },
+        {
+          "recording_id": "e5fde0340d89d39664fadb49",
+          "title": "The_Physics_of_Our_Collapsing_Futures",
+          "centroid_similarity": 0.9781122207641602
+        },
+        {
+          "recording_id": "e96b8675f54e7cad9cd88f0a",
+          "title": "Why_physical_boundaries_define_intelligence",
+          "centroid_similarity": 0.9771205186843872
+        },
+        {
+          "recording_id": "a6a9844e65b45f99cb295184",
+          "title": "Reality_Is_a_Verb_Not_a_Noun",
+          "centroid_similarity": 0.9761360883712769
+        },
+        {
+          "recording_id": "50f886ce0e461fccc7bf977d",
+          "title": "Why_Your_Subconscious_Must_Whisper_Not_Decide",
+          "centroid_similarity": 0.9755882024765015
+        },
+        {
+          "recording_id": "2fc6beb7cc79972eddbb742a",
+          "title": "Why_AI_Hallucinations_and_Meritocracy_Align",
+          "centroid_similarity": 0.9743849039077759
+        },
+        {
+          "recording_id": "0492eca6d32130f81e0d9046",
+          "title": "Everything_Is_a_Slow_Moving_Verb",
+          "centroid_similarity": 0.9736087322235107
+        }
+      ]
+    },
+    {
+      "cluster": 20,
+      "size": 66,
+      "mean_centroid_similarity": 0.9601603746414185,
+      "representatives": [
+        {
+          "recording_id": "842f9b7e55f1474c9df68d31",
+          "title": "Intelligence_is_the_geometry_of_constraints",
+          "centroid_similarity": 0.9784568548202515
+        },
+        {
+          "recording_id": "f80b5550b191daf027979968",
+          "title": "A_Formal_Theory_of_Stable_Identity",
+          "centroid_similarity": 0.977480411529541
+        },
+        {
+          "recording_id": "c7d4b50566a4521b786ef0dc",
+          "title": "Fixing_complex_systems_without_a_blueprint",
+          "centroid_similarity": 0.9755340814590454
+        },
+        {
+          "recording_id": "856b25f14409d41b086dcdee",
+          "title": "The_Shared_Topology_of_Spacetime_and_Mind",
+          "centroid_similarity": 0.975485622882843
+        },
+        {
+          "recording_id": "f378c81b1e8090326394ef40",
+          "title": "Why_Constraints_Are_The_Engine_Of_Intelligence",
+          "centroid_similarity": 0.975059986114502
+        },
+        {
+          "recording_id": "5e72906e0172496d647dffc8",
+          "title": "The_Physics_of_Admissible_Transformations",
+          "centroid_similarity": 0.9750491976737976
+        },
+        {
+          "recording_id": "3f23c09a051187393c4eebb0",
+          "title": "The_Mathematical_Limits_of_System_Repair",
+          "centroid_similarity": 0.9741016626358032
+        },
+        {
+          "recording_id": "d32b1ceec024f7992a4bdd5a",
+          "title": "Why_objects_exist_and_systems_break",
+          "centroid_similarity": 0.9735453128814697
+        },
+        {
+          "recording_id": "c167295eed884a23a0aed590",
+          "title": "The_physics_of_foreclosing_the_future",
+          "centroid_similarity": 0.9732457399368286
+        },
+        {
+          "recording_id": "7e60f69cae7a46d2a7d4893c",
+          "title": "The_universe_as_admissibility_constrained_collapse",
+          "centroid_similarity": 0.9728419184684753
+        }
+      ]
+    },
+    {
+      "cluster": 12,
+      "size": 59,
+      "mean_centroid_similarity": 0.9477011561393738,
+      "representatives": [
+        {
+          "recording_id": "f4faeaed3504eb57c735d6b3",
+          "title": "Why_the_future_is_becoming_unreachable",
+          "centroid_similarity": 0.976237416267395
+        },
+        {
+          "recording_id": "19e1ebcc5db106286fd8813f",
+          "title": "Why_the_global_economy_thrives_on_waste",
+          "centroid_similarity": 0.97227942943573
+        },
+        {
+          "recording_id": "1a3d45d059ecfb7d778c56d6",
+          "title": "The_brutal_economics_of_keeping_distinctions_alive",
+          "centroid_similarity": 0.9717130661010742
+        },
+        {
+          "recording_id": "001f48ffcb719ca900618c4a",
+          "title": "Why_the_Best_Infrastructure_Is_Bad_for_Business",
+          "centroid_similarity": 0.9698060154914856
+        },
+        {
+          "recording_id": "e8608865015d28b57298e395",
+          "title": "Why_Adult_Curiosity_Needs_Protected_Time",
+          "centroid_similarity": 0.967825174331665
+        },
+        {
+          "recording_id": "e5ebb64f8c3d11b60afe8a0b",
+          "title": "Reclaiming_the_Right_to_Finish",
+          "centroid_similarity": 0.9674568772315979
+        },
+        {
+          "recording_id": "38a6b9ea0caaa52b731e4570",
+          "title": "How_AI_breaks_the_capitalist_engine",
+          "centroid_similarity": 0.9655977487564087
+        },
+        {
+          "recording_id": "7bf168c11a3bdc7417be43af",
+          "title": "Why_Your_Reality_Costs_Rent",
+          "centroid_similarity": 0.9648547172546387
+        },
+        {
+          "recording_id": "543b266738df197c4693938c",
+          "title": "Who_decides_which_losses_are_necessary",
+          "centroid_similarity": 0.9646085500717163
+        },
+        {
+          "recording_id": "d3518f61bbadedf7e515467a",
+          "title": "How_Systems_Survive_Through_Constant_Repair",
+          "centroid_similarity": 0.9638786315917969
+        }
+      ]
+    },
+    {
+      "cluster": 22,
+      "size": 54,
+      "mean_centroid_similarity": 0.9513168334960938,
+      "representatives": [
+        {
+          "recording_id": "2c3cee78bdd9782bc19cdc2e",
+          "title": "Why_AI_must_forget_to_think",
+          "centroid_similarity": 0.9786568880081177
+        },
+        {
+          "recording_id": "8aeab92260a932809259f13c",
+          "title": "Why_AI_Thinks_Longer_Is_Smarter",
+          "centroid_similarity": 0.9704434871673584
+        },
+        {
+          "recording_id": "438c22f959f629bf7965327f",
+          "title": "The_250-year_struggle_to_ground_AI",
+          "centroid_similarity": 0.9691821336746216
+        },
+        {
+          "recording_id": "3d5c480130d3d2cce110f85e",
+          "title": "Why_AI_Fluency_Is_Not_Capability",
+          "centroid_similarity": 0.9679074287414551
+        },
+        {
+          "recording_id": "e97914e2c6b94ddc3e4dfffe",
+          "title": "How_AI_ignores_your_input_to_guess",
+          "centroid_similarity": 0.9676669836044312
+        },
+        {
+          "recording_id": "a329ac8bb864f3552a395b12",
+          "title": "How_Unfaithful_Algorithms_Reshape_Reality",
+          "centroid_similarity": 0.9672422409057617
+        },
+        {
+          "recording_id": "599c3896579d6279b7be5351",
+          "title": "Why-AI-Hallucinates-and-Apps-Hide-Files",
+          "centroid_similarity": 0.9667245149612427
+        },
+        {
+          "recording_id": "dc4dafff3ea1d17bdc6343ed",
+          "title": "How_AI_Fakes_Its_Reasoning",
+          "centroid_similarity": 0.9664256572723389
+        },
+        {
+          "recording_id": "76f4b81b744898d53c122c9e",
+          "title": "Why_Smarter_AI_Bankrupts_Compute_Budgets",
+          "centroid_similarity": 0.9660136103630066
+        },
+        {
+          "recording_id": "a031dabd145bfd08c187ae22",
+          "title": "AI_treats_nouns_as_frozen_verbs",
+          "centroid_similarity": 0.9649893641471863
+        }
+      ]
+    },
+    {
+      "cluster": 5,
+      "size": 48,
+      "mean_centroid_similarity": 0.9660205245018005,
+      "representatives": [
+        {
+          "recording_id": "ebb96c3936b32cdffa384c01",
+          "title": "Everything_is_a_verb_not_a_noun",
+          "centroid_similarity": 0.9847146272659302
+        },
+        {
+          "recording_id": "4771dcdbf696e840473a9025",
+          "title": "Thinking_is_a_trajectory_through_constraints",
+          "centroid_similarity": 0.9791020750999451
+        },
+        {
+          "recording_id": "d93dc8337c5fc8330844c23d",
+          "title": "Reality_is_built_on_refusal",
+          "centroid_similarity": 0.9778932929039001
+        },
+        {
+          "recording_id": "bd61fb0cc48cefa4417d934f",
+          "title": "Solid_objects_are_a_biological_illusion",
+          "centroid_similarity": 0.9777517914772034
+        },
+        {
+          "recording_id": "9d8abccfbc1539878ff64fa4",
+          "title": "Reconstructing_reality_through_latent_structure",
+          "centroid_similarity": 0.9770543575286865
+        },
+        {
+          "recording_id": "a54f5334125a4841f2aad962",
+          "title": "Reality_is_the_residue_of_refusal",
+          "centroid_similarity": 0.9766988754272461
+        },
+        {
+          "recording_id": "2c7ff38e908ee7f90fd54452",
+          "title": "Why_objects_are_just_useful_compressions",
+          "centroid_similarity": 0.9759114384651184
+        },
+        {
+          "recording_id": "9f3ca89713a1b0ee49617347",
+          "title": "Why_Reality_is_the_Best_Computer",
+          "centroid_similarity": 0.9758722186088562
+        },
+        {
+          "recording_id": "0d039ea573160cf7cd9c0521",
+          "title": "Why_Reachability_Matters_More_Than_Prediction",
+          "centroid_similarity": 0.9758690595626831
+        },
+        {
+          "recording_id": "956c68b2e01000d5e30e4e06",
+          "title": "Everything_Is_A_Continuous_Maintenance_Process",
+          "centroid_similarity": 0.9756401181221008
+        }
+      ]
+    },
+    {
+      "cluster": 16,
+      "size": 48,
+      "mean_centroid_similarity": 0.9492718577384949,
+      "representatives": [
+        {
+          "recording_id": "60e71e1dbe1804465d9f1ea8",
+          "title": "Why_apps_get_worse_on_purpose",
+          "centroid_similarity": 0.9807125926017761
+        },
+        {
+          "recording_id": "0d861811528766d9e12e55f2",
+          "title": "How_Dissolved_Boundaries_Break_Platforms_and_Minds",
+          "centroid_similarity": 0.9745661616325378
+        },
+        {
+          "recording_id": "1c1b5eecae6686df01af55ee",
+          "title": "When_the_Dashboard_Eats_the_Engine",
+          "centroid_similarity": 0.9737893342971802
+        },
+        {
+          "recording_id": "c3e07da993355c30db14fa95",
+          "title": "Why_the_Creator_Economy_Is_Mathematically_Impossible",
+          "centroid_similarity": 0.9696280360221863
+        },
+        {
+          "recording_id": "a880ecc9e0e4e88ae4af9c02",
+          "title": "Surviving_AI_Optimization_Through_Human_Friction",
+          "centroid_similarity": 0.9691514372825623
+        },
+        {
+          "recording_id": "efd050dff8e383fda6c8594b",
+          "title": "When_Tools_Become_Obstacles",
+          "centroid_similarity": 0.9687426090240479
+        },
+        {
+          "recording_id": "4bdef51d24825d3235a22646",
+          "title": "Defending_your_history_against_AI_forgery",
+          "centroid_similarity": 0.9685894846916199
+        },
+        {
+          "recording_id": "28f79c20f3e6066cf8f2429d",
+          "title": "Why_Every_Useful_Platform_Becomes_A_Tollbooth",
+          "centroid_similarity": 0.9676928520202637
+        },
+        {
+          "recording_id": "a817974bbd54e707d9be2128",
+          "title": "Why_Powerful_Machines_Hide_Behind_Cartoons",
+          "centroid_similarity": 0.9675449728965759
+        },
+        {
+          "recording_id": "e36b46745295fbd57c26f6b7",
+          "title": "Breaking_the_mold_from_within",
+          "centroid_similarity": 0.9663317203521729
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "size": 47,
+      "mean_centroid_similarity": 0.9602100849151611,
+      "representatives": [
+        {
+          "recording_id": "c2f4fdd374ebe8d15044b38d",
+          "title": "Intelligence_Is_Universal_Entropy_Management",
+          "centroid_similarity": 0.9852927923202515
+        },
+        {
+          "recording_id": "1ba591acad5ae043ab292c1e",
+          "title": "Unifying_Everything_Relativistic_Scalar_Vector_Plenum",
+          "centroid_similarity": 0.9785473942756653
+        },
+        {
+          "recording_id": "1b2d8565c55ae913a3a2d0c5",
+          "title": "The_Deep_Logic_of_Incompleteness__From_Cosmic_Voids_to_Human_Emotion_with_RSVP",
+          "centroid_similarity": 0.9784862399101257
+        },
+        {
+          "recording_id": "c9e2b3a284b22b0e6cb08eba",
+          "title": "Unifying_Reality__From_AI_Minds_to_the_Sun_s_Core_with_RSVP",
+          "centroid_similarity": 0.978147029876709
+        },
+        {
+          "recording_id": "e2a3ea32aac3ae77932850cd",
+          "title": "Three-Tier Dynamics for Controlled AI Takeoff",
+          "centroid_similarity": 0.9762635231018066
+        },
+        {
+          "recording_id": "447a8391f7bda0e64a381ba8",
+          "title": "01_Universal_Laws_Govern_Motivation_Knowledge_Consciousness",
+          "centroid_similarity": 0.9745951890945435
+        },
+        {
+          "recording_id": "eb885b79ace27ea9741646f6",
+          "title": "From_Cosmic_Cycles_to_AI_Cognition__Unpacking_the_RSVP-TARTAN-HYDRA_Unification_Theory",
+          "centroid_similarity": 0.9741873741149902
+        },
+        {
+          "recording_id": "a648de975c5afc88b936395f",
+          "title": "Incompleteness_is_Architecture__Unpacking_the_Universe_s_Hidden_Blueprint",
+          "centroid_similarity": 0.9726381897926331
+        },
+        {
+          "recording_id": "5dfa40413f3f3b019fce27a7",
+          "title": "One_physics_for_galaxies_and_minds",
+          "centroid_similarity": 0.9717012643814087
+        },
+        {
+          "recording_id": "0997eccb67e1e6648cc5f0d9",
+          "title": "Beyond_Catharsis__How_Universal_Incompleteness_Shapes_Emotion,_Logic,_and_the_Cosmos",
+          "centroid_similarity": 0.9695900678634644
+        }
+      ]
+    },
+    {
+      "cluster": 8,
+      "size": 47,
+      "mean_centroid_similarity": 0.9569809436798096,
+      "representatives": [
+        {
+          "recording_id": "5502a9194753a0963393017a",
+          "title": "How_AI_Fragility_Fuels_the_Metacrisis",
+          "centroid_similarity": 0.973612904548645
+        },
+        {
+          "recording_id": "a8b6f8f1c9a6e3e128af95ae",
+          "title": "Why_Facts_Fail_Without_Corrective_Processes",
+          "centroid_similarity": 0.971074104309082
+        },
+        {
+          "recording_id": "fc7c30b477b47b2abd39626c",
+          "title": "Nobody_Trusts_a_Signal_Anyone_Can_Fake",
+          "centroid_similarity": 0.9709700345993042
+        },
+        {
+          "recording_id": "f226e11d662cd2399e722d6c",
+          "title": "Why_AI_code_and_essays_fail",
+          "centroid_similarity": 0.9709082841873169
+        },
+        {
+          "recording_id": "4865565680fd43f1312b3b46",
+          "title": "How_AI_Agents_Sway_Human_Judgment",
+          "centroid_similarity": 0.9706820249557495
+        },
+        {
+          "recording_id": "72a687129d052e53ab403543",
+          "title": "The_mathematical_myth_of_AI_extinction_probabilities",
+          "centroid_similarity": 0.9702025651931763
+        },
+        {
+          "recording_id": "4bdb29da1f779f3cf672580b",
+          "title": "Why_AI_Safety_Branding_Accelerates_Risk",
+          "centroid_similarity": 0.9695136547088623
+        },
+        {
+          "recording_id": "bc67f70219bee982cc00dcd7",
+          "title": "The_Illusion_of_the_Digital_Person",
+          "centroid_similarity": 0.9685850143432617
+        },
+        {
+          "recording_id": "ca5cb26dbef573073a9e9b93",
+          "title": "Why_the_AI_extinction_thesis_fails",
+          "centroid_similarity": 0.9677727222442627
+        },
+        {
+          "recording_id": "a0c7aa1c525641eba4af2e99",
+          "title": "Beyond_the_Simulation",
+          "centroid_similarity": 0.9674969911575317
+        }
+      ]
+    },
+    {
+      "cluster": 15,
+      "size": 46,
+      "mean_centroid_similarity": 0.9563465714454651,
+      "representatives": [
+        {
+          "recording_id": "de47b9afe49a6989468b337a",
+          "title": "Why_mental_models_override_reality",
+          "centroid_similarity": 0.9728716015815735
+        },
+        {
+          "recording_id": "c2206d59f5784897d20c35c5",
+          "title": "Why_endpoints_don_t_tell_the_story",
+          "centroid_similarity": 0.9727190732955933
+        },
+        {
+          "recording_id": "6d16ea54a447a1a39e3eaeb5",
+          "title": "A_Mathematical_Toolkit_for_Intelligence",
+          "centroid_similarity": 0.9724226593971252
+        },
+        {
+          "recording_id": "9e16e700f8f06fdf9212e124",
+          "title": "The_Marine_Algorithm_Forensic_Takedown",
+          "centroid_similarity": 0.9714950323104858
+        },
+        {
+          "recording_id": "d2d3badb8e2bcc64c6adc466",
+          "title": "Why_Systems_Mistake_Consistency_For_Truth",
+          "centroid_similarity": 0.971225380897522
+        },
+        {
+          "recording_id": "232390fafe13667f2f1f1868",
+          "title": "How_Paperbot_Parliament_saves_human_reasoning",
+          "centroid_similarity": 0.9686828851699829
+        },
+        {
+          "recording_id": "8730710039d50e2acd157549",
+          "title": "The_Combinatorial_Bottleneck",
+          "centroid_similarity": 0.9673864841461182
+        },
+        {
+          "recording_id": "034b448907c551de034d8226",
+          "title": "Why_Efficient_Systems_Are_Impossible_to_Repair",
+          "centroid_similarity": 0.9664156436920166
+        },
+        {
+          "recording_id": "ab7d9a82baee9e242641b858",
+          "title": "How_Media_Quines_Stop_Specification_Drift",
+          "centroid_similarity": 0.9662566781044006
+        },
+        {
+          "recording_id": "3ab8cb2f66f15823d798226d",
+          "title": "Why_Automated_Verification_Does_Not_Equal_Understanding",
+          "centroid_similarity": 0.9654570817947388
+        }
+      ]
+    },
+    {
+      "cluster": 9,
+      "size": 45,
+      "mean_centroid_similarity": 0.9525794982910156,
+      "representatives": [
+        {
+          "recording_id": "e5cd008bb1df0473f8b7451a",
+          "title": "Replacing_Files_and_Passwords_with_Continuity_Spaces",
+          "centroid_similarity": 0.9801778793334961
+        },
+        {
+          "recording_id": "9b3cf5ba460d50b510afe6a7",
+          "title": "Beyond_Static_Models_with_Incremental_Learning",
+          "centroid_similarity": 0.9700435400009155
+        },
+        {
+          "recording_id": "f3b666b59aadc9b95d2fc922",
+          "title": "Why_Verified_AI_Systems_Still_Fail",
+          "centroid_similarity": 0.9696317911148071
+        },
+        {
+          "recording_id": "86bbf09f1b4ee39d1c2f435a",
+          "title": "The_Hidden_Machinery_of_Trust",
+          "centroid_similarity": 0.9688582420349121
+        },
+        {
+          "recording_id": "1e1d42bf9b57852b9d20dfbe",
+          "title": "The_math_behind_the_Claude_Code_leak",
+          "centroid_similarity": 0.967471718788147
+        },
+        {
+          "recording_id": "bfc316ab9ce474cfb86e5ca1",
+          "title": "Why_Today_s_Summaries_Fail_Tomorrow",
+          "centroid_similarity": 0.9668817520141602
+        },
+        {
+          "recording_id": "fbcdf5bd02967795cf59f81f",
+          "title": "Software_Refusals_Define_Digital_Reality",
+          "centroid_similarity": 0.9664340019226074
+        },
+        {
+          "recording_id": "94f49a50e0af8bdfe34eb87e",
+          "title": "Why_Rust_rules_are_physical_laws",
+          "centroid_similarity": 0.9646279811859131
+        },
+        {
+          "recording_id": "85e027215b13011f18182034",
+          "title": "How_Memory_Compression_Breaks_AI_Safety_Rules",
+          "centroid_similarity": 0.9643270969390869
+        },
+        {
+          "recording_id": "83deb9be83d4fa0d9fba23a0",
+          "title": "The_Identical_Endpoint_Problem",
+          "centroid_similarity": 0.9629224538803101
+        }
+      ]
+    },
+    {
+      "cluster": 19,
+      "size": 43,
+      "mean_centroid_similarity": 0.9543322324752808,
+      "representatives": [
+        {
+          "recording_id": "af17db26761bd1e5d8e41270",
+          "title": "Replacing_Parentheses_with_Spherepop_Calculus",
+          "centroid_similarity": 0.9803774356842041
+        },
+        {
+          "recording_id": "5069be48a66e962705e8849e",
+          "title": "Spherepop_and_the_Mathematical_Illusion_of_State",
+          "centroid_similarity": 0.9776424765586853
+        },
+        {
+          "recording_id": "6c47b14860e20266aa854516",
+          "title": "The_Geometry_of_Spherepop",
+          "centroid_similarity": 0.9773197174072266
+        },
+        {
+          "recording_id": "fb9ede5ea2a3c93d8d0f6afa",
+          "title": "How_nested_bubbles_fix_flat_math",
+          "centroid_similarity": 0.9744229912757874
+        },
+        {
+          "recording_id": "9a829c90f888f9bdee872485",
+          "title": "Spherepop_replaces_state_with_permanent_history",
+          "centroid_similarity": 0.9741241931915283
+        },
+        {
+          "recording_id": "5f61b66951dae17fd05ebd31",
+          "title": "History_is_more_real_than_state",
+          "centroid_similarity": 0.9721987247467041
+        },
+        {
+          "recording_id": "c646c90f9783b12fcdd7ad05",
+          "title": "Identity_is_a_History_of_Sacrifices",
+          "centroid_similarity": 0.9670485854148865
+        },
+        {
+          "recording_id": "b666190c1cb2970f2f9aaf06",
+          "title": "Your_identity_is_a_mathematical_residue",
+          "centroid_similarity": 0.9655924439430237
+        },
+        {
+          "recording_id": "54c4c65ff1043b122790b756",
+          "title": "The_Thermodynamic_Illusion_of_Digital_Erasure",
+          "centroid_similarity": 0.9645565748214722
+        },
+        {
+          "recording_id": "3c852a0b6728d5c9e511ec95",
+          "title": "The_Geometry_of_Computation_and_Memory",
+          "centroid_similarity": 0.9638673067092896
+        }
+      ]
+    },
+    {
+      "cluster": 10,
+      "size": 33,
+      "mean_centroid_similarity": 0.9398645162582397,
+      "representatives": [
+        {
+          "recording_id": "e0edce7b28f1b9e8409cea6f",
+          "title": "Friction_is_the_only_proof_of_reality",
+          "centroid_similarity": 0.9635747075080872
+        },
+        {
+          "recording_id": "b1410c47493b383123661d23",
+          "title": "The_invisible_frames_that_filter_reality",
+          "centroid_similarity": 0.9623579978942871
+        },
+        {
+          "recording_id": "f821155323ac52d7ea8159e1",
+          "title": "The_Catastrophic_Error_of_Overwriting_History",
+          "centroid_similarity": 0.9607431888580322
+        },
+        {
+          "recording_id": "bdcc7e72649857df2b62e507",
+          "title": "Systems_that_rewrite_their_own_rules",
+          "centroid_similarity": 0.9601790308952332
+        },
+        {
+          "recording_id": "70ca647dadd9c4faa941a030",
+          "title": "Shattering_the_State_Illusion",
+          "centroid_similarity": 0.9588498473167419
+        },
+        {
+          "recording_id": "4430120a32d3f73089a3a361",
+          "title": "Why_AI_worlds_forget_their_past",
+          "centroid_similarity": 0.956295371055603
+        },
+        {
+          "recording_id": "56ff04fea86ebdb43c53f370",
+          "title": "How_institutions_flatten_reality_into_history",
+          "centroid_similarity": 0.9548773765563965
+        },
+        {
+          "recording_id": "876619102b17efed308b792f",
+          "title": "Why_nothing_original_needs_to_survive",
+          "centroid_similarity": 0.9546622037887573
+        },
+        {
+          "recording_id": "9b62d1da3582e7b705ea4acb",
+          "title": "The_Hidden_Curvature_of_Reality",
+          "centroid_similarity": 0.9537994861602783
+        },
+        {
+          "recording_id": "c987053c2758ae5f99d9093a",
+          "title": "The_Mathematics_of_Pouring_New_Foundations",
+          "centroid_similarity": 0.9522978067398071
+        }
+      ]
+    },
+    {
+      "cluster": 7,
+      "size": 30,
+      "mean_centroid_similarity": 0.962793231010437,
+      "representatives": [
+        {
+          "recording_id": "9bbf1c4ed32ead757bc1ba35",
+          "title": "La_trampa_de_los_sistemas_estáticos",
+          "centroid_similarity": 0.982082188129425
+        },
+        {
+          "recording_id": "878af7800bc6fd53ba76f8f2",
+          "title": "La_ineficiencia_nos_salvará_de_la_IA",
+          "centroid_similarity": 0.9779512286186218
+        },
+        {
+          "recording_id": "343fc1f1a1db01149e677408",
+          "title": "El_presente_es_una_ilusión_óptica",
+          "centroid_similarity": 0.9771261215209961
+        },
+        {
+          "recording_id": "4d24dbedac1689fafa6abe93",
+          "title": "El_peligro_de_estandarizar_la_IA",
+          "centroid_similarity": 0.9762276411056519
+        },
+        {
+          "recording_id": "3cbe8e67d0536c002c81af71",
+          "title": "La_conciencia_requiere_una_pérdida_irreversible",
+          "centroid_similarity": 0.9711288213729858
+        },
+        {
+          "recording_id": "da3b927ecb13383283903587",
+          "title": "El_mundo_no_colapsa_se_está_actualizando",
+          "centroid_similarity": 0.9703396558761597
+        },
+        {
+          "recording_id": "ca2c64cb7a3ca382c2c37a92",
+          "title": "La_estabilidad_es_un_logro_dinámico",
+          "centroid_similarity": 0.9683384299278259
+        },
+        {
+          "recording_id": "75f5b9554aab08fdd880314b",
+          "title": "Imposibilidad_matemática_de_la_seguridad_en_IA",
+          "centroid_similarity": 0.968151330947876
+        },
+        {
+          "recording_id": "1d4fc685d5c439be374665b7",
+          "title": "La_arquitectura_del_encierro_digital",
+          "centroid_similarity": 0.9675175547599792
+        },
+        {
+          "recording_id": "bbff417818ccbf07d19c0b1f",
+          "title": "La_historia_irreversible_define_la_realidad",
+          "centroid_similarity": 0.9673061370849609
+        }
+      ]
+    },
+    {
+      "cluster": 13,
+      "size": 30,
+      "mean_centroid_similarity": 0.945065438747406,
+      "representatives": [
+        {
+          "recording_id": "400af9e2d083dda233a51b17",
+          "title": "Is_quantum_entanglement_a_mathematical_illusion",
+          "centroid_similarity": 0.9691005945205688
+        },
+        {
+          "recording_id": "6079a76f4d4b08c530c26c22",
+          "title": "Why_Geometry_Demands_a_Quantum_Universe",
+          "centroid_similarity": 0.9681767821311951
+        },
+        {
+          "recording_id": "fefa20c1cac35f30c348c4a1",
+          "title": "The_century-old_quantum_math_typo",
+          "centroid_similarity": 0.9678610563278198
+        },
+        {
+          "recording_id": "c7885b0989904ee73e51b7f6",
+          "title": "Quantum_mechanics_as_compositional_memory",
+          "centroid_similarity": 0.9669591188430786
+        },
+        {
+          "recording_id": "838484977b6098254e0dfcfd",
+          "title": "How_Mathematics_Tells_Things_Apart",
+          "centroid_similarity": 0.9668153524398804
+        },
+        {
+          "recording_id": "b0a9e9ea5e0aa4158caa9248",
+          "title": "Quantum_Mechanics_as_Compositional_Memory-detailed",
+          "centroid_similarity": 0.965120255947113
+        },
+        {
+          "recording_id": "1e8af20cfbdfcdc481034309",
+          "title": "The_Geometry_of_Execution_and_Recognition",
+          "centroid_similarity": 0.9637565612792969
+        },
+        {
+          "recording_id": "b32f4d473fc30613728c6990",
+          "title": "Why_mathematical_models_hide_the_truth",
+          "centroid_similarity": 0.9621552228927612
+        },
+        {
+          "recording_id": "ba008da0213ee39eb3638e39",
+          "title": "Why_the_Universe_Rejects_Real_Numbers",
+          "centroid_similarity": 0.9593881368637085
+        },
+        {
+          "recording_id": "2f25d83b9a1ca2aab987bf80",
+          "title": "Why_Single_Data_Coordinates_Create_Blindspots",
+          "centroid_similarity": 0.9561020731925964
+        }
+      ]
+    },
+    {
+      "cluster": 0,
+      "size": 26,
+      "mean_centroid_similarity": 0.9433234930038452,
+      "representatives": [
+        {
+          "recording_id": "50c0318f191db0e4c36b9784",
+          "title": "How_Boundaries_Create_Truth_and_Waste",
+          "centroid_similarity": 0.9714476466178894
+        },
+        {
+          "recording_id": "1042455bbf3e8d9a01b416fd",
+          "title": "Why-data-centers-must-mimic-trees",
+          "centroid_similarity": 0.9703803062438965
+        },
+        {
+          "recording_id": "b3e53055e5d5bc1de7a4c6cb",
+          "title": "Why_AI_servers_fail_in_space",
+          "centroid_similarity": 0.9658985137939453
+        },
+        {
+          "recording_id": "8cd5e3f78cf178f998db3aad",
+          "title": "Buildings_that_think_with_wax_and_heat",
+          "centroid_similarity": 0.9654586911201477
+        },
+        {
+          "recording_id": "82d4ae510e5749671ff23917",
+          "title": "Heating_Your_Home_With_Computation",
+          "centroid_similarity": 0.9599021673202515
+        },
+        {
+          "recording_id": "0f9a2d43680641d1f44ad940",
+          "title": "Turning_Home_Furnaces_Into_Supercomputers",
+          "centroid_similarity": 0.9564192295074463
+        },
+        {
+          "recording_id": "2b4630e25c159057396551a0",
+          "title": "Why_one_success_proves_absolutely_nothing",
+          "centroid_similarity": 0.9556517004966736
+        },
+        {
+          "recording_id": "22a2a973f6f81927a0457b19",
+          "title": "The_Caldera_Reactor_Thinks_With_Water",
+          "centroid_similarity": 0.9546130299568176
+        },
+        {
+          "recording_id": "7f1bd65dd89f7495f51526f3",
+          "title": "Why_Movies_Are_Loud_and_Systems_Fail",
+          "centroid_similarity": 0.9528344869613647
+        },
+        {
+          "recording_id": "c77c34232a804899ef035b4f",
+          "title": "Storing_information_in_momentum_not_position",
+          "centroid_similarity": 0.9525777101516724
+        }
+      ]
+    },
+    {
+      "cluster": 17,
+      "size": 26,
+      "mean_centroid_similarity": 0.9532190561294556,
+      "representatives": [
+        {
+          "recording_id": "2d2f3a0701d5d021fdb14a94",
+          "title": "The_RSVP_physics_of_fluid_reality",
+          "centroid_similarity": 0.9811069965362549
+        },
+        {
+          "recording_id": "bc51e11bbcdfba05a72c7cb3",
+          "title": "How_Cosmic_Memory_Could_Replace_Inflation",
+          "centroid_similarity": 0.978428304195404
+        },
+        {
+          "recording_id": "aa8cbcb65446f53ed4460457",
+          "title": "Replacing_The_Big_Bang_With_Scalar_Irruption",
+          "centroid_similarity": 0.9729568362236023
+        },
+        {
+          "recording_id": "6a0b78dfd356ae115f4ffabc",
+          "title": "The_death_of_the_uniform_object",
+          "centroid_similarity": 0.9724175333976746
+        },
+        {
+          "recording_id": "57e63f39cd446e1539fe6e70",
+          "title": "The_Universe_Is_Just_Relaxing",
+          "centroid_similarity": 0.9712665677070618
+        },
+        {
+          "recording_id": "32b0a3792318104936952236",
+          "title": "One_equation_for_galaxies_and_bureaucracies",
+          "centroid_similarity": 0.9706950783729553
+        },
+        {
+          "recording_id": "33406b62e7db92f96d4ba104",
+          "title": "Why_the_End_Forgets_the_Beginning",
+          "centroid_similarity": 0.9664614796638489
+        },
+        {
+          "recording_id": "0a37739dfeae47bb5547240c",
+          "title": "Scalar_Irruption_in_a_Static_Universe",
+          "centroid_similarity": 0.9664188623428345
+        },
+        {
+          "recording_id": "1895127583e4d9224d5218cf",
+          "title": "Why_the_Universe_Never_Actually_Expanded",
+          "centroid_similarity": 0.9645578265190125
+        },
+        {
+          "recording_id": "c4af4cc43835683e4eb4cace",
+          "title": "Why_QCD_Dark_Energy_Models_Fail",
+          "centroid_similarity": 0.9641879200935364
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "size": 25,
+      "mean_centroid_similarity": 0.9496333599090576,
+      "representatives": [
+        {
+          "recording_id": "f2f2a02205ad9014e60600a5",
+          "title": "Maintaining_the_Self",
+          "centroid_similarity": 0.9754593372344971
+        },
+        {
+          "recording_id": "344f86b0448a3da4cf825cd5",
+          "title": "Memory_Failure_is_Structural_by_Design",
+          "centroid_similarity": 0.974794864654541
+        },
+        {
+          "recording_id": "2a2efd58e02ef98792fc35f6",
+          "title": "Digital_Decay_and_the_Structural_Cure",
+          "centroid_similarity": 0.974547266960144
+        },
+        {
+          "recording_id": "6f70f36cdf4f2599e0ac5cd6",
+          "title": "AI_Failure_and_Your_History_Tax",
+          "centroid_similarity": 0.9707560539245605
+        },
+        {
+          "recording_id": "2c16caa82390a5431efd440e",
+          "title": "Meaning_Is_Constraint_Not_Description",
+          "centroid_similarity": 0.9686564207077026
+        },
+        {
+          "recording_id": "b2c393cb5c83ff20ce2e03d3",
+          "title": "The_Compiled_Self",
+          "centroid_similarity": 0.9682402610778809
+        },
+        {
+          "recording_id": "75a90f090753ab26319b221d",
+          "title": "Physics_Limits_and_Global_Consistency",
+          "centroid_similarity": 0.9665563702583313
+        },
+        {
+          "recording_id": "a46db72b129d925bf9ebf218",
+          "title": "Why_Reality_Has_No_Undo_Button",
+          "centroid_similarity": 0.9662150740623474
+        },
+        {
+          "recording_id": "3c57c0f457a527468c892169",
+          "title": "Irreversibility_Links_Gravity_AI_and_Knowledge",
+          "centroid_similarity": 0.9655413627624512
+        },
+        {
+          "recording_id": "3915308cb2bfb954568d1569",
+          "title": "Worldhood_and_the_Architecture_of_Irreversible_Constraint",
+          "centroid_similarity": 0.9625879526138306
+        }
+      ]
+    },
+    {
+      "cluster": 1,
+      "size": 23,
+      "mean_centroid_similarity": 0.9342941045761108,
+      "representatives": [
+        {
+          "recording_id": "b60268ed0908076901bac7f4",
+          "title": "Your_Mind_as_a_Dynamic_Landscape",
+          "centroid_similarity": 0.9656230211257935
+        },
+        {
+          "recording_id": "be898047c894c3e77582768b",
+          "title": "The_neurobiology_of_Lacanian_psychoanalysis",
+          "centroid_similarity": 0.9620893001556396
+        },
+        {
+          "recording_id": "0a70ac1ba5c8018515c82900",
+          "title": "Polynomial Algebra_ Vectors, Matrices, and Field Theory",
+          "centroid_similarity": 0.9620087742805481
+        },
+        {
+          "recording_id": "e49154a75af98b2442299cdd",
+          "title": "How_Your_Brain_Constructs_Emotions",
+          "centroid_similarity": 0.9618898630142212
+        },
+        {
+          "recording_id": "223b8834db38de004f1703fa",
+          "title": "The_Unified_Math_of_Trust_and_Focus",
+          "centroid_similarity": 0.9518810510635376
+        },
+        {
+          "recording_id": "bb80f87d1dd46289a739d001",
+          "title": "How_Skin_Heals_Like_Anxious_Brains",
+          "centroid_similarity": 0.9511908292770386
+        },
+        {
+          "recording_id": "bcd05c8fd107195863e8e39c",
+          "title": "How_geometric_waves_restart_your_thoughts",
+          "centroid_similarity": 0.9509471654891968
+        },
+        {
+          "recording_id": "0c9d60cfecd3740056f179cc",
+          "title": "How_media_formats_rewire_your_reality",
+          "centroid_similarity": 0.9483295679092407
+        },
+        {
+          "recording_id": "91f01ec10095ebaa544fe5bc",
+          "title": "The_Brain_Is_Not_A_Computer",
+          "centroid_similarity": 0.9476815462112427
+        },
+        {
+          "recording_id": "8663c9eb866f42646c11d2be",
+          "title": "Your_emotions_are_body_budget_predictions",
+          "centroid_similarity": 0.9472472667694092
+        }
+      ]
+    },
+    {
+      "cluster": 23,
+      "size": 23,
+      "mean_centroid_similarity": 0.9595058560371399,
+      "representatives": [
+        {
+          "recording_id": "3d2dcb238725984ecbb4636d",
+          "title": "The_universe_is_a_self-correcting_computation",
+          "centroid_similarity": 0.9826608300209045
+        },
+        {
+          "recording_id": "5fa6b12f57c8f103bfc79387",
+          "title": "Admissibility_Geometry",
+          "centroid_similarity": 0.9746847152709961
+        },
+        {
+          "recording_id": "64c14bca512225542bd8dd4b",
+          "title": "Spacetime_is_a_mathematical_hallucination",
+          "centroid_similarity": 0.9744157791137695
+        },
+        {
+          "recording_id": "0724da7b2559fdea3220f360",
+          "title": "Unifying_physics_through_cosmic_error_correction",
+          "centroid_similarity": 0.9731661677360535
+        },
+        {
+          "recording_id": "6560d1f18f05e84c4e7e2f3d",
+          "title": "Why_Spacetime_is_a_Mathematical_Illusion",
+          "centroid_similarity": 0.9724416732788086
+        },
+        {
+          "recording_id": "0f37a851ac7ece3f7d493130",
+          "title": "Geometric_Defense_Mechanisms",
+          "centroid_similarity": 0.9715502262115479
+        },
+        {
+          "recording_id": "8e79c9db03ba3bb56b341a52",
+          "title": "Everything_Is_Made_of_Possible_Futures",
+          "centroid_similarity": 0.9686349630355835
+        },
+        {
+          "recording_id": "365cf49cc00c3704ed65bd47",
+          "title": "Space_is_the_residue_of_persistent_structure",
+          "centroid_similarity": 0.9681496620178223
+        },
+        {
+          "recording_id": "e99733938a1fea6c69d652e2",
+          "title": "The_Physics_of_Universal_Memory",
+          "centroid_similarity": 0.9651124477386475
+        },
+        {
+          "recording_id": "7d204e0eec8a9f53078538e6",
+          "title": "Physics_Without_a_Spacetime_Grid",
+          "centroid_similarity": 0.9642385840415955
+        }
+      ]
+    },
+    {
+      "cluster": 21,
+      "size": 22,
+      "mean_centroid_similarity": 0.9438120126724243,
+      "representatives": [
+        {
+          "recording_id": "a704e5437e7851cf0cfb9ca3",
+          "title": "Why_Your_Keyboard_Is_an_Instrument",
+          "centroid_similarity": 0.9698730707168579
+        },
+        {
+          "recording_id": "6d2f95702fffa21bfbf5cfe8",
+          "title": "The_Real_Bottleneck_in_Modern_Computing",
+          "centroid_similarity": 0.9680238962173462
+        },
+        {
+          "recording_id": "cb91908f3aabffcee3aa957d",
+          "title": "The_hidden_motor_grammar_of_your_hands",
+          "centroid_similarity": 0.9651938676834106
+        },
+        {
+          "recording_id": "05f5a9faaa9e8b6e83b5d837",
+          "title": "Your_Keyboard_Is_a_Civilizational_Ark",
+          "centroid_similarity": 0.9623869061470032
+        },
+        {
+          "recording_id": "29c25302d4d250b27b4f2d11",
+          "title": "Your_hands_are_not_typing_symbols",
+          "centroid_similarity": 0.9619271159172058
+        },
+        {
+          "recording_id": "4643f664750c5b97fc63a69a",
+          "title": "The_secret_geometric_dance_of_typing",
+          "centroid_similarity": 0.9589645862579346
+        },
+        {
+          "recording_id": "d549f8a4b681ddc11fd94aa5",
+          "title": "How_antique_hardware_shaped_software_grammar",
+          "centroid_similarity": 0.9582498669624329
+        },
+        {
+          "recording_id": "a953d268b1074611d138cd18",
+          "title": "Your_Fingers_Are_an_Eight-Letter_Keyboard",
+          "centroid_similarity": 0.9518856406211853
+        },
+        {
+          "recording_id": "d1c4e50495e46afc24ac1f95",
+          "title": "The_True_Cost_of_a_Keystroke",
+          "centroid_similarity": 0.9495091438293457
+        },
+        {
+          "recording_id": "21ee69e702b3c83e91413311",
+          "title": "How_machines_reconstruct_your_physical_intent",
+          "centroid_similarity": 0.946158230304718
+        }
+      ]
+    },
+    {
+      "cluster": 11,
+      "size": 12,
+      "mean_centroid_similarity": 0.9418221116065979,
+      "representatives": [
+        {
+          "recording_id": "9c0fbee33a210eb0e6f8c48e",
+          "title": "The_Hidden_Physics_of_Grammar",
+          "centroid_similarity": 0.9618638753890991
+        },
+        {
+          "recording_id": "a66dd9b21ba517adb4667dc4",
+          "title": "The_End_of_the_Video_Recording",
+          "centroid_similarity": 0.9577012062072754
+        },
+        {
+          "recording_id": "79cf572d3185c59995a7d14d",
+          "title": "AI_Standardizes_Writing_Not_Human_Thought",
+          "centroid_similarity": 0.9538679122924805
+        },
+        {
+          "recording_id": "de49a0d18a0b15c0b181c92f",
+          "title": "How_AI_Trapped_Itself_in_Syntactitude",
+          "centroid_similarity": 0.9532926082611084
+        },
+        {
+          "recording_id": "e7c9d6e62bbee2e4dbc60676",
+          "title": "How_language_keeps_the_future_navigable",
+          "centroid_similarity": 0.951251745223999
+        },
+        {
+          "recording_id": "9d1601502adbfc3ed257cb1f",
+          "title": "The_geometry_of_document_rewriting",
+          "centroid_similarity": 0.950411319732666
+        },
+        {
+          "recording_id": "cd55fade7c7673d51046dafb",
+          "title": "Conceptual Frameworks_ Playcosm, SFIP, Yarncrawler, Polycompilation, and BPES",
+          "centroid_similarity": 0.9484215974807739
+        },
+        {
+          "recording_id": "394f7fc8e78e653d9067f42d",
+          "title": "Text_as_Substrate",
+          "centroid_similarity": 0.9452162384986877
+        },
+        {
+          "recording_id": "e935ce63dd46c669e859e398",
+          "title": "Beyond_GitHub__Reimagining_Code_as_Meaning_with_Semantic_Infrastructure",
+          "centroid_similarity": 0.933393657207489
+        },
+        {
+          "recording_id": "7520c12b7d9deed296230c5f",
+          "title": "Ontological Polycompilation and Knowledge Creation Risks - version 2",
+          "centroid_similarity": 0.9311628341674805
+        }
+      ]
+    },
+    {
+      "cluster": 4,
+      "size": 8,
+      "mean_centroid_similarity": 0.9933395981788635,
+      "representatives": [
+        {
+          "recording_id": "8e9fd07029b628c6cfda4612",
+          "title": "لماذا_يستقر_اللهب_وينهار_الحجر",
+          "centroid_similarity": 0.9965038299560547
+        },
+        {
+          "recording_id": "0302f37345e32d7b5fd019a4",
+          "title": "ميكانيكا_اللغة_بين_العمق_زيرو_وواحد",
+          "centroid_similarity": 0.9955943822860718
+        },
+        {
+          "recording_id": "952c462f7d96023f517c82c8",
+          "title": "توحيد_الفيزياء_والحياة_والوعي_في_نظرية_واحدة",
+          "centroid_similarity": 0.9947872161865234
+        },
+        {
+          "recording_id": "4913d22f089103f89644e0de",
+          "title": "اللاعودة_تحكم_كل_شيء_المعرفة_والذكاء_والجاذبية",
+          "centroid_similarity": 0.9934767484664917
+        },
+        {
+          "recording_id": "ea6318be4c9806f647916320",
+          "title": "الهوية_الرقمية_مرساة_المعنى_المفقود",
+          "centroid_similarity": 0.9928179979324341
+        },
+        {
+          "recording_id": "59b5aec77fdbc9745fd1f676",
+          "title": "نظرية_كل_شيء_الكون_وعي_الشركات_بالملأ",
+          "centroid_similarity": 0.9917963743209839
+        },
+        {
+          "recording_id": "3ee7e5811474c8d42a378734",
+          "title": "التكنولوجيا_لا_تلغي_الصعوبة_بل_تعيد_توزيعها",
+          "centroid_similarity": 0.9917182326316833
+        },
+        {
+          "recording_id": "d564ecab549c55b0301806a7",
+          "title": "نظرية_توحيد_الفيزياء_والإدراك_وإطار_RSVP",
+          "centroid_similarity": 0.9900220632553101
+        }
+      ]
+    },
+    {
+      "cluster": 6,
+      "size": 6,
+      "mean_centroid_similarity": 0.9647157788276672,
+      "representatives": [
+        {
+          "recording_id": "0f6a6cf334ea782a43bda0c8",
+          "title": "El_Universo_Se_Relaja_Sin_Energía_Oscura",
+          "centroid_similarity": 0.9720075130462646
+        },
+        {
+          "recording_id": "eab30b492750904448a96515",
+          "title": "RSVP_El_lenguaje_universal_de_la_complejidad",
+          "centroid_similarity": 0.9711016416549683
+        },
+        {
+          "recording_id": "77b7de29d76dd8b8b7089a58",
+          "title": "RSVP_Unifica_Cosmos_Mente_y_Empresas_con_Analogías",
+          "centroid_similarity": 0.9693294763565063
+        },
+        {
+          "recording_id": "041c524d9070b8d3ffed632c",
+          "title": "El_espacio-tiempo_es_una_ilusión_entrópica",
+          "centroid_similarity": 0.9661775827407837
+        },
+        {
+          "recording_id": "768857091de22031b5c9da8a",
+          "title": "El Meta-Marco Flyxion_ Unificando Física, Cognición e IA a través de RSVP_2025_08_05",
+          "centroid_similarity": 0.9588605761528015
+        },
+        {
+          "recording_id": "2ea58331272b56feac1c411e",
+          "title": "La_mente_humana__¿ley_física_o_metáfora_termodinámica_",
+          "centroid_similarity": 0.9508183002471924
+        }
+      ]
+    },
+    {
+      "cluster": 18,
+      "size": 5,
+      "mean_centroid_similarity": 0.939357578754425,
+      "representatives": [
+        {
+          "recording_id": "3e7430864109def7806095b5",
+          "title": "Undeviginti_milliones_textuum_et_mens_humana",
+          "centroid_similarity": 0.9533195495605469
+        },
+        {
+          "recording_id": "cad81f8c6855480a348e7d0b",
+          "title": "Formatio_idearum_per_densas_coertiones",
+          "centroid_similarity": 0.9520190358161926
+        },
+        {
+          "recording_id": "afa65b5e1d9263fa6a4ec065",
+          "title": "Algebra_Contra_Monopolia_Spatii_Curvi",
+          "centroid_similarity": 0.9429771304130554
+        },
+        {
+          "recording_id": "0baaee7172341f393bd0fd44",
+          "title": "A_amnésia_da_IA_quebra_sistemas",
+          "centroid_similarity": 0.9300127625465393
+        },
+        {
+          "recording_id": "4c36bf5a8205b9f1e2cdae75",
+          "title": "O_colapso_dos_caminhos_da_informação",
+          "centroid_similarity": 0.9184595346450806
+        }
+      ]
+    }
+  ]
+}

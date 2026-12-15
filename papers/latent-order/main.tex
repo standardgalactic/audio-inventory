@@ -1,0 +1,141 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,tabularx,float}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage[round]{natbib}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\setstretch{1.08}
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{0.2em}
+\renewcommand{\arraystretch}{1.15}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Rec}{R}
+\newcommand{\Perm}{\mathfrak{S}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Corpus}{\mathcal{C}}
+
+\title{
+    Latent Order in Semantic Representations\\[0.5em]
+    \large Continuity, Directionality, and the
+    Recoverability of Extended Discourse
+}
+
+\author{Flyxion\\Independent Researcher}
+\date{December 2026}
+
+
+\hypersetup{
+    pdftitle={Latent Order in Semantic Representations:
+        Continuity, Directionality, and the Recoverability
+        of Extended Discourse},
+    pdfauthor={Flyxion},
+    pdfsubject={Semantic organization and relational recoverability},
+    pdfkeywords={semantic representations, discourse organization,
+        sequence reconstruction, relational preservation,
+        positional decoding, semantic coherence}
+}
+
+\begin{document}
+
+\begin{titlepage}
+\maketitle
+\thispagestyle{empty}
+
+\vspace{1em}
+
+\begin{abstract}
+\noindent
+The preservation of semantic constituents does not
+necessarily entail the preservation of the organizational
+relations through which those constituents form an
+extended discourse. This study investigates the
+recoverability of such relations after their explicit
+sequential encoding has been removed. The experimental
+population comprises 839 recording families, approximately
+6.46 million words, 619.07 hours of recorded material,
+and 12,719 consecutive segment embeddings. Within-recording
+permutation experiments establish positive sequential
+coherence excess in 821 of 831 eligible recordings,
+with 747 classified as significant after exact short-sequence enumeration and multiple-comparison adjustment. Held-out directional estimation identifies
+a recurring representational displacement that remains
+detectable after progressive boundary removal.
+Recording-centred positional decoding attains mean
+pairwise order accuracy of 80.37 percent in a controlled
+population of 605 recordings, declining to 62.38 percent
+under extensive boundary removal. Reconstruction from
+unordered constituents reveals complementary operational
+properties of positional inference and semantic path
+optimization. A hybrid objective attains 80.81 percent
+ordinal accuracy and 29.95 percent directed adjacency
+recovery in the untrimmed condition, more than doubling
+the directed adjacency recovery of positional sorting.
+Chance-adjusted measurements reveal comparatively
+persistent local relational recovery despite substantial
+attenuation of global ordinal recoverability. The
+results motivate a distinction between explicit
+relational preservation and procedure-dependent
+inferential recoverability. A theoretical framework
+characterizes recoverability relative to representational
+transformations, admissible reconstruction procedures,
+relational evaluation functionals, and population
+regularities. The findings establish multiple forms
+of partial organizational recovery without implying
+unique reconstruction, model-independent semantic
+fidelity, or the recovery of logical necessity.
+\end{abstract}
+
+\vfill
+
+\noindent
+\textbf{Keywords:}
+semantic representation,
+latent order,
+relational recoverability,
+discourse organization,
+semantic compression,
+sequence reconstruction,
+directionality.
+
+\end{titlepage}
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+\clearpage
+
+\input{sections/01-introduction}
+\input{sections/02-mathematical-framework}
+\input{sections/03-corpus-and-provenance}
+\input{sections/04-representational-construction}
+\input{sections/05-global-semantic-organization}
+\input{sections/06-sequential-semantic-dependence}
+\input{sections/07-multiscale-organization}
+\input{sections/08-directional-semantic-organization}
+\input{sections/09-positional-decoding}
+\input{sections/10-sequence-reconstruction}
+\input{sections/11-normalized-recoverability}
+\input{sections/12-implications}
+\input{sections/13-limitations}
+\input{sections/14-conclusion}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

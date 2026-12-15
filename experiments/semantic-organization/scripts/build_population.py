@@ -191,10 +191,10 @@ if errors:
         "Population verification failed."
     )
 
-assert len(rows) == 850
-assert counts["primary"] == 748
-assert counts["supplementary"] == 102
-assert len({r["recording_id"] for r in rows}) == 850
+assert len(rows) == 839
+assert counts["primary"] == 739
+assert counts["supplementary"] == 100
+assert len({r["recording_id"] for r in rows}) == 839
 
 output = DEST / "inventories/population.tsv"
 

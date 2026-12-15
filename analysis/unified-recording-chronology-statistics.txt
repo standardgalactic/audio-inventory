@@ -1,0 +1,19 @@
+Unified recording chronology
+
+Recording families: 839
+Primary recordings: 739
+Supplementary recordings: 100
+Representative words: 6,462,036
+Representative duration: 619.07 hours
+Chronological coverage: 839
+Duration coverage: 839
+
+Chronological provenance:
+  earliest-observed-git-author-date: 100
+  embedded: 662
+  filesystem: 77
+
+Duration provenance:
+  original-acoustic-metadata: 739
+  published-audio-median: 23
+  timed-transcript-median: 77

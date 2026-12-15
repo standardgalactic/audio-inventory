@@ -45,7 +45,7 @@ vectors = np.load(
     DEST / "embeddings/segment-embeddings.npy"
 ).astype(np.float64)
 
-assert vectors.shape == (12850, 768)
+assert vectors.shape == (12719, 768)
 
 vectors /= np.linalg.norm(
     vectors, axis=1, keepdims=True

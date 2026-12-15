@@ -1,0 +1,142 @@
+\section{Corpus and Provenance}
+
+\subsection{Corpus construction}
+
+The experimental corpus comprises 839 recording families assembled from an inventory of extended audio presentations and their associated textual derivatives. NotebookLM is the principal presentation system in this corpus, generating conversational audio overviews from supplied research material; supplementary archival derivatives have heterogeneous provenance. The subject matter encompasses mathematics, theoretical physics, computation, epistemology, philosophy, economics, and related domains. The analytical unit is the recording family rather than the individual publication file. A single recording may be represented by multiple audio encodings, subtitle files, plain-text transcripts, or copies distributed across different publication repositories.
+
+Treating each such derivative as an independent recording would inflate the apparent population and introduce substantial duplication into the semantic analysis. The inventory therefore distinguishes the underlying recording family from its available representations.
+
+\subsection{Primary and supplementary populations}
+
+The corpus contains two provenance populations. The primary population comprises 739 recording families associated with inventoried original audio recordings. The supplementary population comprises 100 additional recording families reconstructed from publication residues, including transcripts, timed subtitle files, and published audio objects. The supplementary population extends the historical coverage of the corpus beyond the surviving inventory of original recordings. Its inclusion also introduces differences in provenance certainty, duration estimation, and the interpretation of chronological metadata. These differences are retained in the inventory rather than eliminated through a single undifferentiated provenance classification.
+
+\begin{table}[H]
+\centering
+\caption{Composition of the analytical corpus.
+Duration values are inventory estimates,
+with differing provenance across populations.}
+\label{tab:corpus-composition}
+\begin{tabular}{lrrr}
+\toprule
+Population & Families & Words & Hours\\
+\midrule
+Primary
+    & 739
+    & 5,819,119
+    & 555.71\\
+Supplementary
+    & 100
+    & 642,917
+    & 63.36\\
+\midrule
+Total
+    & 839
+    & 6,462,036
+    & 619.07\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The mean inventory duration is approximately 44.27 minutes per recording family. The mean lexical word count is approximately 7,702 words per family. These averages describe the assembled population and do not imply uniformity of recording duration, presentation format, or transcription quality.
+
+\subsection{Recording identity and derivative matching}
+
+Recording identity is established through a combination of filename normalization, content verification, transcript comparison, and provenance metadata. Filename normalization reduces differences arising from capitalization, punctuation, Unicode representation, and selected naming conventions. Filename agreement alone is not treated as sufficient evidence of content identity. Available textual derivatives are compared through normalized lexical representations and content hashes. Exact lexical agreement provides evidence that different publication files contain the same transcript content despite formatting differences. Approximate comparison is used to identify transcription variants and closely related publication derivatives. The supplementary population is organized into recording families using a conservative clustering procedure based upon transcript similarity and compatible presentation classifications.
+
+Partial overlap is not automatically treated as evidence of recording identity. Different presentations may discuss the same material, share terminology, or reproduce substantial portions of a common source without being derivatives of the same recording. The resulting family inventory is consequently an operational deduplication of the available evidence rather than a proof of complete historical recording identity.
+
+\subsection{Representative transcript selection}
+
+Each recording family is assigned a representative analytical transcript. Selection considers transcript completeness, agreement with other available derivatives, timed-transcript corroboration, and provenance. Formatting material and publication metadata are removed where appropriate before the construction of the analytical text. The representative transcript is retained as a separate content-verified object, allowing the analytical population to be reproduced without repeatedly retrieving the original publication repositories. This distinction between publication objects and analytical objects is important because a transcript may be transformed during normalization without ceasing to represent the same underlying recording. The inventory preserves the correspondence between the selected analytical object and its source evidence.
+
+Transcript selection does not guarantee perfect correspondence with the original acoustic signal. Automatic transcription errors, omissions, repetitions, and segmentation artefacts may remain. The experiments concern the available representative texts rather than an independently verified word-for-word reconstruction of every recording.
+
+\subsection{Historical coverage}
+
+The assembled inventory contains chronological evidence extending from May 2025 to December 2026. Chronological metadata are obtained from several sources, including embedded recording metadata, filesystem timestamps, and historical version-control records. These sources do not have identical evidential meaning. Embedded metadata may provide evidence associated with the creation of an audio object. Filesystem timestamps may instead reflect copying, modification, or acquisition. Historical version-control records establish that a publication object is associated with a recorded repository history, but their author timestamps are not independently verified recording or publication dates.
+
+\begin{table}[H]
+\centering
+\caption{Chronological evidence by source.}
+\label{tab:chronology-provenance}
+\begin{tabular}{lr}
+\toprule
+Chronology source & Families\\
+\midrule
+Embedded recording metadata & 662\\
+Filesystem timestamp & 77\\
+Earliest observed Git author date & 100\\
+\midrule
+Total & 839\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The earliest chronological evidence in the unified population is associated with May 11, 2025. The earliest primary recording chronology is associated with August 4, 2025. The supplementary population therefore contributes historical evidence that predates the surviving primary inventory. The resulting chronology is interpreted as an evidential ordering of the assembled archive. It is not assumed to constitute a complete or independently verified production history.
+
+\subsection{Duration provenance}
+
+Duration estimates are obtained from original acoustic metadata where available. For supplementary families, published audio durations or timed-transcript endpoints supply alternative estimates.
+
+\begin{table}[H]
+\centering
+\caption{Duration evidence by source.}
+\label{tab:duration-provenance}
+\begin{tabular}{lr}
+\toprule
+Duration source & Families\\
+\midrule
+Original acoustic metadata & 739\\
+Median published-audio duration & 23\\
+Median timed-transcript duration & 77\\
+\midrule
+Total & 839\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Published audio derivatives may differ in playback speed, encoding, or editing. A published duration therefore need not equal the duration of the original generated recording. Similarly, a subtitle endpoint measures the temporal extent represented by a timed transcript, which need not coincide exactly with the complete audio duration. The aggregate duration of approximately 619.07 hours should consequently be interpreted as an inventory-level estimate of the extent of the recorded discourse. The semantic experiments do not depend directly upon the accuracy of these duration estimates.
+
+\subsection{Lexical and segmentation word counts}
+
+Two distinct word-counting conventions are retained in the analytical inventory. The normalized lexical count is used in the description and comparison of transcript content. The whitespace-delimited count is used to construct consecutive embedding segments. The former yields 6,462,036 lexical words, whereas the latter yields 6,305,942 whitespace-delimited units. The difference arises from the counting and normalization conventions rather than the removal of an equivalent number of words from the corpus. These quantities must not be interchanged when describing the segmentation procedure.
+
+\subsection{Experimental eligibility}
+
+Different experiments require different minimum sequence lengths. A recording containing only a small number of segments may remain useful for global semantic classification while being unsuitable for boundary ablation or multiscale reconstruction. The analytical population is therefore distinguished from the eligible population of each experiment.
+
+\begin{table}[H]
+\centering
+\caption{Principal experimental populations.}
+\label{tab:experimental-populations}
+\begin{tabular}{lr}
+\toprule
+Experiment & Families\\
+\midrule
+Global semantic organization & 839\\
+Sequential coherence & 831\\
+Controlled chronological analysis & 735\\
+Boundary recurrence & 768\\
+Directional progression & 768\\
+Controlled interior directionality & 605\\
+Controlled positional decoding & 605\\
+Cross-topic positional decoding & 605\\
+Sequence reconstruction & 605\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The controlled interior experiments use a common population of recordings sufficiently long to support all selected trimming conditions. This prevents differences in recording eligibility from being mistaken for effects of boundary removal. It does not, however, eliminate every consequence of changing the number and identity of retained segments. The chronological regression analysis is restricted to eligible primary recordings in order to reduce the heterogeneity of chronological provenance.
+
+\subsection{Population dependence and
+generalizability}
+
+The corpus is not a random sample of all generated discourse. Its composition reflects the availability of recordings, the selection of source material, publication practices, and the survival of historical derivatives. Moreover, recording-family deduplication does not guarantee independence of source documents. Multiple recording families may originate from the same manuscript, related manuscripts, or successive revisions of a common research programme. Recording-level validation prevents the direct reuse of the same recording in training and testing, but it does not eliminate all source-level dependencies. The reported uncertainty estimates likewise use recordings as the principal resampling units. Their interpretation must therefore remain conditional upon the assembled population and the adopted independence assumptions.
+
+A more restrictive validation design would require a concordance between recording families and their underlying source documents. Such a concordance would permit source-grouped partitioning and resampling, and would help distinguish regularities inherited from source organization from those introduced by the presentation system.
+
+\subsection{Reproducibility and archival organization}
+
+The experimental materials are maintained in the version-controlled \texttt{audio-inventory} repository. The repository contains the representative transcript corpus, population inventories, semantic representations, experimental implementations, and recording-level and aggregate results. Content hashes provide a means of verifying the analytical transcripts against the declared population inventory. The embedding arrays are accompanied by index tables establishing the correspondence between recordings, segments, and numerical representations. This separation permits subsequent analysis of the published numerical representations without requiring regeneration of every embedding. The archival materials are available at \url{https://github.com/standardgalactic/audio-inventory}. The availability of the analytical corpus does not imply that all original audio objects or historical publication derivatives are included in the repository.
+
+The reproducibility claim concerns the preserved analytical population and the declared experimental procedures.

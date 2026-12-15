@@ -440,7 +440,10 @@ all_segments = np.asarray(
     all_segments, dtype=np.float32
 )
 
-assert centroids.shape == (850, DIMENSIONS)
+with (DEST / "inventories/population.tsv").open() as population_file:
+    expected_recordings = sum(1 for _ in population_file) - 1
+
+assert centroids.shape == (expected_recordings, DIMENSIONS)
 assert len(all_segments) == total_segments
 assert len(segment_rows) == total_segments
 

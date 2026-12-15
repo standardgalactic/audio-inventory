@@ -1,0 +1,23 @@
+{
+  "run_identity": "d07e58cb5e56d3b3ed3a3c837065b57def58f0d50da4e85c1de9638f5fa9ee78",
+  "manuscript_run_identity": "a57dfb4a3a9844914ac0e6d2c99f414f758bcacd43f459e5bdb3424ada1927bd",
+  "recordings": 839,
+  "total_chunks": 18677,
+  "total_words": 6305942,
+  "total_source_tokens": 8183873,
+  "recording_matrix_shape": [
+    839,
+    768
+  ],
+  "passage_matrix_shape": [
+    18677,
+    768
+  ],
+  "cache_hits": 0,
+  "generated_vectors": 0,
+  "api_calls": 0,
+  "elapsed_seconds": 3.855215744999441,
+  "matrix_sha256": "2afc25108c1d7581acc6c6c43d46184f8644f332177af801842de51668514c84",
+  "index_sha256": "8224f9e09a3b36ba4fc12a4a46f038144ed2131e18e817b44a900a9f6addbe50",
+  "numerical_validation": "passed"
+}

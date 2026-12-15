@@ -1,0 +1,104 @@
+[
+  {
+    "model": "chronology-only",
+    "recordings": 735,
+    "r_squared": 0.08279838150172047,
+    "bootstrap_replicates": 3000,
+    "coefficients": {
+      "intercept": {
+        "estimate": 0.02158497038682602,
+        "lower_95": 0.017538902646510958,
+        "upper_95": 0.025692387009185223
+      },
+      "elapsed_months": {
+        "estimate": 0.0014023389406114227,
+        "lower_95": 0.0010535219999399438,
+        "upper_95": 0.0017473931742788996
+      }
+    }
+  },
+  {
+    "model": "length-controlled",
+    "recordings": 735,
+    "r_squared": 0.34048957974186,
+    "bootstrap_replicates": 3000,
+    "coefficients": {
+      "intercept": {
+        "estimate": -0.03670176385822237,
+        "lower_95": -0.04481300441254706,
+        "upper_95": -0.028743328619226047
+      },
+      "elapsed_months": {
+        "estimate": 0.00025502295445210474,
+        "lower_95": -5.94360502487958e-05,
+        "upper_95": 0.0005751755865219761
+      },
+      "log_segments": {
+        "estimate": 0.02637945080044097,
+        "lower_95": 0.02315545663274475,
+        "upper_95": 0.029647002583584065
+      }
+    }
+  },
+  {
+    "model": "lexical-and-length-controlled",
+    "recordings": 735,
+    "r_squared": 0.5717971500366441,
+    "bootstrap_replicates": 3000,
+    "coefficients": {
+      "intercept": {
+        "estimate": -0.028169901842761757,
+        "lower_95": -0.03560585511566587,
+        "upper_95": -0.020493273219411856
+      },
+      "elapsed_months": {
+        "estimate": 0.00017018468947623076,
+        "lower_95": -9.323370447982398e-05,
+        "upper_95": 0.0004250799797402855
+      },
+      "log_segments": {
+        "estimate": 0.015292766426494174,
+        "lower_95": 0.011801500269435055,
+        "upper_95": 0.018768174329835758
+      },
+      "lexical_excess": {
+        "estimate": 0.7398473842766259,
+        "lower_95": 0.6438299678757908,
+        "upper_95": 0.8374361095526393
+      }
+    }
+  },
+  {
+    "model": "provenance-controlled",
+    "recordings": 735,
+    "r_squared": 0.5719909586407377,
+    "bootstrap_replicates": 3000,
+    "coefficients": {
+      "intercept": {
+        "estimate": -0.028363538541706437,
+        "lower_95": -0.035796434887818404,
+        "upper_95": -0.020646546447465334
+      },
+      "elapsed_months": {
+        "estimate": 0.00020916493929163445,
+        "lower_95": -9.842312760967373e-05,
+        "upper_95": 0.0005115595498868163
+      },
+      "log_segments": {
+        "estimate": 0.015224131090592874,
+        "lower_95": 0.011637257994061989,
+        "upper_95": 0.018605168365869888
+      },
+      "lexical_excess": {
+        "estimate": 0.7407812727506923,
+        "lower_95": 0.6416262217538301,
+        "upper_95": 0.8397999498326648
+      },
+      "filesystem_timestamp": {
+        "estimate": -0.0008267524651868251,
+        "lower_95": -0.003510631662423697,
+        "upper_95": 0.001783979447905997
+      }
+    }
+  }
+]

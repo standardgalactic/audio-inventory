@@ -1,0 +1,52 @@
+[
+  {
+    "block_size": 1,
+    "nominal_block_words": 512,
+    "eligible_recordings": 831,
+    "mean_boundary_excess": 0.03707743170806261,
+    "median_boundary_excess": 0.03714581161540398,
+    "positive_fraction": 0.9879663056558363,
+    "significant_fdr": 747,
+    "significant_fraction": 0.8989169675090253
+  },
+  {
+    "block_size": 2,
+    "nominal_block_words": 1024,
+    "eligible_recordings": 785,
+    "mean_boundary_excess": 0.04160200240606198,
+    "median_boundary_excess": 0.04077266775460875,
+    "positive_fraction": 0.9872611464968153,
+    "significant_fdr": 654,
+    "significant_fraction": 0.8331210191082803
+  },
+  {
+    "block_size": 3,
+    "nominal_block_words": 1536,
+    "eligible_recordings": 728,
+    "mean_boundary_excess": 0.04165829074849703,
+    "median_boundary_excess": 0.040785064902569335,
+    "positive_fraction": 0.9876373626373627,
+    "significant_fdr": 433,
+    "significant_fraction": 0.5947802197802198
+  },
+  {
+    "block_size": 4,
+    "nominal_block_words": 2048,
+    "eligible_recordings": 648,
+    "mean_boundary_excess": 0.04072077656402332,
+    "median_boundary_excess": 0.03891521528105801,
+    "positive_fraction": 0.9737654320987654,
+    "significant_fdr": 0,
+    "significant_fraction": 0.0
+  },
+  {
+    "block_size": 6,
+    "nominal_block_words": 3072,
+    "eligible_recordings": 176,
+    "mean_boundary_excess": 0.04212257219546607,
+    "median_boundary_excess": 0.0390029859351681,
+    "positive_fraction": 0.9715909090909091,
+    "significant_fdr": 0,
+    "significant_fraction": 0.0
+  }
+]

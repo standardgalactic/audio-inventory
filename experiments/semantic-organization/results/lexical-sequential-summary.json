@@ -1,0 +1,36 @@
+[
+  {
+    "representation": "all-words",
+    "eligible_recordings": 831,
+    "segment_count": 12719,
+    "feature_count": 100000,
+    "mean_lexical_coherence_excess": 0.02972199340902589,
+    "median_lexical_coherence_excess": 0.029540030693724045,
+    "positive_lexical_fraction": 0.9927797833935018,
+    "lexical_significant": 764,
+    "neural_significant": 748,
+    "both_significant": 734,
+    "lexical_only_significant": 30,
+    "neural_only_significant": 14,
+    "neither_significant": 53,
+    "pearson_correlation": 0.713753463930392,
+    "spearman_correlation": 0.6810669852417165
+  },
+  {
+    "representation": "english-stopwords-removed",
+    "eligible_recordings": 831,
+    "segment_count": 12719,
+    "feature_count": 100000,
+    "mean_lexical_coherence_excess": 0.03735856901656643,
+    "median_lexical_coherence_excess": 0.0368807256249163,
+    "positive_lexical_fraction": 0.9915764139590855,
+    "lexical_significant": 762,
+    "neural_significant": 748,
+    "both_significant": 735,
+    "lexical_only_significant": 27,
+    "neural_only_significant": 13,
+    "neither_significant": 56,
+    "pearson_correlation": 0.7389995420613781,
+    "spearman_correlation": 0.7035509923615595
+  }
+]

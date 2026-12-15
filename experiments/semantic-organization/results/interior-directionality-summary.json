@@ -1,0 +1,57 @@
+[
+  {
+    "trim_segments_each_end": 0,
+    "nominal_words_removed_each_end": 0,
+    "eligible_recordings": 605,
+    "mean_alignment": 0.2589831223207976,
+    "median_alignment": 0.26089566561454713,
+    "positive_fraction": 0.9950413223140496,
+    "null_mean": -1.7025448925347756e-05,
+    "null_std": 0.0061240928763274735,
+    "permutation_p": 0.0004997501249375312
+  },
+  {
+    "trim_segments_each_end": 1,
+    "nominal_words_removed_each_end": 512,
+    "eligible_recordings": 605,
+    "mean_alignment": 0.1815356268034694,
+    "median_alignment": 0.1841191430240513,
+    "positive_fraction": 0.9537190082644628,
+    "null_mean": 2.375358083930544e-05,
+    "null_std": 0.005338987157553008,
+    "permutation_p": 0.0004997501249375312
+  },
+  {
+    "trim_segments_each_end": 2,
+    "nominal_words_removed_each_end": 1024,
+    "eligible_recordings": 605,
+    "mean_alignment": 0.1380967331016233,
+    "median_alignment": 0.13871536716045937,
+    "positive_fraction": 0.8776859504132232,
+    "null_mean": -3.740606804692175e-05,
+    "null_std": 0.004957964171050093,
+    "permutation_p": 0.0004997501249375312
+  },
+  {
+    "trim_segments_each_end": 3,
+    "nominal_words_removed_each_end": 1536,
+    "eligible_recordings": 605,
+    "mean_alignment": 0.09947155604308604,
+    "median_alignment": 0.1029027957460364,
+    "positive_fraction": 0.8082644628099174,
+    "null_mean": -7.631454611912213e-05,
+    "null_std": 0.004746006960303061,
+    "permutation_p": 0.0004997501249375312
+  },
+  {
+    "trim_segments_each_end": 4,
+    "nominal_words_removed_each_end": 2048,
+    "eligible_recordings": 605,
+    "mean_alignment": 0.06751398940224915,
+    "median_alignment": 0.06680610759796232,
+    "positive_fraction": 0.740495867768595,
+    "null_mean": -0.00021901321043250868,
+    "null_std": 0.004765949755807163,
+    "permutation_p": 0.0004997501249375312
+  }
+]

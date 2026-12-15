@@ -1,0 +1,234 @@
+\section{Sequential Semantic Dependence}
+
+\subsection{Experimental question}
+
+The global semantic organization established in the preceding section concerns the distribution of recording-level representations. It does not establish whether the internal arrangement of the represented material possesses recoverable structure. The first sequential experiment addresses a comparatively elementary question: are passages that occur consecutively within a recording more similar to one another than would be expected from the overall semantic composition of that recording? This question differs from asking whether the recording is coherent in an absolute sense. A recording devoted to a narrowly defined technical subject may exhibit high similarity between nearly all of its constituent passages, including passages separated by considerable sequential distance.
+
+Conversely, a recording encompassing several distinct subjects may exhibit comparatively low average similarity while retaining strong continuity between successive passages. The relevant comparison is therefore not between the absolute similarities of different recordings, but between the observed adjacency structure and alternative arrangements of the same constituent representations.
+
+\subsection{Recording-specific permutation null}
+
+For each eligible recording, the observed adjacent coherence is compared with the analytical random-permutation expectation for the fixed segment population.
+
+The resulting coherence excess is
+\[
+    \Delta S_{1,k}
+    =
+    \frac{1}{n_k-1}
+    \sum_{j=1}^{n_k-1}
+        x_{k,j}^{\top}x_{k,j+1}
+    -
+    \frac{
+        \left\|\sum_j x_{k,j}\right\|^2-n_k
+    }{
+        n_k(n_k-1)
+    }.
+\]
+
+The null model preserves the complete collection of segment representations associated with each recording. It therefore preserves the number of segments, their individual representations, the recording centroid, and the complete distribution of pairwise similarities. Only their sequential arrangement is randomized. This conditional construction isolates the contribution of the observed adjacency relation relative to alternative arrangements of the same represented material. The experiment does not compare the recording against unrelated documents or against independently generated random vectors. Such comparisons would confound sequential organization with thematic identity and the global geometry of the embedding space.
+
+\subsection{Permutation inference}
+
+The sequential coherence experiment includes the 831 recordings containing at least four segments. For each recording, 2,000 uniformly randomized permutations are generated using a fixed pseudorandom seed. The observed coherence is compared with the distribution of coherence values obtained from these alternative arrangements, using a finite-simulation probability correction \citep{phipson2010permutation}.
+
+For \(B\) randomized permutations,
+the empirical upper-tail probability
+is estimated through
+\[
+    \widehat p_k
+    =
+    \frac{
+        1+
+        \sum_{b=1}^{B}
+        \mathbf{1}
+        [S_{1,k}^{(b)}\geq S_{1,k}]
+    }{B+1}.
+\]
+
+The finite-simulation correction prevents a probability estimate of exactly zero.
+
+With \(B=2000\), the smallest
+attainable estimate is
+\[
+    \frac{1}{2001}
+    \approx 4.998\times10^{-4}.
+\]
+
+The resulting probabilities are adjusted across the eligible recordings using the Benjamini--Hochberg procedure \citep{benjamini1995controlling}. The adjustment addresses the multiplicity of recording-level comparisons under the assumptions of the procedure. It does not eliminate potential dependence between recordings derived from related source documents.
+
+\paragraph{Finite permutation resolution.}
+
+The symmetric adjacency statistic is invariant under sequence reversal. For a recording containing \(n\) distinguishable segments, at least two of the \(n!\) possible arrangements therefore attain the observed statistic or a greater value. The minimum attainable exact upper-tail probability satisfies
+\[
+    p_{\min}(n)\geq\frac{2}{n!}.
+\]
+For recordings containing four, five, and six segments, the corresponding lower bounds are \(1/12\), \(1/60\), and \(1/360\). Recordings containing only four segments cannot therefore attain exact significance at the nominal five-percent threshold.
+
+An additional audit enumerated every possible arrangement for the 46 eligible recordings containing between four and six segments, using a numerical comparison tolerance of \(10^{-12}\). The archived Monte Carlo probabilities were retained for the remaining 785 recordings, and the Benjamini--Hochberg adjustment was recomputed across all 831 eligible recordings.
+
+The audit changed the significance classification of one four-segment recording, whose estimated probability increased from \(0.033983\) to the exact value \(0.083333\). The unadjusted significance count decreased from 753 to 752, and the adjusted count decreased from 748 to 747. None of the eight four-segment recordings attained adjusted significance, whereas three of the 23 five-segment recordings and four of the 15 six-segment recordings remained significant. The audited significance classifications agree with those of the single-segment block-permutation experiment for all 831 eligible recordings.
+
+\subsection{Observed sequential coherence}
+
+\begin{table}[H]
+\centering
+\caption{Recording-level sequential coherence
+relative to the within-recording permutation null.}
+\label{tab:sequential-coherence}
+\begin{tabular}{lr}
+\toprule
+Property & Value\\
+\midrule
+Eligible recordings & 831\\
+Positive coherence excess & 821\\
+Negative coherence excess & 10\\
+Positive fraction & 98.80\%\\
+Mean coherence excess & 0.037077\\
+Unadjusted significance at 0.05 & 753\\
+FDR-adjusted significance at 0.05 & 747\\
+FDR-adjusted significant fraction & 89.89\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The observed adjacency structure exhibits positive semantic coherence excess in 821 of the 831 eligible recordings. The prevalence of the effect is particularly notable because the baseline is specific to each recording. The result cannot be explained solely by the fact that passages within a recording concern related subjects, since the randomized arrangements contain precisely the same passages. Approximately 89.89 percent of the eligible recordings exhibit statistically significant positive coherence relative to the declared permutation null after the multiple-comparison adjustment. The mean excess of approximately 0.037 does not represent a percentage of preserved semantic information.
+
+It is an additive difference in cosine similarity relative to the recording-specific random-arrangement expectation. Its magnitude depends on the embedding geometry and within-recording variation in pairwise similarities.
+
+\subsection{The distinction between prevalence
+and magnitude}
+
+The prevalence of positive coherence excess and the magnitude of that excess answer different questions. The former indicates how consistently the original arrangement exhibits greater adjacent similarity than the random baseline. The latter indicates the size of the observed difference within the selected similarity geometry. A comparatively small numerical difference may be highly reproducible if the randomization distribution is sufficiently concentrated. Conversely, a substantial difference may fail to attain statistical significance in a short recording whose possible arrangements exhibit considerable variability. The corpus-wide prevalence of positive excess therefore supplies a complementary description to the recording-level significance tests.
+
+Neither measurement should be interpreted as demonstrating that every individual transition in the original recording is semantically necessary.
+
+\subsection{Lag-dependent attenuation}
+
+The adjacency experiment establishes that the original ordering possesses a detectable local similarity structure. A further question concerns the extent to which this structure persists across increasing sequential separation. For each recording, similarity is evaluated between passages separated by \(\ell\) segments. The same recording-specific random-pair expectation is subtracted at every separation.
+
+\input{tables/semantic-lag-profile}
+
+The strongest positive excess occurs at separation one. At separation two, the mean excess remains positive but is substantially attenuated. At separation three, the aggregate excess becomes slightly negative. This pattern indicates that the most readily detectable similarity regularity is concentrated in relatively local sequential neighbourhoods. The change in sign should not be interpreted as evidence that passages separated by three or more segments actively repel one another within the semantic representation. As established in the mathematical framework, the lag-dependent excesses satisfy a weighted zero-sum identity within each recording. Positive local excess must therefore be compensated elsewhere in the lag profile.
+
+The negative values are partly constrained by the definition of the baseline itself.
+
+\subsection{Changing eligibility across separations}
+
+A recording containing \(n\) segments contributes observations only at separations smaller than \(n\). Consequently, the population underlying the aggregate lag profile changes as the separation increases. At separation one, all 831 eligible recordings contribute. At sufficiently large separations, only the longest recordings remain eligible. An aggregate lag profile therefore combines two effects: variation with sequential separation and variation in the composition of the contributing population. This distinction becomes particularly important in the sparsely populated tail of the profile. An apparent increase in similarity excess at a large separation cannot automatically be attributed to a recurring long-range organizational mechanism.
+
+Controlled lag profiles are consequently constructed using fixed eligibility cohorts, with each cohort defined by the maximum separation under examination. These profiles permit comparisons across separations without changing the recording population within a given profile. The unrestricted lag profile changes its eligible recording population as sequential distance increases. To distinguish changes in lag from changes in population composition, additional profiles were constructed using fixed recording cohorts capable of supporting every lag up to a declared maximum.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Mean semantic similarity excess at
+selected lags within fixed eligible populations.}
+\label{tab:controlled-lag-populations}
+\begin{tabular}{rrrrrr}
+\toprule
+Maximum lag & Recordings & Lag 1 & Lag 2 & Lag 3 & Lag 4 \\
+\midrule
+4  & 824 & 0.03740 & 0.00661 & -0.00213 & -0.00607 \\
+8  & 746 & 0.03952 & 0.00777 & -0.00143 & -0.00584 \\
+12 & 649 & 0.04120 & 0.00884 & -0.00065 & -0.00546 \\
+16 & 368 & 0.04515 & 0.01169 &  0.00084 & -0.00436 \\
+20 & 67  & 0.05110 & 0.01580 &  0.00296 & -0.00238 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The controlled profiles preserve the principal short-distance attenuation pattern. Within every fixed cohort, similarity excess decreases substantially between the first and second lags, and becomes negative by the fourth lag. Longer eligible recordings also exhibit greater mean adjacency excess. This latter observation is consistent with the association between recording length and sequential coherence identified in the controlled chronological regressions. The zero-sum identity for lag excess proved in the mathematical framework precludes interpreting negative excess as independent evidence of semantic repulsion.
+
+\subsection{Lexical continuity and neural continuity}
+
+The neural similarity experiment does not by itself establish whether the observed continuity requires a dense semantic representation. Adjacent passages may share technical terminology, named entities, repeated expressions, and grammatical constructions. Such recurrence can produce local continuity even under a comparatively simple lexical representation. A complementary experiment therefore evaluates sequential coherence using sparse term-frequency inverse-document- frequency vectors. The same consecutive transcript segmentation and recording-specific permutation principle are retained. Two lexical representations are examined, distinguished by whether English stopwords are removed. This comparison permits the observed neural coherence to be situated relative to explicitly lexical continuity.
+
+Agreement between the representations would indicate that the sequential regularity is accessible through multiple feature systems. Disagreement would identify cases in which the representations respond differently to the organization of the same textual material. The lexical experiment does not constitute a complete statistical control for every lexical contribution to neural similarity. Neural embeddings are themselves functions of lexical and contextual input. A distinction between lexical and neural measurements must therefore not be mistaken for a decomposition into purely lexical and purely semantic causal components. The neural coherence measurements can be compared with sequential coherence obtained from sparse lexical representations of the same segment population.
+
+Two lexical configurations were investigated, one retaining the full vocabulary and another excluding English stopwords. Both configurations used 100,000 features and the same population of 831 eligible recordings.
+
+The exact short-sequence permutation audit was also applied to both lexical representations, retaining the archived Monte Carlo probabilities for longer sequences and recomputing the multiple-comparison adjustment across all 831 recordings. The all-words representation lost two significant classifications, whereas the stopword-filtered representation retained its original significance count, while the Pearson and Spearman correlations remained unchanged because the underlying coherence measurements were not modified.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Agreement between lexical and neural
+sequential coherence measurements.}
+\label{tab:lexical-neural-agreement}
+\begin{tabular}{lrr}
+\toprule
+Measurement & All words & Stopwords removed \\
+\midrule
+Mean lexical excess & 0.029722 & 0.037359 \\
+Positive fraction & 0.9928 & 0.9916 \\
+Lexical significance & 762 & 762 \\
+Neural significance & 747 & 747 \\
+Both significant & 734 & 735 \\
+Lexical only & 28 & 27 \\
+Neural only & 13 & 12 \\
+Neither significant & 56 & 57 \\
+Pearson correlation & 0.7138 & 0.7390 \\
+Spearman correlation & 0.6811 & 0.7036 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The results in Table~\ref{tab:lexical-neural-agreement} demonstrate substantial correspondence between lexical continuity and neural semantic continuity. Removing English stopwords increases both the Pearson and Spearman correlations between the recording-level coherence excess measurements. The resulting association suggests that content-bearing lexical recurrence contributes substantially to the sequential regularities detected by the neural representation. Nevertheless, the representations are not operationally interchangeable. Their correlations remain imperfect, and their significance classifications disagree for a minority of recordings. These discrepancies do not establish that the neural representation detects exclusively nonlexical semantic relations. They establish that the two measurement procedures respond differently to some properties of the same transcript population.
+
+The lexical comparison consequently supports the robustness of sequential organization across representational procedures while qualifying any interpretation that attributes the observed regularity exclusively to higher-order semantic abstraction.
+
+\subsection{Chronological variation}
+
+The coherence measurements can additionally be organized according to the archival chronology of the recording population. This analysis examines whether the degree of detectable sequential continuity varies across the assembled historical record. Chronological comparison introduces several potential confounding variables. Recording length, presentation format, source material, language, transcription quality, and provenance may vary across the observed period. Changes in the presentation system or its configuration may also contribute to temporal variation. A chronological association cannot therefore be interpreted directly as evidence of improvement in a particular underlying generative mechanism. The controlled chronological analysis uses recording-level regression models incorporating sequence length, lexical coherence, and chronological provenance.
+
+Uncertainty is estimated through recording-level bootstrap resampling \citep{efron1993introduction}. These models provide descriptive adjustments for the included covariates. They do not identify a causal effect of elapsed time, nor do they control for every possible change in the composition of the recording population. The chronological analysis was extended through a sequence of nested ordinary least-squares regression models fitted to 735 eligible primary recordings. Let \(c_i\) denote neural coherence excess, \(t_i\) elapsed chronological time in years (monthly estimates rescaled by twelve), \(n_i\) the number of segments, \(\ell_i\) lexical coherence excess, and \(f_i\) an indicator for filesystem-derived chronological provenance.
+
+The most extensive specification is
+\[
+    c_i =
+    \beta_0
+    + \beta_t t_i
+    + \beta_n \log n_i
+    + \beta_\ell \ell_i
+    + \beta_f f_i
+    + \varepsilon_i.
+\]
+
+Uncertainty was evaluated using 3,000 recording-level bootstrap replicates.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Chronological coefficients under successive
+covariate adjustment. Chronological coefficients and interval endpoints are expressed per year.}
+\label{tab:controlled-chronology}
+\begin{tabular}{lrrrr}
+\toprule
+Model & Estimate & Lower & Upper & \(R^2\) \\
+\midrule
+Chronology only
+    & 0.016828 & 0.012642 & 0.020969 & 0.0828 \\
+Length controlled
+    & 0.003060 & -0.000713 & 0.006902 & 0.3405 \\
+Lexical and length
+    & 0.002033 & -0.001122 & 0.005079 & 0.5721 \\
+Provenance controlled
+    & 0.002501 & -0.001204 & 0.006122 & 0.5723 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The unadjusted chronological association is positive, with a bootstrap interval excluding zero. Introducing recording length reduces the chronological coefficient by approximately 81.8 percent. The remaining chronological coefficient is comparatively small, and its interval includes zero in every adjusted specification. In the provenance-controlled model, the coefficient associated with log segment count is approximately \(0.01521\), with a bootstrap interval of \([0.01163,0.01858]\). The coefficient associated with lexical coherence excess is approximately \(0.74126\), with an interval of \([0.64158,0.84035]\). The filesystem-provenance coefficient is approximately \(-0.00083\), with an interval of \([-0.00351,0.00178]\). These results indicate that recording length and lexical continuity account statistically for a substantial portion of the observed variation in neural coherence excess.
+
+They also demonstrate that the unadjusted chronological association is sensitive to covariate specification. After covariate adjustment, the evidence does not robustly identify an independent chronological association or a causal mechanism.
+
+This negative result restricts the historical
+interpretation of the corpus and prevents
+changes in its composition from being
+misidentified as demonstrated improvements
+in the underlying presentation system.
+\subsection{Interpretation of sequential dependence}
+
+The principal result of this section is that the original arrangement of the represented passages is statistically distinguishable from randomized arrangements of the same passages. The result establishes the presence of recoverable local organizational regularity. It does not establish that the original sequence uniquely maximizes semantic coherence. Indeed, alternative arrangements may exhibit greater adjacent similarity than the reference sequence. The original discourse may contain intentional transitions, contrasts, changes of subject, or explanatory interruptions that reduce local similarity while contributing to other organizational requirements. Semantic coherence is consequently treated as evidence concerning sequence structure rather than as a complete criterion of discursive adequacy.
+
+The subsequent reconstruction experiments investigate how much of the original relational structure can actually be recovered by optimizing such evidence.

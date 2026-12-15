@@ -1,0 +1,117 @@
+\section{Complementarity and Normalized Recoverability}
+
+\subsection{The problem of changing chance baselines}
+
+The raw reconstruction measurements establish substantial differences between the evaluated methods. However, comparisons across trimming conditions are complicated by changes in retained sequence length. The expected recovery of directed and undirected adjacencies under random permutation increases as the number of segments decreases. A raw adjacency measurement may therefore increase even when the amount of recoverable structure relative to chance remains unchanged. This motivates a recording-specific normalization of the relational evaluation measurements.
+
+\subsection{Chance-adjusted relational measurements}
+
+The three chance-adjusted recovery coefficients are computed separately for each recording before aggregation, using the baselines defined in the mathematical framework.
+
+\subsection{Interpretation of normalized recovery}
+
+The normalized measurements quantify performance relative to the interval between chance and perfect recovery. They do not quantify the fraction of Shannon information, semantic content, or logical structure preserved by the embedding representation. The measurements also remain conditional upon the selected reconstruction algorithms. A low normalized value may reflect limited recoverability from the representation, limited effectiveness of the reconstruction procedure, or both. The experiment therefore establishes attained recoverability under declared operational conditions. It does not establish an information-theoretic upper bound on recoverability.
+
+\subsection{Observed normalized reconstruction}
+
+\input{tables/normalized-reconstruction}
+
+The random reconstruction conditions produce aggregate normalized measurements close to zero. This observation provides an empirical check on the declared chance normalizations. The positional sorting condition exhibits substantial ordinal recoverability but comparatively weak adjacency recoverability. Without trimming, its normalized ordinal recovery is approximately 0.6074, while its normalized directed adjacency recovery is approximately 0.0834. The semantic-only condition exhibits a markedly different profile, with normalized ordinal recovery of approximately 0.0197 and normalized undirected adjacency recovery of approximately 0.3938. These results demonstrate that the reconstruction methods exploit different operational regularities within the same constituent representations.
+
+\subsection{Persistence of local relational recovery}
+
+The chance-normalized measurements reveal a pronounced dissociation between ordinal and adjacency recoverability. For the semantic-only method, normalized directed adjacency recovery is approximately 0.1931, 0.2169, and 0.2048 at trimming levels zero, two, and four, respectively. The corresponding undirected recovery measurements are approximately 0.3938, 0.4507, and 0.4734. At trimming depth four, semantic-only reconstruction attains mean ordinal recoverability of approximately $-0.0120$. The absence of appreciable ordinary ordinal recovery therefore does not imply the absence of recoverable sequential structure.
+
+Positional sorting exhibits the complementary profile, with corresponding ordinal, directed adjacency, and undirected adjacency recoverabilities of 0.2567, 0.0227, and 0.0475. The hybrid configuration with unit positional weight combines these informational resources, attaining recoverabilities of 0.2684, 0.2120, and 0.3846.
+
+The representational geometry thus preserves multiple forms of relational information whose accessibility depends upon the reconstruction procedure. A scalar measure of reconstruction success would conceal this differentiation.
+
+However, the retained reconstruction problems differ in both length and constituent composition. Chance normalization corrects the analytical random baseline but does not make the optimization difficulty of different sequence lengths identical. The results therefore support an operational distinction rather than a complete causal isolation of boundary effects.
+
+\subsection{Stability of hybrid adjacency recovery}
+
+The hybrid configurations produce particularly informative normalized profiles. With the positional weight fixed at unity, normalized directed adjacency recovery is approximately 0.2561, 0.2367, and 0.2120 at trimming depths zero, two, and four, respectively. The corresponding normalized ordinal recoverabilities are 0.6162, 0.4687, and 0.2684. Directed adjacency recoverability therefore exhibits substantially less proportional attenuation than ordinal recoverability. This observation does not constitute a formal equivalence result, since no equivalence margin has been specified. Nevertheless, substantial local relational recovery persists under conditions in which global precedence becomes considerably more difficult to infer.
+
+\subsection{Empirical Pareto dominance}
+
+The reconstruction problem involves multiple evaluation criteria. A method that maximizes ordinal accuracy need not maximize adjacency recovery. Consequently, the selection of a single reconstruction configuration depends upon which organizational properties are prioritized.
+
+For the present
+analysis, associate
+each method with
+the two-dimensional
+performance vector
+\[
+    v_m
+    =
+    (\overline A_{P,m},
+     \overline A_{D,m}).
+\]
+
+A method \(m\)
+dominates method
+\(q\) when
+\[
+    v_{m,1}\geq v_{q,1},
+    \qquad
+    v_{m,2}\geq v_{q,2},
+\]
+with at least
+one inequality
+strict.
+
+The empirical Pareto frontier contains the investigated methods that are not dominated under these two criteria. The frontier is conditional upon the selected measurement dimensions, the finite parameter grid, and the attained heuristic solutions. It is not a frontier over all possible reconstruction algorithms.
+
+\subsection{Observed reconstruction frontiers}
+
+\input{tables/reconstruction-frontier}
+
+In the untrimmed condition, the hybrid configurations with \(\lambda=1\) and \(\lambda=3\) both remain on the empirical frontier. The former attains greater directed adjacency recovery, whereas the latter attains slightly greater ordinal accuracy. Under trim two, the configurations with \(\lambda=0.3\) and \(\lambda=1\) both remain on the empirical frontier.
+
+At the greatest trimming depth, the empirical Pareto frontier contains three hybrid configurations, corresponding to positional weights of $0.1$, $0.3$, and $1$. Their mean ordinal accuracies are approximately $0.6021$, $0.6275$, and $0.6342$, respectively, while their directed adjacency recoveries are approximately $0.3352$, $0.3345$, and $0.3004$.
+
+The resulting trade-off demonstrates that greater ordinal recoverability need not entail greater preservation of immediate sequential relations. The configuration with $\lambda=0.1$ improves directed adjacency recovery over positional sorting by approximately $0.2062$, but reduces ordinal accuracy by approximately $0.0216$. Conversely, the configuration with $\lambda=1$ improves both measurements, by approximately $0.0104$ and $0.1715$, respectively.
+
+These comparisons distinguish empirical Pareto nondominance from statistical superiority. Membership in the empirical frontier describes the ordering of observed aggregate measurements and does not establish simultaneous population-level dominance. Dominance under the two selected criteria also need not imply dominance when additional relational measurements are considered.
+
+\subsection{Paired reconstruction comparisons}
+
+Aggregate performance differences may conceal considerable variation between individual recordings. The reconstruction conditions are therefore compared through paired recording-level differences.
+
+For a measurement
+\(M\), define
+\[
+    d_k
+    =
+    M_k^{\mathrm{hybrid}}
+    -
+    M_k^{\mathrm{position}}.
+\]
+
+The aggregate
+improvement is
+\[
+    \overline d
+    =
+    \frac1N\sum_{k=1}^{N}d_k.
+\]
+
+Uncertainty is estimated through 5,000 bootstrap resamples of the recording-level paired differences. The resampling preserves the pairing between methods evaluated on the same recording. Percentile intervals are computed from the resulting distribution of mean differences. These intervals are marginal recording-level bootstrap intervals. They do not incorporate the uncertainty associated with selecting a hybrid parameter after inspecting the aggregate results. Nor do they explicitly account for dependencies between recordings derived from related source material.
+
+\subsection{Observed paired improvements}
+
+\input{tables/paired-reconstruction-comparison}
+
+For the untrimmed condition, the hybrid configuration with \(\lambda=1\) improves mean ordinal accuracy by approximately 0.00441 relative to positional sorting, with a marginal bootstrap interval of $[0.00072,0.00822]$. Its mean directed adjacency improvement is approximately 0.16272, with an interval of $[0.14937,0.17578]$.
+
+Under trim two, the same configuration improves ordinal accuracy by approximately 0.00874, with an interval of $[0.00360,0.01386]$, and directed adjacency recovery by approximately 0.16858, with an interval of $[0.15335,0.18392]$.
+
+Under trim four, the corresponding improvements are approximately 0.01043 and 0.17147, with intervals of $[0.00317,0.01795]$ and $[0.15278,0.19012]$, respectively. All six marginal bootstrap intervals exclude zero. The ordinal improvements are modest but consistent, whereas the directed adjacency improvements are substantially larger. These comparisons concern the specified hybrid configuration and do not constitute selection-adjusted inference over the complete parameter grid.
+
+\subsection{Complementarity without statistical independence}
+
+The empirical results support the complementarity of positional inference and semantic path optimization. Complementarity does not imply that the two sources of evidence are statistically independent. Both are constructed from the same underlying segment embeddings. The positional decoder extracts a learned linear projection of those representations. The semantic path objective uses their pairwise geometric relationships. The improvement arises because the two operations expose different organizational properties of the surviving representations. The evidence does not require the existence of independent latent semantic variables corresponding uniquely to ordinal and adjacency structure. The more limited conclusion is that neither operational criterion subsumes the other within the investigated reconstruction procedures.
+
+\subsection{A multidimensional account of recoverability}
+
+The relational profile \(\mathcal R=(R_P,R_D,R_U)\) distinguishes precedence, directed adjacency, and undirected adjacency. Displacement error and exact reconstruction are supplementary measurements. No single component exhausts the organizational properties of the reference sequence.

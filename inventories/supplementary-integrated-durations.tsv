@@ -1,0 +1,101 @@
+cluster_id	representative_filename	representative_words	timed_minimum_seconds	timed_median_seconds	timed_maximum_seconds	distinct_audio_objects	audio_minimum_seconds	audio_median_seconds	audio_maximum_seconds	representative_duration_seconds	duration_source	duration_status
+0f37a851ac7ece3f7d493130	Geometric_Defense_Mechanisms.txt	11063	3842.020	3842.020	3842.020	0				3842.020000	timed-transcript-median	single-timed-source
+b58ed345a4ab0c7a7bfde752	The_Universal_Mathematics_of_System_Admissibility.txt	10935	3853.440	3853.440	3853.440	0				3853.440000	timed-transcript-median	closely-consistent
+5a32a170f70b42462553729e	Your_Body_Plays_Every_Song_You_Hear.txt	10891	3650.400	3650.400	3650.400	0				3650.400000	timed-transcript-median	closely-consistent
+c9e2b3a284b22b0e6cb08eba	Unifying_Reality__From_AI_Minds_to_the_Sun_s_Core_with_RSVP.srt	10453	3692.260	3692.260	3692.260	0				3692.260000	timed-transcript-median	closely-consistent
+2fc6beb7cc79972eddbb742a	Why_AI_Hallucinations_and_Meritocracy_Align.txt	10318	3528.020	3528.020	3528.020	0				3528.020000	timed-transcript-median	single-timed-source
+e96b8675f54e7cad9cd88f0a	Why_physical_boundaries_define_intelligence.txt	10123	3503.640	3503.640	3503.640	0				3503.640000	timed-transcript-median	single-timed-source
+89f0d008f0dcf3367699406a	How_Mathematical_Realities_Outgrow_Their_Maps.txt	9985	3398.040	3398.040	3398.040	0				3398.040000	timed-transcript-median	single-timed-source
+7afa661c9b217d32c877382c	How_synthetic_media_hacks_human_memory.txt	9952				1	3408.228000	3408.228000	3408.228000	3408.228000	published-audio-median	published-audio-duration
+e9307bca9e353db346770fdd	Unusual Ideas & Enigmatic Collaborations.srt	9878	3486.280	3486.280	3486.280	0				3486.280000	timed-transcript-median	closely-consistent
+1e565d0334a341b3cf4eb506	How_math_blinded_us_to_the_microbiome.txt	9866	3440.240	3440.240	3440.240	0				3440.240000	timed-transcript-median	single-timed-source
+b3e53055e5d5bc1de7a4c6cb	Why_AI_servers_fail_in_space.txt	9814				1	3261.744000	3261.744000	3261.744000	3261.744000	published-audio-median	published-audio-duration
+f226e11d662cd2399e722d6c	Why_AI_code_and_essays_fail.txt	9609				1	3376.980000	3376.980000	3376.980000	3376.980000	published-audio-median	published-audio-duration
+429979225eacbba5044adbc3	The_Broken_Math_of_Carbon_Offsets.txt	9517	3311.240	3311.240	3311.240	0				3311.240000	timed-transcript-median	single-timed-source
+d35bd856ec757c9632fa7bfa	Dynamic_programming_from_physics_to_consciousness.txt	9384	3509.220	3509.220	3509.220	0				3509.220000	timed-transcript-median	closely-consistent
+57e63f39cd446e1539fe6e70	The_Universe_Is_Just_Relaxing.txt	9308	3178.760	3178.760	3178.760	0				3178.760000	timed-transcript-median	single-timed-source
+6a6aaadd2dccd58f2719c41d	From_AI_Debugging_to_Cosmic_Law__How_Federated_Learning_and_Att.txt	9205	3225.460	3411.050	3596.640	0				3411.050000	timed-transcript-median	moderate-duration-variation
+79cf572d3185c59995a7d14d	AI_Standardizes_Writing_Not_Human_Thought.txt	9196	3211.200	3211.200	3211.200	0				3211.200000	timed-transcript-median	closely-consistent
+fef44be60ddd6b82e47d3afa	Why_AI_Fragility_Is_Geometrically_Inevitable.txt	8979				1	3030.048000	3030.048000	3030.048000	3030.048000	published-audio-median	published-audio-duration
+a3eef185de9411964e7cc5bb	How_AI_models_deduce_physical_laws.txt	8941				4	2986.740000	2986.740000	2986.740000	2986.740000	published-audio-median	published-audio-duration
+cb1456af004a91b7615480f7	Why_AI_Replaces_Projections_Not_People.txt	8880	3151.620	3151.620	3151.620	0				3151.620000	timed-transcript-median	single-timed-source
+be898047c894c3e77582768b	The_neurobiology_of_Lacanian_psychoanalysis.txt	8875				1	2912.112000	2912.112000	2912.112000	2912.112000	published-audio-median	published-audio-duration
+e97914e2c6b94ddc3e4dfffe	How_AI_ignores_your_input_to_guess.txt	8756				1	2847.888000	2847.888000	2847.888000	2847.888000	published-audio-median	published-audio-duration
+eb885b79ace27ea9741646f6	From_Cosmic_Cycles_to_AI_Cognition__Unpacking_the_RSVP-TARTAN-HYDRA_Unification_Theory.txt	8737	3145.500	3145.500	3145.500	0				3145.500000	timed-transcript-median	closely-consistent
+1042455bbf3e8d9a01b416fd	Why-data-centers-must-mimic-trees.txt	8728				2	2925.684000	2925.684000	2925.684000	2925.684000	published-audio-median	published-audio-duration
+0a70ac1ba5c8018515c82900	Polynomial Algebra_ Vectors, Matrices, and Field Theory.txt	8611	2949.720	2949.720	2949.720	0				2949.720000	timed-transcript-median	closely-consistent
+98046737f62e4ec846cbdad9	Why_carbon_markets_are_a_mathematical_fiction.txt	8597	2964.880	2964.880	2964.880	0				2964.880000	timed-transcript-median	single-timed-source
+b2d74dc6805be8f58bf80a55	Entropy, Geometry, and the RSVP Field.txt	8526	2948.720	2948.720	2948.720	0				2948.720000	timed-transcript-median	closely-consistent
+a031dabd145bfd08c187ae22	AI_treats_nouns_as_frozen_verbs.txt	8478	2771.260	2771.260	2771.260	0				2771.260000	timed-transcript-median	single-timed-source
+6262fea40b6a8ae1fd2aec34	Perception_as_physical_constraint_closure.txt	8469				1	2811.312000	2811.312000	2811.312000	2811.312000	published-audio-median	published-audio-duration
+582e1b1e38dca772ee861636	Fixed-Point_Causality__The_Universal_Grammar_Unifying_Spacetime.txt	8393				1	2992.068000	2992.068000	2992.068000	2992.068000	published-audio-median	published-audio-duration
+82ce4df5ff5e35652b15e794	Why_intelligence_requires_ignoring_information.txt	8322	2937.760	2937.760	2937.760	0				2937.760000	timed-transcript-median	closely-consistent
+88a91762738c51947491f39d	Semantic_compression_and_the_thermodynamics_of_trust.txt	8312	2949.520	2949.520	2949.520	0				2949.520000	timed-transcript-median	closely-consistent
+c319f9b439c1b8d5d893bc2e	Why_AI_filters_and_the_universe_fail.txt	8241				1	2834.136000	2834.136000	2834.136000	2834.136000	published-audio-median	published-audio-duration
+9b62d1da3582e7b705ea4acb	The_Hidden_Curvature_of_Reality.txt	8223	2773.920	2773.920	2773.920	0				2773.920000	timed-transcript-median	single-timed-source
+0fd5bf172f8f4d8d5759adce	Everything_you_think_is_a_clipboard.txt	8133	2781.460	2781.460	2781.460	0				2781.460000	timed-transcript-median	single-timed-source
+0b8ab3635604f70ebb861571	Unpacking_RSVP__How_a_Unified_Field_Theory_Links_Gravity,_Econo.txt	8097	3244.280	3244.280	3244.280	0				3244.280000	timed-transcript-median	closely-consistent
+9062ff235b8ed94deb98630c	The-mathematical-certainty-of-AI-hallucinations.txt	8068	3248.800	3248.800	3248.800	0				3248.800000	timed-transcript-median	closely-consistent
+a808d18cf0023c50d13cf608	The_Geometry_of_Nested_Mental_Bubbles.txt	8031				1	2736.431020	2736.431020	2736.431020	2736.431020	published-audio-median	published-audio-duration
+8fcafc3b133f8044b834d593	From_Genome_Sharing_to_AI_Glitches__Quantifying_Paradoxes_in_Our_Digital_World.txt	7884	3152.640	3152.640	3152.640	0				3152.640000	timed-transcript-median	closely-consistent
+0997eccb67e1e6648cc5f0d9	Beyond_Catharsis__How_Universal_Incompleteness_Shapes_Emotion,_Logic,_and_the_Cosmos.txt	7860	2811.960	2812.240	2812.520	0				2812.240000	timed-transcript-median	closely-consistent
+f378c81b1e8090326394ef40	Why_Constraints_Are_The_Engine_Of_Intelligence.txt	7810	2732.320	2732.320	2732.320	0				2732.320000	timed-transcript-median	closely-consistent
+8640b542873d7b5c1dbd85e3	Complexity from Constraint - extended.txt	7806	3266.380	3266.380	3266.380	0				3266.380000	timed-transcript-median	closely-consistent
+0a53c1a44be62f712de454ff	Reality_builds_itself_without_a_blueprint.txt	7778	2681.360	2681.360	2681.360	0				2681.360000	timed-transcript-median	single-timed-source
+e5fde0340d89d39664fadb49	The_Physics_of_Our_Collapsing_Futures.txt	7641	2949.540	2949.540	2949.540	0				2949.540000	timed-transcript-median	closely-consistent
+55f062fa8ce45b372f165921	Why_your_smart_speaker_is_legally_deaf.txt	7520	2502.320	2502.320	2502.320	0				2502.320000	timed-transcript-median	single-timed-source
+90c59c926ae89e9d41c602e9	The_Myth_of_Dual_Cognition.txt	7441	2526.500	2526.500	2526.500	0				2526.500000	timed-transcript-median	closely-consistent
+c10b20dd75ad4fda2082093a	The_Geometry_of_Human_Intuition.txt	7144	2461.920	2461.920	2461.920	0				2461.920000	timed-transcript-median	single-timed-source
+dd0f3c70b1dceaf168825411	The_mathematics_of_hollow_AI_writing.txt	7078				2	2339.748000	2339.748000	2339.748000	2339.748000	published-audio-median	published-audio-duration
+cd04041e317db81e4bd42898	Hidden_Constraints_from_Anglerfish_to_AI.txt	7026	2492.820	2492.820	2492.820	0				2492.820000	timed-transcript-median	single-timed-source
+0e9d0d4d27bee1728d0ddb89	Identity_Is_a_Trajectory_Not_a_State.txt	6989	2368.260	2368.260	2368.260	0				2368.260000	timed-transcript-median	single-timed-source
+365cf49cc00c3704ed65bd47	Space_is_the_residue_of_persistent_structure.txt	6892	2478.340	2478.340	2478.340	0				2478.340000	timed-transcript-median	single-timed-source
+ecbc5cbb07809889e4799902	The_Geometry_of_Thought.txt	6754	2752.700	2752.700	2752.700	0				2752.700000	timed-transcript-median	closely-consistent
+c071ece6761bc21259aabadf	Cosmic_Connections__Unifying_Galaxies,_Brains,_AI,_and_Ancient_.txt	6597	2601.540	2601.540	2658.760	0				2601.540000	timed-transcript-median	moderate-duration-variation
+b71a2609d07403f05ccf9b36	The Paradox of Precaution - audio overview.txt	6566	2617.600	2617.600	2617.600	0				2617.600000	timed-transcript-median	single-timed-source
+1b2d8565c55ae913a3a2d0c5	The_Deep_Logic_of_Incompleteness__From_Cosmic_Voids_to_Human_Emotion_with_RSVP.txt	6533	2606.940	2606.940	2606.940	0				2606.940000	timed-transcript-median	single-timed-source
+2f59962b68687e847218b1dd	Entropy_and_Agency.txt	6444				1	2306.736000	2306.736000	2306.736000	2306.736000	published-audio-median	published-audio-duration
+ba0a75a09babd1cb42f88d92	Why_gig_platforms_profit_from_your_failure.txt	6384	2523.040	2523.040	2523.040	0				2523.040000	timed-transcript-median	single-timed-source
+6aeab182416fbbf5974f3f39	Why_Social_Media_Is_Ugly_on_Purpose.txt	6217	1798.850	1798.850	1798.850	0				1798.850000	timed-transcript-median	closely-consistent
+f7abb9d519ff0336a5472f8c	Context_Sequence_Drives_Massive_AI_Gains.txt	6167				1	2162.952000	2162.952000	2162.952000	2162.952000	published-audio-median	published-audio-duration
+71598326c6229e31d5411144	Why_Chess_Is_Easier_Than_Laundry.txt	6102	2138.720	2138.720	2138.720	0				2138.720000	timed-transcript-median	closely-consistent
+2c672d3ee216316a42245741	Why_GitHub_Careers_Only_Last_Ten_Years.txt	6034				1	2005.236000	2005.236000	2005.236000	2005.236000	published-audio-median	published-audio-duration
+cfa3cffe5789a26b7c704a17	Identity_Is_A_Low_Entropy_History.txt	5975				1	1820.628000	1820.628000	1820.628000	1820.628000	published-audio-median	published-audio-duration
+7c307d3a13ee4a5dd71c2109	The_Aztec_Architecture_of_Sustainable_Violence.txt	5913	2027.960	2027.960	2027.960	0				2027.960000	timed-transcript-median	closely-consistent
+6834b2f9e75c1034c06288d9	hierarchical-swarm-piloting.txt	5360				1	1887.768000	1887.768000	1887.768000	1887.768000	published-audio-median	published-audio-duration
+d948bd26cf9b0e5d910a4725	Why-your-digital-clone-is-not-you.txt	5304	1749.030	1749.030	1749.030	0				1749.030000	timed-transcript-median	closely-consistent
+599c3896579d6279b7be5351	Why-AI-Hallucinates-and-Apps-Hide-Files.txt	4921	1935.280	1935.280	1935.280	0				1935.280000	timed-transcript-median	closely-consistent
+3b7b83a73eb5da47b567482d	The_Playcosm__How_Games,_Toys,_and_Privilege_Shape_Our_Reality.txt	4898	1652.240	1652.240	1652.240	0				1652.240000	timed-transcript-median	single-timed-source
+e935ce63dd46c669e859e398	Beyond_GitHub__Reimagining_Code_as_Meaning_with_Semantic_Infrastructure.txt	4655	1707.560	1707.560	1707.560	0				1707.560000	timed-transcript-median	closely-consistent
+1c76be1ae9562a4575b75bd9	Thermodynamics_of_Thought__Unpacking_the_RSVP_Framework,_the_Pi.txt	4618	1834.540	1834.540	1834.540	0				1834.540000	timed-transcript-median	closely-consistent
+5517ae1f35a83f00350e7d00	Xylomorphic_Computation.txt	4583	1633.600	1633.600	1633.600	0				1633.600000	timed-transcript-median	closely-consistent
+9618c05a5ec93c132c722580	RSVP_ A Universal Semantic Physics Engine.txt	4326				1	1567.968000	1567.968000	1567.968000	1567.968000	published-audio-median	published-audio-duration
+112ea8716dba32ec3ce641f4	The_Universe_s_Secret_Language__How_Incompleteness_Fuels_Order_and_Cosmic_Coherence.txt	4111	1460.180	1460.180	1460.180	0				1460.180000	timed-transcript-median	single-timed-source
+869df5f8bb9c767da36bd0c7	Entropy_ The Engine of Structure and Time.srt	3979	1408.700	1408.700	1408.700	0				1408.700000	timed-transcript-median	closely-consistent
+e2a3ea32aac3ae77932850cd	Three-Tier Dynamics for Controlled AI Takeoff.txt	3882	1389.260	1389.260	1389.260	0				1389.260000	timed-transcript-median	closely-consistent
+8acaef3a22203b972835b043	Rarely Needed Protocols_ Myth, Technology, and Moral Choice.txt	3811	1309.380	1309.380	1309.380	0				1309.380000	timed-transcript-median	closely-consistent
+c08f65f023e5ec2734e565ca	Architectural Layers of Reality.txt	3699				1	1276.536000	1276.536000	1276.536000	1276.536000	published-audio-median	published-audio-duration
+57b9b859812910f7c56d960c	AI_cannot_replicate_wordless_thought.txt	3687	1236.260	1236.260	1236.260	0				1236.260000	timed-transcript-median	closely-consistent
+c7773e917eb790adbd6fac58	Entropy Flux Metrics.vtt	3590	1277.420	1277.420	1277.420	0				1277.420000	timed-transcript-median	single-timed-source
+5d0bb0b0d341a9079cb19b1e	Fixing_AI_Hallucinations_with_TARTAN.txt	3514	1180.090	1302.495	1424.900	2	1180.584000	1287.983429	1395.382857	1287.983429	published-audio-median	multiple-audio-variants-review
+7b246075d07b4a83d10b759f	Defending_human_reasoning_against_synthetic_fluency.txt	3460	1543.860	1543.860	1543.860	0				1543.860000	timed-transcript-median	closely-consistent
+149d61fc93138a441c833842	Time's Geometry_ Beyond Three-Dimensional Time.txt	3456	1404.060	1404.060	1404.060	0				1404.060000	timed-transcript-median	closely-consistent
+8a9ac909c28516286c3a988d	Decoding_Reality__How_RSVP,_TARTAN,_and_HYDRA_are_Forging_a_New_Physics_of_AI_and_the_Cosmos.txt	3454	1219.520	1219.520	1219.520	0				1219.520000	timed-transcript-median	closely-consistent
+cd55fade7c7673d51046dafb	Conceptual Frameworks_ Playcosm, SFIP, Yarncrawler, Polycompilation, and BPES.txt	3393	1171.720	1171.720	1171.720	0				1171.720000	timed-transcript-median	closely-consistent
+670ef8cd3530adaaba41ab07	Complexity from Constraint.txt	3105	1093.780	1093.780	1093.780	0				1093.780000	timed-transcript-median	closely-consistent
+ea27670caea22a8f2b0b8c58	Societal Mesh Organs_ Civilizational Memory Infrastructure.txt	3092	1060.780	1060.780	1060.780	0				1060.780000	timed-transcript-median	closely-consistent
+fc3320f9e0dbe4119cfe0adc	Playcosm_ Unified Play and Prefigurative Simulations.vtt	3045	1059.900	1059.900	1059.900	0				1059.900000	timed-transcript-median	single-timed-source
+3c361ad3371b5fb03a73cfe2	Cómo_la_IA_contamina_tus_recuerdos.txt	3014				1	1185.084000	1185.084000	1185.084000	1185.084000	published-audio-median	published-audio-duration
+7520c12b7d9deed296230c5f	Ontological Polycompilation and Knowledge Creation Risks - version 2.txt	2789	989.720	989.720	989.720	0				989.720000	timed-transcript-median	single-timed-source
+f53b47cd71f12031aedae2fe	Temporality in Recursive Dynamics.txt	2787	917.440	917.440	917.440	0				917.440000	timed-transcript-median	closely-consistent
+8c5e6c8de926a00f38e5b639	Reverse_Dominance_and_Federated_AI__How_Systems_Fight_Entropy_f.txt	2666	919.920	972.840	1025.760	0				972.840000	timed-transcript-median	moderate-duration-variation
+485e5aca717ef07c577cd726	Ontological Polycompilation and Knowledge Creation Risks.txt	2636	911.420	911.420	911.420	0				911.420000	timed-transcript-median	single-timed-source
+ee6264d52cb7f6f0fe3725a1	La_ingeniería_de_la_violencia_mexica.txt	2560	1065.880	1065.880	1065.880	0				1065.880000	timed-transcript-median	closely-consistent
+19c274c1a6271eea183919cd	Nuestra_vara_de_la_dificultad_está_chueca.txt	2508	1081.240	1081.240	1081.240	0				1081.240000	timed-transcript-median	closely-consistent
+61310b7f17d41307505d6874	Thermodynamic_Geography_and_Recursive_Futarchy__Governing_Socie.txt	2378	933.680	933.680	933.680	0				933.680000	timed-transcript-median	closely-consistent
+bdf5cf1679ec05b4d4c0fb42	El_diseño_feo_de_tu_feed_es_intencional.txt	2259				1	867.420000	867.420000	867.420000	867.420000	published-audio-median	published-audio-duration
+8af0571baa07c4fddca0c282	La_ilusión_del_pensamiento_dual.txt	1976	811.560	811.560	811.560	0				811.560000	timed-transcript-median	closely-consistent
+3ee7e5811474c8d42a378734	التكنولوجيا_لا_تلغي_الصعوبة_بل_تعيد_توزيعها.txt	1521	801.420	801.420	801.420	0				801.420000	timed-transcript-median	closely-consistent
+cf58637e06d8288af528dc4f	Beyond_Git__Unlocking_Semantic_Infrastructure_and_a_Universal_Computable_Multiverse.txt	1234	422.400	422.400	422.400	0				422.400000	timed-transcript-median	closely-consistent
+768857091de22031b5c9da8a	El Meta-Marco Flyxion_ Unificando Física, Cognición e IA a través de RSVP_2025_08_05.txt	1141	474.300	474.300	474.300	0				474.300000	timed-transcript-median	closely-consistent
+1f9231b78fca226421b99d50	Beyond__Thinking_Out_Loud__Unpacking_AI_s_True_Reasoning_and_the_Future_of_Trustworthy_AI.txt	1056	362.140	362.140	362.140	0				362.140000	timed-transcript-median	closely-consistent

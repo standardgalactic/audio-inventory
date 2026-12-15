@@ -80,12 +80,13 @@ for index, row in enumerate(segments):
     documents.append(" ".join(words))
     groups[rid].append(index)
 
-assert len(documents) == 12850
-assert len(groups) == 850
+assert len(documents) == len(segments)
+assert set(groups) == set(texts)
+assert sum(int(r["word_count"]) for r in segments) == sum(int(r["whitespace_words"]) for r in population)
 
 assert sum(
     len(d.split()) for d in documents
-) == 6370575
+) == sum(int(r["whitespace_words"]) for r in population)
 
 def fdr_correct(pvalues):
 

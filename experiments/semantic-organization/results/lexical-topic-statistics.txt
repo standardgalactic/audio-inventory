@@ -1,0 +1,117 @@
+Documents: 839
+Lexical features: 60000
+Nonzero entries: 1861851
+
+Fitting 8 topics
+ 0 (119) brain, biological, visual, word, motor, words, cognitive, body, keyboard, finger
+ 1 ( 41) que, la, el, es, una, en, para, se, por, como
+ 2 ( 76) rsvp, entropy, coherence, plenum, scalar, fields, field, sources, entropic, vector
+ 3 (  8) في, اللي, من, هو, على, مش, هي, كل, أو, ما
+ 4 (162) public, economic, labor, platform, institutional, market, people, society, social, money
+ 5 (152) code, ai, file, database, flyxion, software, text, history, user, execution
+ 6 ( 95) quantum, universe, particle, particles, cosmic, negative, galaxy, physicists, squared, physics
+ 7 (186) admissibility, geometry, trajectory, admissible, futures, projection, constraint, manifold, universe, trajectories
+Iterations: 150
+Reconstruction error: 26.682453
+
+Fitting 12 topics
+ 0 ( 99) ai, training, evidence, prompt, test, score, models, flyxion, researchers, statistical
+ 1 ( 38) que, la, el, es, una, en, para, se, por, como
+ 2 ( 74) rsvp, entropy, coherence, fields, sources, plenum, scalar, field, vector, flow
+ 3 (  8) في, اللي, من, هو, على, مش, هي, كل, أو, ما
+ 4 (130) platform, labor, public, economic, market, social, institutional, society, people, economy
+ 5 ( 75) spherepop, history, pop, git, refusal, file, code, compiler, program, ledger
+ 6 ( 33) real numbers, complex numbers, triangle, squared, matrix, real number, quantum, quantum mechanics, numbers, imaginary
+ 7 (171) admissibility, geometry, trajectory, projection, manifold, admissible, constraint, trajectories, universe, geometric
+ 8 ( 90) brain, keyboard, motor, finger, visual, fingers, word, typing, letters, cognitive
+ 9 ( 80) thermal, heat, water, cell, heating, energy, temperature, cells, biological, cooling
+10 ( 38) galaxy, galaxies, cosmic, dark matter, stars, gravitational, big bang, early universe, cosmology, bang
+11 (  3) est, ut, sed, ubi, ita, sicut, illa, ipsa, hic, cum
+Iterations: 128
+Reconstruction error: 26.48358
+
+Fitting 16 topics
+/home/bonobo/corpus-engine/.venv/lib/python3.12/site-packages/sklearn/decomposition/_nmf.py:1693: ConvergenceWarning: Maximum number of iterations 400 reached. Increase it to improve convergence.
+  warnings.warn(
+ 0 ( 84) evidence, ai, public, institutional, claim, essay, psychological, argument, people, text
+ 1 ( 38) que, la, el, es, una, en, para, se, por, como
+ 2 ( 63) rsvp, entropy, sources, coherence, fields, plenum, entropic, potentially, scalar, potential
+ 3 (  8) في, اللي, من, هو, على, مش, هي, كل, أو, ما
+ 4 ( 68) platform, labor, market, economic, economy, money, platforms, financial, pay, public
+ 5 ( 63) ai, training, models, researchers, test, paper, neural, score, representation, trained
+ 6 ( 24) real numbers, complex numbers, real number, imaginary, triangle, quantum mechanics, quantum, local tomography, matrix, amplitudes
+ 7 ( 53) spherepop, pop, sphere pop, sphere, calculus, computation, refusal, bind, program, refuse
+ 8 ( 69) file, cryptographic, hash, git, database, files, user, server, document, commit
+ 9 ( 61) thermal, heat, heating, cooling, water, temperature, waste, energy, liquid, data center
+10 ( 39) galaxy, galaxies, cosmic, dark matter, stars, gravitational, big bang, early universe, cosmology, bang
+11 ( 81) sheaf, manifold, rsvp, obstruction, entropy, geometry, topological, constraint, vector, projection
+12 (  3) est, ut, sed, ubi, ita, sicut, illa, ipsa, hic, cum
+13 ( 86) reachability, admissibility, repair, futures, distinctions, noun, trajectory, reachable, universe, objects
+14 ( 32) keyboard, typing, finger, gesture, fingers, letters, motor, arabic, keys, letter
+15 ( 67) brain, biological, body, neurons, sensory, biology, experience, cortex, feel, emotion
+Iterations: 400
+Reconstruction error: 26.334984
+
+Fitting 24 topics
+ 0 ( 55) psychological, social, moral, narrative, person, people, evidence, emotional, audience, media
+ 1 ( 38) que, la, el, es, una, en, para, se, por, como
+ 2 ( 13) manifold, tangent, gradient, tangent space, curvature, sgdm, semantic manifold, mgi, geometric, morse
+ 3 (  8) في, اللي, من, هو, على, مش, هي, كل, أو, ما
+ 4 ( 61) labor, platform, market, economic, money, economy, platforms, public, financial, pay
+ 5 ( 49) cryptographic, database, ledger, hash, record, file, server, verification, git, commit
+ 6 (  9) complex numbers, real numbers, local tomography, real number, quaternions, imaginary, quantum mechanics, tomography, bistochastic, hermitian
+ 7 ( 74) reachability, repair, distinctions, admissibility, noun, futures, trajectory, reachable, nouns, objects
+ 8 ( 24) vim, command, cursor, editor, files, file, commands, unix, keystrokes, keyboard
+ 9 ( 30) thermal, heat, heating, cooling, data center, heater, xylomorphic, waste, temperature, hot
+10 ( 29) cosmic, galaxies, cosmology, big bang, bang, cosmological, redshift, galaxy, dark energy, gravity
+11 ( 68) sheaf, obstruction, rsvp, entropy, topological, constraint, phi, projection, field, coherence
+12 (  3) est, ut, sed, ubi, ita, sicut, illa, ipsa, hic, cum
+13 (  9) admissibility distortion, reachable futures, distortion, reachability, futures, interventional, beam, passive observation, reachable, safety classifier
+14 ( 16) gesture, finger, fingers, keyboard, motor, arabic, typing, qwerty, letters, pinky
+15 ( 32) audio, acoustic, video, camera, scene, pixels, viewer, file, pixel, movie
+16 ( 79) ai, training, prompt, researchers, reasoning, models, training data, trained, language model, weights
+17 ( 52) biological, biology, cells, tissue, brain, neurons, cell, body, chemical, cortex
+18 ( 44) rsvp, potentially, entropy, fields, sources, ideas, maybe, things like, coherence, recursive
+19 (  7) 1b, lap 1b, lap, galaxy, solar masses, lap1b, dark matter, stars, reionization, 300 solar
+20 (  7) positive geometry, pentagon, hamed, scattering, kes, virtual particles, hexagon, feynman, anti interior, feynman diagrams
+21 ( 27) irreversible, commitment, sources, coherence, irreversible commitment, history, histories, constraint, structural, abstraction
+22 ( 63) squared, distance, number, numbers, theorem, algebra, plus, square, circle, formula
+23 ( 42) spherepop, pop, sphere pop, sphere, computation, calculus, refusal, programming, lambda calculus, program
+Iterations: 218
+Reconstruction error: 26.07905
+
+Fitting 32 topics
+ 0 ( 22) biological, brain, neurons, body, biology, tissue, cells, cortex, neuron, organism
+ 1 ( 36) la, el, que, es, una, en, para, se, las, del
+ 2 ( 32) rsvp, entropy, fields, potentially, scalar, coherence, field, vector, plenum, tartan
+ 3 (  8) في, اللي, من, هو, على, مش, هي, كل, أو, ما
+ 4 ( 52) economic, market, labor, institutional, economy, workers, society, institutions, financial, money
+ 5 ( 41) cryptographic, database, ledger, hash, record, file, git, verification, commit, server
+ 6 (  8) complex numbers, real numbers, local tomography, real number, quaternions, tomography, imaginary, quantum mechanics, bistochastic, hermitian
+ 7 ( 59) sheaf, obstruction, rsvp, topological, constraint, entropy, projection, clio, phi, coherence
+ 8 ( 12) vim, command, cursor, editor, keystrokes, commands, unix, files, file, keyboard
+ 9 ( 29) thermal, heat, heating, cooling, heater, data center, xylomorphic, hot, celsius, temperature
+10 (  7) 1b, lap 1b, lap, galaxy, solar masses, lap1b, dark matter, reionization, stars, 300 solar
+11 ( 39) platform, platforms, users, user, revenue, digital, engagement, creator, facebook, content
+12 (  3) est, ut, sed, ubi, ita, sicut, illa, ipsa, hic, cum
+13 (  9) admissibility distortion, reachable futures, distortion, reachability, interventional, futures, beam, passive observation, safety classifier, reachable
+14 ( 11) arabic, linguistics, arabic script, spanish, letters, english, noun, consonant, vowel, dots
+15 (  5) urfn, haplopraxis, 11 hour, flares, players, star systems, semantic capital, player, 000 star, blink
+16 ( 65) ai, training, prompt, researchers, reasoning, trained, models, training data, weights, score
+17 ( 77) psychological, narrative, evidence, moral, person, audience, social, people, emotional, truth
+18 (  9) gesture, finger, fingers, keyboard, motor, typing, qwerty, index finger, pinky, slingshot
+19 ( 30) spherepop, pop, sphere pop, sphere, computation, calculus, refusal, programming, lambda calculus, program
+20 (  6) positive geometry, pentagon, hamed, scattering, kes, virtual particles, hexagon, feynman, anti interior, feynman diagrams
+21 ( 26) irreversible, commitment, sources, irreversible commitment, coherence, histories, history, constraint, abstraction, structural
+22 ( 67) squared, distance, number, numbers, theorem, algebra, plus, square, negative, circle
+23 ( 13) tangent, manifold, tangent space, sgdm, mgi, semantic manifold, morse, normal component, magi, curvature
+24 ( 34) galaxies, cosmic, big bang, bang, cosmology, cosmological, galaxy, redshift, quantum, gravity
+25 (  6) playcosm, toy car, privilege gates, barbie, affordances, gamification, toys, age empires, simulations, toy
+26 (  5) rna, polymerase, coli, ribosome, admissible projection, cryptography, nucleoid, function survives, enzyme, cytoplasm
+27 ( 75) reachability, repair, distinctions, admissibility, noun, nouns, trajectory, futures, reachable, objects
+28 ( 42) audio, acoustic, camera, video, pixels, scene, encoder, pixel, file, viewer
+29 (  3) reappropriation, polycompilation, deutsch, constructor, constructor theory, ontological polycompilation, knowledge creation, reappropriation operator, david deutsch, polyconstructor
+30 (  2) essa, dados, que, em, sim, precisa, para, quem, com, num
+31 (  6) ncl, incompleteness, superset, dipole, falling outward, nl, cmb, encoding ratchets, null, readiness
+Iterations: 369
+Reconstruction error: 25.854507

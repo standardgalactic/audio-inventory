@@ -1,0 +1,173 @@
+\section{Global Semantic Organization}
+
+\subsection{Purpose of the global analysis}
+
+Before investigating sequential organization, it is useful to characterize the global semantic composition of the corpus. The global analysis serves two purposes. First, it establishes whether substantially different representational systems identify comparable thematic regularities within the assembled population. Second, it provides a thematic partition for subsequent tests of positional generalization. If a positional decoder succeeds only because similar subjects recur at similar locations within related recordings, its performance may deteriorate when an entire thematic region is withheld from training. A global semantic classification therefore provides a means of constructing a more restrictive validation condition. The global analysis is not intended to establish a definitive taxonomy of the research material.
+
+Its classifications are operational partitions induced by particular representations, algorithms, and choices of resolution.
+
+\subsection{Lexical topic decomposition}
+
+The document-level lexical representation
+is organized as a nonnegative matrix
+\[
+    A\in\mathbb{R}_{\geq0}^{N\times p},
+\]
+where \(N=839\) is the number of
+recording families and \(p\) is
+the number of retained lexical
+features.
+
+Nonnegative matrix factorization
+\citep{lee1999learning}
+approximates this matrix through
+\[
+    A\approx WH,
+\]
+where
+\[
+    W\in\mathbb{R}_{\geq0}^{N\times K}
+\]
+and
+\[
+    H\in\mathbb{R}_{\geq0}^{K\times p}.
+\]
+
+The rows of \(H\) describe nonnegative lexical components, while the rows of \(W\) describe the contributions of those components to individual recordings. The factorization minimizes a reconstruction objective based upon the discrepancy between \(A\) and \(WH\). Unlike a hard partition, the factorization permits a recording to exhibit substantial contributions from multiple components. This is particularly appropriate for research material whose subjects frequently intersect. A presentation concerning semantic computation may, for example, also contain substantial material concerning geometry, logic, information theory, or epistemology. The lexical decomposition does not require these subjects to be mutually exclusive.
+
+\subsection{Topic resolution and normalization}
+
+The lexical decomposition is
+evaluated at the component
+counts
+\[
+    K\in\{8,12,16,24,32\}.
+\]
+
+The factorization uses nonnegative double singular value decomposition initialization with the averaging variant, a fixed random seed of 42, and a maximum of 400 iterations.
+
+For descriptive comparison,
+each row of \(W\) is
+normalized to unit sum:
+\[
+    \widetilde W_{ik}
+    =
+    \frac{W_{ik}}{\sum_{r=1}^{K}W_{ir}},
+\]
+when the denominator is
+positive.
+
+A dominant lexical component
+is then assigned through
+\[
+    \ell_i=
+    \operatorname*{arg\,max}_{k}
+    \widetilde W_{ik}.
+\]
+
+This hard assignment is used for comparison with the neural clustering results. The normalized coefficients are not interpreted as calibrated probabilities of thematic membership.
+
+Nonnegative matrix factorization
+possesses a component-wise
+scaling ambiguity. For a
+positive diagonal matrix \(D\),
+\[
+    WH=(WD)(D^{-1}H).
+\]
+
+Row normalization of \(W\) does not eliminate this ambiguity in general. The reported component contributions and dominant assignments therefore remain conditional upon the fitted factorization and its scaling conventions.
+
+\subsection{Interpretation of lexical components}
+
+The lexical components are examined through their highest-weighted terms and representative recordings. Across the investigated resolutions, the components include recurring material concerning mathematical formalism, semantic computation, cosmology, physical organization, programming systems, linguistic structure, epistemic evaluation, and economic organization. More specialized components contain terminology associated with particular formal systems, representational frameworks, and research problems. The presence of such components indicates that the corpus contains recurrent lexical structure at multiple levels of specificity. The components are not assigned authoritative disciplinary identities. A component may reflect a particular technical vocabulary, a language, a recurring presentation format, or a collection of related research documents.
+
+The interpretation of components is consequently descriptive and provisional. Recording titles are retained as metadata for interpreting the resulting components, rather than supplied as separate predictive features to the factorization.
+
+\subsection{Neural semantic clustering}
+
+The neural classification operates on the normalized recording centroids introduced in the preceding section.
+
+For a prescribed number
+of clusters \(K\), the
+clustering procedure
+minimizes the standard
+\(K\)-means objective \citep{lloyd1982least}
+\[
+    J=
+    \sum_{i=1}^{N}
+    \|c_i-m_{g_i}\|_2^2,
+\]
+where \(g_i\) denotes
+the cluster assignment
+of recording \(i\)
+and \(m_{g_i}\) denotes
+the corresponding fitted
+cluster centre.
+
+The input recording representations are unit-normalized, but the fitted cluster centres are not required to possess unit norm. The procedure is therefore ordinary Euclidean \(K\)-means applied to normalized inputs, rather than spherical \(K\)-means. The distinction matters because Euclidean assignment to unconstrained centres depends upon both their directions and their magnitudes. The clustering is evaluated at the same five resolutions used for the lexical topic decomposition. Each configuration uses 20 initializations, a fixed random seed of 42, and a maximum of 500 iterations. The retained solution is selected according to the clustering objective.
+
+\subsection{Cluster separation}
+
+The quality of the neural partition is examined using the silhouette coefficient \citep{rousseeuw1987silhouettes} computed with cosine dissimilarity. For observation \(i\), let \(a_i\) denote its mean dissimilarity to other observations in its assigned cluster. Let \(b_i\) denote the smallest mean dissimilarity between observation \(i\) and the observations in another cluster.
+
+The silhouette
+coefficient is
+\[
+    s_i=
+    \frac{b_i-a_i}{\max(a_i,b_i)},
+\]
+with the conventional
+treatment of degenerate
+cases.
+
+The corpus-level coefficient is the mean of the individual values. Positive coefficients indicate that observations are, on average, more closely associated with their assigned clusters than with their nearest alternative clusters. Values close to zero indicate comparatively weak separation. The silhouette measure does not establish that the fitted partition corresponds to a unique or objectively correct semantic taxonomy.
+
+\subsection{Partition balance}
+
+Cluster-size balance is measured through normalized partition entropy.
+
+Let
+\[
+    p_k=\frac{N_k}{N}
+\]
+denote the fraction
+of recordings assigned
+to cluster \(k\).
+
+The normalized entropy
+is
+\[
+    \mathcal H_{\mathrm{norm}}
+    =
+    -\frac{
+        \sum_{k=1}^{K}p_k\log p_k
+    }{\log K},
+\]
+using the convention
+\(0\log0=0\).
+
+A value of unity corresponds to an exactly balanced partition. Lower values indicate greater concentration of observations within a subset of clusters. High partition entropy does not imply high semantic separation. A balanced partition may divide a continuous semantic population into similarly sized regions without identifying distinct natural groups. Partition balance and separation are therefore reported as different descriptive properties.
+
+\subsection{Agreement between lexical and neural partitions}
+
+The dominant lexical component assignments are compared with the neural cluster assignments at each investigated resolution. Three complementary partition agreement measures are employed: the adjusted Rand index, adjusted mutual information, and normalized mutual information. The adjusted Rand index \citep{hubert1985comparing} evaluates agreement between pairwise membership decisions relative to a chance model. Adjusted mutual information \citep{vinh2010information} measures the shared information between partitions with a correction for expected chance agreement. Normalized mutual information rescales the shared information relative to the entropies of the partitions. These measurements are invariant to arbitrary permutations of the component and cluster labels. Consequently, no manual alignment between lexical component numbers and neural cluster numbers is required.
+
+Agreement between the partitions provides evidence that the two representational systems detect related global regularities. Disagreement may arise from differences in feature sensitivity, component overlap, cluster geometry, language, or the hard assignment of a recording to its dominant lexical component.
+
+\subsection{Observed global organization}
+
+\input{tables/global-semantic-organization}
+
+The classification resolutions exhibit different forms of organizational adequacy. The eight-cluster partition attains the highest cosine silhouette coefficient among the tested resolutions, approximately 0.1175, whereas the twelve-cluster partition attains the highest adjusted mutual information with the corresponding dominant lexical classification, approximately 0.5448. The twelve-cluster partition maximizes adjusted Rand agreement, approximately 0.4009. These differences preclude identifying a uniquely privileged classification resolution independently of the criterion by which organizational adequacy is assessed.
+
+The modest silhouette coefficients across all tested resolutions suggest that the partitions constitute coarse discretizations of a substantially continuous representational geometry. At the twelve-cluster resolution, cluster sizes range from eight to 141 recordings.
+
+\subsection{Selection of the thematic validation partition}
+
+The twelve-cluster neural partition is retained as the operational thematic classification for the subsequent cross-topic positional decoding experiment. Its selection is motivated by the comparatively favourable adjusted mutual information with the lexical classification. This selection does not imply that the corpus possesses twelve intrinsically discrete semantic regions. The selected partition is constructed using the complete population of recording centroids. Its subsequent use to define held-out thematic groups is therefore transductive at the level of group construction. The positional decoder itself is fitted without the recordings assigned to the held-out cluster.
+
+Nevertheless, the partition used to define those groups has already incorporated the representations of the withheld recordings. The experiment should accordingly be interpreted as generalization across an operational semantic partition, rather than as a fully inductive test on independently acquired thematic populations.
+
+\subsection{Thematic organization and sequential organization}
+
+The recording centroids used in this section are invariant to segment permutation. The resulting global semantic classifications therefore do not depend directly upon the original ordering of the segments. A recording may retain its global classification after the destruction of its explicit sequential structure. This illustrates the distinction between thematic identification and organizational preservation. The global analysis establishes the presence of recurring semantic regions within the corpus, but does not establish that the original sequence is recoverable.

@@ -1,0 +1,234 @@
+\section{Positional Decoding and Thematic Generalization}
+
+\subsection{From directional alignment to positional inference}
+
+Directional alignment characterizes the relationship between aggregate representations of earlier and later portions of a recording. It does not establish that individual intermediate passages can be assigned approximate sequential locations. A recording may exhibit a consistent opening-to-closing displacement while its interior passages remain difficult to order. Positional decoding provides a more restrictive test. Rather than comparing only two aggregate windows, the decoder attempts to estimate the location of each retained segment within its recording. The decoder receives numerical representations without the corresponding reference positions at evaluation time. Its predictions are compared with the withheld reference ordering.
+
+\subsection{Normalized positional targets}
+
+For a retained sequence of
+\(n\) segments, define the
+reference position of segment
+\(i\) as
+\[
+    t_i=\frac{i-1}{n-1}.
+\]
+
+The target lies in the interval \([0,1]\), with zero corresponding to the first retained segment and unity corresponding to the last retained segment. For boundary-trimmed conditions, positions are defined relative to the retained interior. They are not the original normalized positions within the complete recording. This distinction prevents the evaluation from requiring the decoder to estimate the amount of material removed from the boundaries. It also means that comparisons across trimming conditions concern the recovery of different retained sequences.
+
+\subsection{Regularized linear decoding}
+
+The positional decoder is implemented through ridge regression \citep{hoerl1970ridge}. Let \(z_{k,i}\) denote the selected representation of segment \(i\) from recording \(k\).
+
+The predicted position is
+\[
+    \widehat t_{k,i}
+    =
+    w^\top z_{k,i}+b.
+\]
+
+The fitted parameters minimize
+a regularized squared-error
+objective of the form
+\[
+    \mathcal L_{\mathrm{ridge}}(w,b)
+    =
+    \sum_{k\in\mathcal{T}}
+    \sum_{i=1}^{n_k}
+        \omega_{k,i}
+        \left(
+            t_{k,i}-w^\top z_{k,i}-b
+        \right)^2
+    +
+    \alpha\|w\|_2^2.
+\]
+
+The observation weights are inversely proportional to the number of retained segments in their recording. They are subsequently normalized to unit mean within the training population. Consequently, every training recording contributes the same total observation weight, irrespective of its retained length.
+
+The regularization parameter
+is fixed at
+\[
+    \alpha=1.
+\]
+
+The experiment does not select a separate regularization parameter by maximizing performance on the withheld recordings. Predictions are not clipped to the target interval. This permits the absolute-error measurement to retain penalties for predictions outside the range of admissible reference positions.
+
+\subsection{Absolute and recording-centred representations}
+
+Two representational conditions are examined.
+
+The absolute condition
+uses the original normalized
+segment embeddings:
+\[
+    z_{k,i}=x_{k,i}.
+\]
+
+The recording-centred condition
+uses
+\[
+    z_{k,i}=x_{k,i}-\mu_k,
+\]
+where
+\[
+    \mu_k=\frac{1}{n_k}
+          \sum_{j=1}^{n_k}x_{k,j}.
+\]
+
+The centred representation requires access to the collection of retained segments from the recording, but not to their original ordering. It is therefore compatible with the unordered-set reconstruction problem. The distinction is relevant because absolute semantic location may vary substantially between recordings concerning different subjects. Subtracting the recording-specific mean removes an additive component of this variation. The remaining representations retain the relative displacements among passages within the recording.
+
+\subsection{An intercept property of centred decoding}
+
+The centring transformation has a useful consequence for the fitted positional decoder.
+
+\begin{proposition}
+Suppose that every training
+recording is centred using
+its retained segment mean,
+that observation weights
+are constant within each
+recording, and that the
+intercept is unpenalized.
+For the normalized positional
+targets defined above,
+the fitted intercept is
+\(b=1/2\).
+\end{proposition}
+
+\begin{proof}
+For each recording,
+\[
+    \sum_{i=1}^{n_k}z_{k,i}=0
+\]
+and
+\[
+    \frac{1}{n_k}
+    \sum_{i=1}^{n_k}t_{k,i}
+    =
+    \frac12.
+\]
+
+Let the constant observation weight within recording \(k\) be \(\omega_k\).
+
+Differentiating the loss
+with respect to the
+unpenalized intercept gives
+\[
+    \sum_k\omega_k
+    \sum_i
+    (t_{k,i}-w^\top z_{k,i}-b)
+    =
+    0.
+\]
+
+The centred representation term vanishes within each recording.
+
+The remaining expression is
+\[
+    \sum_k\omega_k n_k
+    \left(\frac12-b\right)
+    =
+    0.
+\]
+
+Since the total observation
+weight is positive, it
+follows that \(b=1/2\).
+\end{proof}
+
+For a withheld recording centred in the same manner, the mean predicted position is therefore one half, up to numerical precision. This property supplies a recording-specific calibration constraint without requiring knowledge of the reference ordering. It does not guarantee that the individual predictions are correctly ordered or accurately dispersed around their mean.
+
+\subsection{Evaluation measurements}
+
+The positional experiment uses several complementary evaluation measurements. Spearman rank correlation \citep{spearman1904proof} measures the association between the predicted and reference positional rankings. Kendall rank correlation \citep{kendall1938measure} measures concordance and discordance between pairs of positions. Pairwise order accuracy measures the proportion of constituent pairs whose reference precedence relation is correctly identified. Predicted ties receive half credit in the pairwise accuracy calculation.
+
+Absolute positional error
+is measured through
+\[
+    E_k
+    =
+    \frac{1}{n_k}
+    \sum_{i=1}^{n_k}
+    |\widehat t_{k,i}-t_{k,i}|.
+\]
+
+The constant-prediction
+baseline assigns
+\[
+    \widehat t_{k,i}=\frac12
+\]
+to every segment.
+
+This baseline contains no discriminative positional information. The comparison with its absolute error measures whether the learned decoder improves upon assigning every passage the midpoint of the retained sequence. Each recording contributes equally to the aggregate evaluation measurements.
+
+\subsection{Controlled positional decoding}
+
+The positional experiments use the same controlled population of 605 recordings employed in the interior directionality analysis. Five-fold recording-level cross-validation is performed under each trimming and representational condition. The original sequence indices are used to construct training targets and evaluate held-out predictions. They are not included among the predictive features.
+
+\input{tables/positional-decoding}
+
+The untrimmed recording-centred condition attains a mean Spearman rank correlation of approximately 0.759. Its mean pairwise order accuracy is approximately 0.803. Thus, when two distinct segments are selected from a withheld recording, the decoder identifies their reference precedence relation correctly in approximately four fifths of comparisons, averaged at the recording level. This result does not mean that four fifths of the segments are assigned their exact original positions. Pairwise precedence recovery and exact positional recovery are distinct evaluation properties.
+
+\subsection{Effects of recording centring}
+
+The recording-centred condition produces slightly greater mean ordinal accuracy than the absolute condition at every investigated trimming level. For the untrimmed condition, the mean pairwise order accuracy increases from approximately 0.8012 to 0.8034. The corresponding mean absolute positional error decreases from approximately 0.1767 to 0.1613. Relative to the constant midpoint baseline, the recording-centred decoder reduces mean absolute error by approximately 39.2 percent. The absolute representation reduces the corresponding error by approximately 33.3 percent. The principal advantage of centring in the untrimmed condition is therefore improved positional calibration rather than a large increase in ordinal discrimination.
+
+This distinction is consistent with the intercept property established above. It does not demonstrate that centring removes every topic-specific component of the representation.
+
+\subsection{Attenuation under boundary removal}
+
+Positional decoding performance decreases as progressively larger portions of the original boundaries are removed. For the recording-centred condition, mean pairwise order accuracy decreases from approximately 0.803 without trimming to approximately 0.628 at trim four. Mean Spearman rank correlation decreases from approximately 0.759 to approximately 0.335. The decoder nevertheless retains positive ordinal discrimination within the most extensively trimmed interiors.
+
+Chance-normalized ordinal
+recoverability is
+\(R_P=2A_P-1\).
+
+Under this normalization, the recording-centred decoder attains approximately 0.607 in the untrimmed condition and 0.248 at trim four. The latter represents approximately 40.8 percent of the untrimmed chance-normalized ordinal recoverability. This ratio differs from the corresponding retention ratio for directional alignment. The two experiments measure different properties of the representation. Directional alignment characterizes a displacement between selected windows, whereas positional decoding evaluates the relative locations of all retained segments.
+
+\subsection{Ordinal discrimination and positional calibration}
+
+The boundary-removal experiment also reveals a distinction between ordinal discrimination and absolute positional calibration. At trim four, the recording-centred decoder retains a mean pairwise order accuracy of approximately 0.624. Its mean absolute positional error is approximately 0.258, compared with a constant-prediction baseline of approximately 0.280. The improvement over the constant baseline is therefore considerably smaller than in the untrimmed condition. A decoder may retain useful information about the relative order of passages while remaining uncertain about their absolute normalized locations. The distinction is important for reconstruction. Sorting predicted positions requires ordinal discrimination, but does not require perfect calibration of the predicted position values.
+
+Conversely, a hybrid reconstruction objective that directly penalizes positional discrepancies may be affected by the calibration of those predictions.
+
+\subsection{Aggregate positional profiles}
+
+The recording-level evaluation measurements summarize predictive performance but do not describe its distribution across sequential locations. Aggregate positional profiles are therefore constructed by interpolating each recording's predictions onto a common normalized position grid. The grid contains 21 equally spaced locations between zero and unity. The resulting profiles summarize the mean, median, and interquartile range of predicted positions at each reference location. Interpolation is used only for descriptive aggregation after prediction. It does not supply reference positions to the decoder. The profiles permit the examination of systematic positional compression, boundary effects, and differences between the absolute and centred conditions.
+
+They should not be interpreted as additional independent observations, since neighbouring interpolated values originate from the same recording-level predictions. Aggregate positional profiles provide a complementary description of the boundary-removal effect. For the recording-centred representation, the mean predicted positions of the first and last retained segments are approximately \(0.1150\) and \(0.8746\) in the untrimmed condition. After removing one segment from each end, the corresponding values become \(0.2536\) and \(0.7503\). After removing two segments from each end, they become approximately \(0.3002\) and \(0.7002\). The predicted positional range therefore contracts as the original boundary material is removed. This contraction is consistent with the attenuation of positional evidence observed in the rank-based evaluation measurements.
+
+It also distinguishes the recovery of relative ordering from the accurate calibration of absolute normalized positions.
+
+A decoder can retain substantial
+ordinal discrimination even when its
+predictions occupy a comparatively
+restricted numerical interval.
+\subsection{Generalization across thematic partitions}
+
+Recording-level cross-validation prevents direct reuse of evaluated recordings during decoder fitting. However, it permits recordings belonging to similar thematic regions to occur in both training and evaluation partitions. A complementary experiment therefore constructed validation partitions from the twelve-cluster neural classification. For each partition, the positional decoder was fitted using recordings outside the held-out semantic cluster and evaluated using recordings belonging to that cluster. The experiment retained the controlled population of 605 recordings and the recording-centred representation.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Positional decoding under recording-level
+and thematic holdout validation.}
+\label{tab:thematic-holdout}
+\begin{tabular}{rrrrr}
+\toprule
+& \multicolumn{2}{c}{Recording-level}
+& \multicolumn{2}{c}{Thematic holdout} \\
+\cmidrule(lr){2-3}
+\cmidrule(lr){4-5}
+Trim & Spearman & Order accuracy
+     & Spearman & Order accuracy \\
+\midrule
+0 & 0.7597 & 0.8037 & 0.7578 & 0.8026 \\
+2 & 0.5857 & 0.7256 & 0.5799 & 0.7234 \\
+4 & 0.3243 & 0.6238 & 0.3332 & 0.6293 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The thematic holdout results closely approximate those obtained under the original recording-level validation procedure. In the untrimmed condition, pairwise order accuracy decreases by approximately 0.10 percentage points. After removing two segments from each end, the decrease is approximately 0.22 percentage points. After removing four segments from each end, the thematic holdout accuracy slightly exceeds the corresponding recording-level validation accuracy. The small differences indicate that the learned positional regularity generalizes across the investigated thematic partition. The result weakens an interpretation according to which positional decoding depends predominantly upon learning topic-specific sequential arrangements. It remains compatible with an explanation based upon recurring rhetorical conventions shared across thematic regions.
+
+The semantic partition was constructed using the complete recording-centroid population. The holdout experiment is therefore conditional upon a transductively constructed thematic partition. It does not constitute fully independent validation on previously unseen discourse populations. Furthermore, semantic cluster membership does not guarantee independence between underlying source documents. The experiment establishes robustness across the declared thematic partition, rather than generalization across independently verified source families.

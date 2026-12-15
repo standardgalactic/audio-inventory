@@ -1,0 +1,47 @@
+\section{Introduction}
+
+An ordered representation contains information that is not exhausted by the properties of its individual constituents. The organization of a discourse, computation, biological process, or historical record depends partly upon relations among its elements, including precedence, adjacency, orientation, and dependency. An operation that preserves the constituents while eliminating their explicit organization may therefore preserve substantial content while destroying some of the relations through which that content acquires its functional significance. The destruction of an explicit relation, however, does not necessarily entail the destruction of every informational resource through which that relation might subsequently be reconstructed. The surviving constituents may exhibit asymmetries, similarities, complementarities, or other structural regularities that constrain the possible organizations from which they originated. A representation can consequently lose its explicit ordering while retaining a degree of latent order.
+
+This distinction is especially relevant to semantic computation. Contemporary embedding systems transform linguistic expressions into numerical representations that support comparison, retrieval, classification, and aggregation. These operations frequently treat semantic representations as elements of an unordered collection. The order in which the represented expressions originally occurred may be discarded, retained only as external metadata, or replaced by an organization induced through similarity. The adequacy of such transformations cannot be assessed solely through the preservation of thematic content. Two representations may concern the same subject matter while differing substantially in the organization of their constituent propositions. Conversely, two discourses concerning different subjects may exhibit comparable organizational properties. Semantic fidelity and organizational fidelity are therefore distinguishable dimensions of representational adequacy.
+
+this study examines these distinctions through a large corpus of extended generated discourse. Rather than attempting to establish a general theory of linguistic understanding from embedding similarity, it considers a more restricted inverse problem: given semantic representations of passages whose original ordering has been withheld, to what extent can the relations determined by that ordering be reconstructed?
+
+\subsection{Explicit and latent organization}
+
+Consider a sequence of distinguishable
+passages represented by
+\[
+    X=(x_1,x_2,\ldots,x_n).
+\]
+The sequence determines a collection of
+precedence relations, directed transitions,
+and undirected neighbourhood relations.
+Replacing the sequence by an unordered
+collection of its elements eliminates the
+explicit specification of these relations.
+
+If the elements are independently distinguishable and no additional information is available, there are \(n!\) possible arrangements. A procedure that reconstructs the original ordering more accurately than an appropriate random baseline must exploit information available either in the surviving representation or in externally acquired organizational regularities. Such reconstruction need not be exact. A recovered sequence may preserve most precedence relations while failing to recover many original transitions. Alternatively, it may preserve local neighbourhoods while reversing substantial portions of the original discourse. These possibilities motivate a distinction between the existence of recoverable organizational information and the particular relational structures through which that information becomes accessible.
+
+The term \emph{latent order} is used here in an operational sense. It denotes the degree to which an ordering relation that is no longer explicitly specified can be reconstructed by a declared procedure from a surviving representation and any permitted external training information. It does not imply that the original sequence remains uniquely encoded in the representation.
+
+\subsection{The inadequacy of thematic fidelity}
+
+A conventional measure of semantic similarity evaluates the proximity of representations within a designated semantic space. Such proximity can be useful for identifying common subject matter, but it does not establish that the represented material performs the same function within an extended discourse. An introductory passage may establish the problem to which a subsequent passage supplies a response. An intermediate passage may introduce a distinction whose consequences are elaborated later. A concluding passage may summarize or qualify claims developed throughout the preceding sequence. These functional differences need not correspond to differences in thematic identity. Indeed, passages occupying distinct organizational roles may be semantically similar precisely because they concern the same problem.
+
+It follows that the preservation of semantic proximity cannot by itself establish the preservation of discursive organization. The latter requires attention to relations among passages and to the operations for which those relations are consequential.
+
+\subsection{The empirical inverse problem}
+
+The corpus examined in this study contains 839 recording families representing approximately 620 hours of extended discourse. Representative transcripts are partitioned into consecutive segments, from which both sparse lexical representations and dense neural embeddings are constructed. Throughout the investigation, the recorded sequence supplies the evaluation reference. Its recovery is not assumed to establish logical necessity, argumentative validity, or the unique correctness of the original arrangement.
+
+\subsection{Relational complementarity}
+
+A central hypothesis of the study is that different relational properties of an original sequence may remain recoverable through different measurements of the surviving representation. Local similarity supplies evidence concerning which passages belong near one another, but a symmetric similarity measure cannot by itself distinguish a sequence from its reversal. A learned positional representation supplies directional information, but accurate estimates of relative position need not identify the original neighbouring passages. The combination of these resources may therefore recover organizational properties that neither resource recovers adequately in isolation. This complementarity is evaluated empirically rather than presumed from the construction of the reconstruction objective.
+
+The distinction also motivates a multiobjective conception of representational adequacy. A reconstruction that improves precedence recovery while degrading adjacency recovery cannot be declared superior without specifying the relative importance of these properties. The resulting evaluation problem is naturally expressed through recoverability profiles and dominance relations.
+
+\subsection{Scope of the investigation}
+
+The corpus consists of generated conversational presentations of research material. Its organizational regularities may arise from the source documents, the conventions of the generation system, the selection and preparation of source material, or interactions among these factors. The experiments do not identify the independent causal contribution of each of these processes. Nor do they establish that the observed regularities generalize to human conversation, formal proofs, independently authored essays, or discourse produced by unrelated generation systems. The contribution is instead an empirically grounded account of how several distinguishable relational properties remain partially recoverable following the elimination of explicit sequence information.
+
+The broader theoretical implication is that the consequences of representational compression depend not only upon what is directly retained, but also upon what remains reconstructible, under which procedures, and with respect to which relational requirements.

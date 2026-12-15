@@ -1,0 +1,20 @@
+{
+  "eligible_recordings": 768,
+  "minimum_segments": 8,
+  "boundary_window_segments": 3,
+  "opening_closing_excess": {
+    "mean": 0.00033094550771395884,
+    "median": 0.010445914123650923,
+    "positive_fraction": 0.5768229166666666
+  },
+  "boundary_window_excess": {
+    "mean": -0.0020413649935124424,
+    "median": -0.0020539120104229314,
+    "positive_fraction": 0.46484375
+  },
+  "boundary_specific_excess": {
+    "mean": 0.003731481438521313,
+    "median": 0.0039220703753275465,
+    "positive_fraction": 0.6015625
+  }
+}

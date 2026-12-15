@@ -1,0 +1,202 @@
+normalized_stem	representative_filename	lexical_variants	transcript_associations	minimum_words	maximum_words	has_timed_transcript	presentation_types	provenance_statuses	repositories
+psychocinema	psychocinema.txt	1	1	28042	28042	0	book-reproduction	third-party	standardgalactic/quadrivium
+120103001mp3	120103_001.MP3.srt	1	3	21450	21450	1	spoken-monologue		standardgalactic/mindgame
+mortalcomputers	mortal-computers.txt	1	1	17262	17262	0	archived-ai-exchange	user-associated	standardgalactic/backward-compatibility
+biorelacional	bio-relacional.txt	1	1	16856	16856	0	essay-reproduction	user-associated	standardgalactic/random-thoughts
+biorelational	bio-relational.txt	1	1	13970	13970	0	essay-reproduction	user-associated	standardgalactic/random-thoughts
+whomdowetrusthowaiisreshapingourinteractionstoday	Whom Do We Trust_ How AI Is (Re)Shaping Our Interactions Today.srt	1	2	13762	13762	1	external-talk	third-party	standardgalactic/earth-mode
+coherentextrapolatedvision	Coherent-Extrapolated-Vision.txt	1	1	13555	13555	0	archived-ai-exchange	user-associated	standardgalactic/backward-compatibility
+dynamicstest	dynamics-test.txt	1	1	11598	11598	0	book-reproduction	third-party	standardgalactic/guardrails
+geometricdefensemechanisms	Geometric_Defense_Mechanisms.txt	1	2	11063	11063	1	conversational-overview	probable-user-directed-generation	standardgalactic/photonics
+theuniversalmathematicsofsystemadmissibility	The_Universal_Mathematics_of_System_Admissibility.srt	1	3	10935	10935	1	conversational-overview	probable-user-directed-generation	standardgalactic/memnet
+yourbodyplayseverysongyouhear	Your_Body_Plays_Every_Song_You_Hear.srt	1	3	10891	10891	1	conversational-overview	probable-user-directed-generation	standardgalactic/memnet
+unifyingrealityfromaimindstothesunscorewithrsvp	Unifying_Reality__From_AI_Minds_to_the_Sun_s_Core_with_RSVP.srt	2	3	10447	10453	1	conversational-overview	probable-user-directed-generation	standardgalactic/kitbash
+whyaihallucinationsandmeritocracyalign	Why_AI_Hallucinations_and_Meritocracy_Align.txt	1	2	10318	10318	1	conversational-overview	probable-user-directed-generation	standardgalactic/playfloor
+whyphysicalboundariesdefineintelligence	Why_physical_boundaries_define_intelligence.txt	1	2	10123	10123	1	conversational-overview	probable-user-directed-generation	standardgalactic/epistemology
+howmathematicalrealitiesoutgrowtheirmaps	How_Mathematical_Realities_Outgrow_Their_Maps.txt	1	2	9985	9985	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+howsyntheticmediahackshumanmemory	How_synthetic_media_hacks_human_memory.txt	1	1	9952	9952	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+unusualideasenigmaticcollaborations	Unusual Ideas & Enigmatic Collaborations.srt	3	4	9865	9878	1	conversational-overview	probable-user-directed-generation	standardgalactic/antivenom | standardgalactic/kitbash
+howmathblindedustothemicrobiome	How_math_blinded_us_to_the_microbiome.txt	1	2	9866	9866	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+whyaiserversfailinspace	Why_AI_servers_fail_in_space.txt	2	3	5485	9814	1	conversational-overview	probable-user-directed-generation	standardgalactic/computation | standardgalactic/guardrails
+whyaicodeandessaysfail	Why_AI_code_and_essays_fail.txt	1	1	9609	9609	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+thebrokenmathofcarbonoffsets	The_Broken_Math_of_Carbon_Offsets.txt	2	2	9517	9517	1	conversational-overview	probable-user-directed-generation	standardgalactic/antivenom
+dynamicprogrammingfromphysicstoconsciousness	Dynamic_programming_from_physics_to_consciousness.srt	1	3	9384	9384	1	conversational-overview	probable-user-directed-generation	standardgalactic/memnet
+theuniverseisjustrelaxing	The_Universe_Is_Just_Relaxing.txt	2	2	9308	9308	1	conversational-overview	probable-user-directed-generation	standardgalactic/cosmology
+fromaidebuggingtocosmiclawhowfederatedlearningandatt	From_AI_Debugging_to_Cosmic_Law__How_Federated_Learning_and_Att.txt	3	7	9198	9205	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails | standardgalactic/kitbash | standardgalactic/paracosm
+aistandardizeswritingnothumanthought	AI_Standardizes_Writing_Not_Human_Thought.srt	1	3	9196	9196	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+whyaifragilityisgeometricallyinevitable	Why_AI_Fragility_Is_Geometrically_Inevitable.txt	1	1	8979	8979	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+howaimodelsdeducephysicallaws	How_AI_models_deduce_physical_laws.txt	2	2	8874	8941	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+howaimodelsdeducephysicallawsold	How_AI_models_deduce_physical_laws.old.txt	1	1	8933	8933	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+howaimodelsdeducephysicallawsoldold	How_AI_models_deduce_physical_laws.old.old.txt	1	1	8919	8919	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+whyaireplacesprojectionsnotpeople	Why_AI_Replaces_Projections_Not_People.txt	1	2	8880	8880	1	conversational-overview	probable-user-directed-generation	standardgalactic/playfloor
+theneurobiologyoflacanianpsychoanalysis	The_neurobiology_of_Lacanian_psychoanalysis.txt	1	1	8875	8875	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+howaiignoresyourinputtoguess	How_AI_ignores_your_input_to_guess.txt	1	1	8756	8756	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+fromcosmiccyclestoaicognitionunpackingthersvptartanhydraunificationtheory	From_Cosmic_Cycles_to_AI_Cognition__Unpacking_the_RSVP-TARTAN-HYDRA_Unification_Theory.srt	1	3	8737	8737	1	conversational-overview	probable-user-directed-generation	standardgalactic/HYDRA | standardgalactic/userland
+whydatacentersmustmimictrees	Why-data-centers-must-mimic-trees.txt	3	4	5381	8728	1	conversational-overview	probable-user-directed-generation	standardgalactic/computation | standardgalactic/guardrails
+polynomialalgebravectorsmatricesandfieldtheory	Polynomial Algebra_ Vectors, Matrices, and Field Theory.srt	1	3	8611	8611	1	conversational-overview	probable-user-directed-generation	standardgalactic/kitbash
+rapperscaughtflexing	Rappers-caught-flexing.txt	1	1	8598	8598	0	synthetic-literary-narration	user-directed-generation	standardgalactic/standardgalactic.github.io
+whycarbonmarketsareamathematicalfiction	Why_carbon_markets_are_a_mathematical_fiction.txt	2	2	8597	8597	1	conversational-overview	probable-user-directed-generation	standardgalactic/antivenom
+entropygeometryandthersvpfield	Entropy, Geometry, and the RSVP Field.srt	1	3	8526	8526	1	conversational-overview	probable-user-directed-generation	standardgalactic/supercube
+aitreatsnounsasfrozenverbs	AI_treats_nouns_as_frozen_verbs.txt	1	2	8478	8478	1	conversational-overview	probable-user-directed-generation	standardgalactic/playfloor
+perceptionasphysicalconstraintclosure	Perception_as_physical_constraint_closure.txt	1	1	8469	8469	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+fixedpointcausalitytheuniversalgrammarunifyingspacetime	Fixed-Point_Causality__The_Universal_Grammar_Unifying_Spacetime.txt	1	1	8393	8393	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+whyintelligencerequiresignoringinformation	Why_intelligence_requires_ignoring_information.srt	1	3	8322	8322	1	conversational-overview	probable-user-directed-generation	standardgalactic/memnet
+semanticcompressionandthethermodynamicsoftrust	Semantic_compression_and_the_thermodynamics_of_trust.srt	1	3	8312	8312	1	conversational-overview	probable-user-directed-generation	standardgalactic/kitbash
+whyaifiltersandtheuniversefail	Why_AI_filters_and_the_universe_fail.txt	1	1	8241	8241	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+islanguageimposingthesharplinesofrealitythattherestofourmindcantsee	Is language imposing the sharp lines of reality that the rest of our mind can’t see？.txt	1	1	8198	8198	0	external-talk	third-party	standardgalactic/guardrails
+everythingyouthinkisaclipboard	Everything_you_think_is_a_clipboard.txt	1	2	8133	8133	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+unpackingrsvphowaunifiedfieldtheorylinksgravityecono	Unpacking_RSVP__How_a_Unified_Field_Theory_Links_Gravity,_Econo.txt	2	4	8089	8097	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails | standardgalactic/paracosm
+themathematicalcertaintyofaihallucinations	The-mathematical-certainty-of-AI-hallucinations.txt	3	5	8047	8068	1	conversational-overview	probable-user-directed-generation	standardgalactic/TARTAN | standardgalactic/guardrails
+themathematicalcertaintyofaihallucinationslarge	The_mathematical_certainty_of_AI_hallucinations_large.txt	1	1	8064	8064	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+thegeometryofnestedmentalbubbles	The_Geometry_of_Nested_Mental_Bubbles.txt	1	1	8031	8031	0	conversational-overview	probable-user-directed-generation	standardgalactic/spherepop
+fromgenomesharingtoaiglitchesquantifyingparadoxesinourdigitalworld	From_Genome_Sharing_to_AI_Glitches__Quantifying_Paradoxes_in_Our_Digital_World.srt	1	3	7884	7884	1	conversational-overview	probable-user-directed-generation	standardgalactic/kitbash
+beyondcatharsishowuniversalincompletenessshapesemotionlogicandthecosmos	Beyond_Catharsis__How_Universal_Incompleteness_Shapes_Emotion,_Logic,_and_the_Cosmos.srt	2	6	7858	7860	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails | standardgalactic/kitbash
+whyconstraintsaretheengineofintelligence	Why_Constraints_Are_The_Engine_Of_Intelligence.srt	1	3	7810	7810	1	conversational-overview	probable-user-directed-generation	standardgalactic/memnet
+complexityfromconstraintextended	Complexity from Constraint - extended.srt	1	3	7806	7806	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+realitybuildsitselfwithoutablueprint	Reality_builds_itself_without_a_blueprint.txt	1	2	7778	7778	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+thephysicsofourcollapsingfutures	The_Physics_of_Our_Collapsing_Futures.srt	1	3	7641	7641	1	conversational-overview	probable-user-directed-generation	standardgalactic/playfloor
+whyyoursmartspeakerislegallydeaf	Why_your_smart_speaker_is_legally_deaf.txt	2	2	7520	7520	1	conversational-overview	probable-user-directed-generation	standardgalactic/computation
+themythofdualcognition	The_Myth_of_Dual_Cognition.srt	3	5	4404	7441	1	conversational-overview | essay-reproduction	probable-user-directed-generation | user-authored	standardgalactic/audio-explorer | standardgalactic/guardrails
+thegeometryofhumanintuition	The_Geometry_of_Human_Intuition.txt	2	2	7144	7144	1	conversational-overview	probable-user-directed-generation	standardgalactic/playfloor
+themathematicsofhollowaiwriting	The_mathematics_of_hollow_AI_writing.txt	4	4	5463	7078	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails | standardgalactic/library
+hiddenconstraintsfromanglerfishtoai	Hidden_Constraints_from_Anglerfish_to_AI.txt	1	2	7026	7026	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+identityisatrajectorynotastate	Identity_Is_a_Trajectory_Not_a_State.txt	1	2	6989	6989	1	conversational-overview	probable-user-directed-generation	standardgalactic/playfloor
+spaceistheresidueofpersistentstructure	Space_is_the_residue_of_persistent_structure.txt	2	2	6878	6892	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+thegeometryofthought	The_Geometry_of_Thought.srt	1	3	6754	6754	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet | standardgalactic/guardrails
+cosmicconnectionsunifyinggalaxiesbrainsaiandancient	Cosmic_Connections__Unifying_Galaxies,_Brains,_AI,_and_Ancient_.txt	2	5	6577	6597	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet | standardgalactic/kitbash
+oldcosmicconnectionsunifyinggalaxiesbrainsaiandancient	Old_Cosmic_Connections__Unifying_Galaxies,_Brains,_AI,_and_Ancient_.txt	1	1	6582	6582	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+theparadoxofprecautionaudiooverview	The Paradox of Precaution - audio overview.txt	1	2	6566	6566	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+theparadoxofprecautionhowentropicintelligenceunifiesag	The_Paradox_of_Precaution__How_Entropic_Intelligence_Unifies_AG.txt	1	1	6566	6566	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+thedeeplogicofincompletenessfromcosmicvoidstohumanemotionwithrsvp	The_Deep_Logic_of_Incompleteness__From_Cosmic_Voids_to_Human_Emotion_with_RSVP.txt	2	3	6533	6533	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet | standardgalactic/guardrails
+entropyandagency	Entropy_and_Agency.txt	1	1	6444	6444	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+whygigplatformsprofitfromyourfailure	Why_gig_platforms_profit_from_your_failure.txt	2	3	6357	6384	1	conversational-overview	probable-user-directed-generation	standardgalactic/antivenom | standardgalactic/guardrails
+whysocialmediaisuglyonpurpose	Why_Social_Media_Is_Ugly_on_Purpose.txt	3	4	5835	6217	1	conversational-overview	probable-user-directed-generation	standardgalactic/antivenom | standardgalactic/guardrails
+contextsequencedrivesmassiveaigains	Context_Sequence_Drives_Massive_AI_Gains.txt	1	1	6167	6167	0	conversational-overview		standardgalactic/guardrails
+whychessiseasierthanlaundry	Why_Chess_Is_Easier_Than_Laundry.srt	2	4	6092	6102	1	conversational-overview	probable-user-directed-generation	standardgalactic/audio-explorer | standardgalactic/guardrails
+whygithubcareersonlylasttenyears	Why_GitHub_Careers_Only_Last_Ten_Years.txt	1	1	6034	6034	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+identityisalowentropyhistory	Identity_Is_A_Low_Entropy_History.txt	1	1	5975	5975	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+theaztecarchitectureofsustainableviolence	The_Aztec_Architecture_of_Sustainable_Violence.txt	2	4	5911	5913	1	conversational-overview	user-directed-generation	standardgalactic/audio-explorer | standardgalactic/guardrails
+laplacemeetsgodelhowselfreferencefoilsprediction	Laplace meets Godel： How Self reference Foils Prediction.txt	2	3	5572	5676	1	external-talk	third-party	standardgalactic/kitbash
+tgc1185lect02organicchemistry	TGC_1185_Lect02_OrganicChemistry.srt	1	3	5447	5447	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect31organicchemistry	TGC_1185_Lect31_OrganicChemistry.srt	1	3	5414	5414	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect16organicchemistry	TGC_1185_Lect16_OrganicChemistry.srt	1	3	5399	5399	1	educational-lecture	third-party	standardgalactic/quadrivium
+hierarchicalswarmpiloting	hierarchical-swarm-piloting.txt	1	1	5360	5360	0	conversational-overview	probable-user-directed-generation	standardgalactic/library
+tgc1185lect14organicchemistry	TGC_1185_Lect14_OrganicChemistry.srt	1	3	5310	5310	1	educational-lecture	third-party	standardgalactic/quadrivium
+whyyourdigitalcloneisnotyou	Why-your-digital-clone-is-not-you.txt	3	5	5296	5304	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails | standardgalactic/mind-uploading
+technosocietalconstructs	Technosocietal Constructs.txt	1	1	5230	5230	0	archived-ai-exchange	user-associated	standardgalactic/alphabet
+tgc1185lect07organicchemistry	TGC_1185_Lect07_OrganicChemistry.srt	1	3	5229	5229	1	educational-lecture	third-party	standardgalactic/quadrivium
+hyperionparmenides	Hyperion Parmenides.srt	1	3	5228	5228	1	archived-ai-exchange	user-associated	standardgalactic/abraxas
+tgc1185lect33organicchemistry	TGC_1185_Lect33_OrganicChemistry.srt	1	3	5203	5203	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect19organicchemistry	TGC_1185_Lect19_OrganicChemistry.srt	1	3	5185	5185	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect10organicchemistry	TGC_1185_Lect10_OrganicChemistry.srt	1	3	5148	5148	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect09organicchemistry	TGC_1185_Lect09_OrganicChemistry.srt	1	3	5067	5067	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect01organicchemistry	TGC_1185_Lect01_OrganicChemistry.srt	1	3	5013	5013	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect03organicchemistry	TGC_1185_Lect03_OrganicChemistry.srt	1	3	5010	5010	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect04organicchemistry	TGC_1185_Lect04_OrganicChemistry.srt	1	3	5003	5003	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect15organicchemistry	TGC_1185_Lect15_OrganicChemistry.srt	1	3	4942	4942	1	educational-lecture	third-party	standardgalactic/quadrivium
+whyaihallucinatesandappshidefiles	Why-AI-Hallucinates-and-Apps-Hide-Files.srt	3	5	4914	4921	1	conversational-overview	probable-user-directed-generation	standardgalactic/TARTAN | standardgalactic/guardrails
+whyaihallucinatesandappshidefileslarge	Why_AI_Hallucinates_and_Apps_Hide_Files-large.txt	1	1	4915	4915	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+theplaycosmhowgamestoysandprivilegeshapeourreality	The_Playcosm__How_Games,_Toys,_and_Privilege_Shape_Our_Reality.txt	1	2	4898	4898	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails | standardgalactic/userland
+tgc1185lect11organicchemistry	TGC_1185_Lect11_OrganicChemistry.srt	1	3	4857	4857	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect13organicchemistry	TGC_1185_Lect13_OrganicChemistry.srt	1	3	4849	4849	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect08organicchemistry	TGC_1185_Lect08_OrganicChemistry.srt	1	3	4735	4735	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect05organicchemistry	TGC_1185_Lect05_OrganicChemistry.srt	1	3	4704	4704	1	educational-lecture	third-party	standardgalactic/quadrivium
+beyondgithubreimaginingcodeasmeaningwithsemanticinfrastructure	Beyond_GitHub__Reimagining_Code_as_Meaning_with_Semantic_Infrastructure.srt	1	3	4655	4655	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+tgc1185lect17organicchemistry	TGC_1185_Lect17_OrganicChemistry.srt	1	3	4652	4652	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect32organicchemistry	TGC_1185_Lect32_OrganicChemistry.srt	1	3	4618	4618	1	educational-lecture	third-party	standardgalactic/quadrivium
+thermodynamicsofthoughtunpackingthersvpframeworkthepi	Thermodynamics_of_Thought__Unpacking_the_RSVP_Framework,_the_Pi.txt	1	1	4618	4618	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+thermodynamicsofthoughtunpackingthersvpframework	Thermodynamics_of_Thought__Unpacking_the_RSVP_Framework.srt	1	3	4607	4607	1	conversational-overview	probable-user-directed-generation	standardgalactic/paracosm
+xylomorphiccomputation	Xylomorphic_Computation.srt	1	3	4583	4583	1	conversational-overview	probable-user-directed-generation	standardgalactic/abraxas
+tgc1185lect22organicchemistry	TGC_1185_Lect22_OrganicChemistry.srt	1	3	4560	4560	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect06organicchemistry	TGC_1185_Lect06_OrganicChemistry.srt	1	3	4554	4554	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect30organicchemistry	TGC_1185_Lect30_OrganicChemistry.srt	1	3	4534	4534	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect27organicchemistry	TGC_1185_Lect27_OrganicChemistry.srt	1	3	4531	4531	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect28organicchemistry	TGC_1185_Lect28_OrganicChemistry.srt	1	3	4516	4516	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect21organicchemistry	TGC_1185_Lect21_OrganicChemistry.srt	1	3	4396	4396	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect20organicchemistry	TGC_1185_Lect20_OrganicChemistry.srt	1	3	4353	4353	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect23organicchemistry	TGC_1185_Lect23_OrganicChemistry.srt	1	3	4335	4335	1	educational-lecture	third-party	standardgalactic/quadrivium
+rsvpauniversalsemanticphysicsengine	RSVP_ A Universal Semantic Physics Engine.txt	1	1	4326	4326	0	conversational-overview	probable-user-directed-generation	standardgalactic/supercube
+tgc1185lect26organicchemistry	TGC_1185_Lect26_OrganicChemistry.srt	1	3	4244	4244	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect35organicchemistry	TGC_1185_Lect35_OrganicChemistry.srt	1	3	4218	4218	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect12organicchemistry	TGC_1185_Lect12_OrganicChemistry.srt	1	3	4196	4196	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect34organicchemistry	TGC_1185_Lect34_OrganicChemistry.srt	1	3	4156	4156	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect24organicchemistry	TGC_1185_Lect24_OrganicChemistry.srt	1	3	4149	4149	1	educational-lecture	third-party	standardgalactic/quadrivium
+theuniversessecretlanguagehowincompletenessfuelsorderandcosmiccoherence	The_Universe_s_Secret_Language__How_Incompleteness_Fuels_Order_and_Cosmic_Coherence.txt	2	3	4105	4111	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet | standardgalactic/guardrails
+tgc1185lect36organicchemistry	TGC_1185_Lect36_OrganicChemistry.srt	1	3	4101	4101	1	educational-lecture	third-party	standardgalactic/quadrivium
+entropytheengineofstructureandtime	Entropy_ The Engine of Structure and Time.srt	2	3	3934	3979	1	conversational-overview	probable-user-directed-generation	standardgalactic/kitbash
+tgc1185lect25organicchemistry	TGC_1185_Lect25_OrganicChemistry.srt	1	3	3939	3939	1	educational-lecture	third-party	standardgalactic/quadrivium
+tgc1185lect18organicchemistry	TGC_1185_Lect18_OrganicChemistry.srt	1	3	3938	3938	1	educational-lecture	third-party	standardgalactic/quadrivium
+threetierdynamicsforcontrolledaitakeoff	Three-Tier Dynamics for Controlled AI Takeoff.srt	2	3	3882	3882	1	conversational-overview	probable-user-directed-generation	standardgalactic/antivenom
+tgc1185lect29organicchemistry	TGC_1185_Lect29_OrganicChemistry.srt	1	3	3856	3856	1	educational-lecture	third-party	standardgalactic/quadrivium
+rarelyneededprotocolsmythtechnologyandmoralchoice	Rarely Needed Protocols_ Myth, Technology, and Moral Choice.srt	2	4	3811	3811	1	conversational-overview	probable-user-directed-generation	standardgalactic/kitbash
+innateflyingdreams	Innate-flying-dreams.txt	1	1	3773	3773	0	spoken-monologue		standardgalactic/xanadu
+architecturallayersofreality	Architectural Layers of Reality.txt	1	1	3699	3699	0	conversational-overview	probable-user-directed-generation	standardgalactic/arcanum
+aicannotreplicatewordlessthought	AI_cannot_replicate_wordless_thought.srt	1	3	3687	3687	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+entropyfluxmetrics	Entropy Flux Metrics.vtt	2	2	3552	3590	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+fixingaihallucinationswithtartan	Fixing_AI_Hallucinations_with_TARTAN.srt	3	7	3507	3514	1	conversational-overview	probable-user-directed-generation	standardgalactic/TARTAN | standardgalactic/guardrails
+defendinghumanreasoningagainstsyntheticfluency	Defending_human_reasoning_against_synthetic_fluency.txt	2	4	3451	3460	1	conversational-debate	probable-user-directed-generation	standardgalactic/guardrails | standardgalactic/human
+timesgeometrybeyondthreedimensionaltime	Time's Geometry_ Beyond Three-Dimensional Time.srt	1	3	3456	3456	1	conversational-overview	probable-user-directed-generation	standardgalactic/kitbash
+decodingrealityhowrsvptartanandhydraareforginganewphysicsofaiandthecosmos	Decoding_Reality__How_RSVP,_TARTAN,_and_HYDRA_are_Forging_a_New_Physics_of_AI_and_the_Cosmos.srt	1	3	3454	3454	1	conversational-overview	probable-user-directed-generation	standardgalactic/HYDRA | standardgalactic/userland
+conceptualframeworksplaycosmsfipyarncrawlerpolycompilationandbpes	Conceptual Frameworks_ Playcosm, SFIP, Yarncrawler, Polycompilation, and BPES.srt	1	3	3393	3393	1	conversational-overview	probable-user-directed-generation	standardgalactic/antivenom
+complexityfromconstraint	Complexity from Constraint.srt	1	3	3105	3105	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+societalmeshorganscivilizationalmemoryinfrastructure	Societal Mesh Organs_ Civilizational Memory Infrastructure.srt	1	3	3092	3092	1	conversational-overview	probable-user-directed-generation	standardgalactic/kitbash
+playcosmunifiedplayandprefigurativesimulations	Playcosm_ Unified Play and Prefigurative Simulations.vtt	2	2	3000	3045	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+cómolaiacontaminatusrecuerdos	Cómo_la_IA_contamina_tus_recuerdos.txt	1	1	3014	3014	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+ontologicalpolycompilationandknowledgecreationrisksversion2	Ontological Polycompilation and Knowledge Creation Risks - version 2.txt	1	2	2789	2789	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+temporalityinrecursivedynamics	Temporality in Recursive Dynamics.srt	1	3	2787	2787	1	conversational-overview	probable-user-directed-generation	standardgalactic/earth-mode
+reversedominanceandfederatedaihowsystemsfightentropyf	Reverse_Dominance_and_Federated_AI__How_Systems_Fight_Entropy_f.txt	3	7	2661	2666	1	conversational-overview	possible-external-8bit	standardgalactic/guardrails | standardgalactic/kitbash | standardgalactic/paracosm
+ontologicalpolycompilationandknowledgecreationrisks	Ontological Polycompilation and Knowledge Creation Risks.txt	1	2	2636	2636	1	conversational-overview	probable-user-directed-generation	standardgalactic/alphabet
+laingenieríadelaviolenciamexica	La_ingeniería_de_la_violencia_mexica.txt	2	4	2486	2560	1	conversational-overview	user-directed-generation	standardgalactic/audio-explorer | standardgalactic/guardrails
+مجرةالفوضى	مجرة الفوضى.txt	2	3	366	2558	1	song		standardgalactic/alphabet | standardgalactic/guardrails | standardgalactic/userland
+nuestravaradeladificultadestáchueca	Nuestra_vara_de_la_dificultad_está_chueca.txt	2	4	2492	2508	1	conversational-overview	probable-user-directed-generation	standardgalactic/audio-explorer | standardgalactic/guardrails
+thermodynamicgeographyandrecursivefutarchygoverningsocie	Thermodynamic_Geography_and_Recursive_Futarchy__Governing_Socie.srt	2	4	2374	2378	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails | standardgalactic/paracosm
+eldiseñofeodetufeedesintencional	El_diseño_feo_de_tu_feed_es_intencional.txt	1	1	2259	2259	0	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+lailusióndelpensamientodual	La_ilusión_del_pensamiento_dual.srt	2	4	1949	1976	1	conversational-overview	probable-user-directed-generation	standardgalactic/audio-explorer | standardgalactic/guardrails
+thesongthatdoesntend	The Song That Doesn't End.txt	2	2	1701	1701	1	essay-reproduction	user-authored	standardgalactic/guardrails | standardgalactic/userland
+spoonful	spoonful.txt	1	1	1594	1594	0	essay-draft-narration		standardgalactic/guardrails
+xenophon	Xenophon.txt	1	1	1560	1560	0	expository-prose		standardgalactic/negentropy
+anewwaveofintelligence	A New Wave of Intelligence.srt	1	3	1556	1556	1	video-explainer	external-critical-reference	standardgalactic/guardrails
+buildingadigitalorganismthemarinealgorithmandwavebasedmemory	Building a Digital Organism： The Marine Algorithm and Wave-Based Memory.srt	1	3	1556	1556	1	video-explainer	external-critical-reference	standardgalactic/guardrails
+التكنولوجيالاتلغيالصعوبةبلتعيدتوزيعها	التكنولوجيا_لا_تلغي_الصعوبة_بل_تعيد_توزيعها.txt	2	4	1511	1521	1	conversational-overview	probable-user-directed-generation	standardgalactic/audio-explorer | standardgalactic/guardrails
+byebyefftrealtimesaliencedetectionwiththemarinealgorithm	Bye-Bye FFT： Real-Time Salience Detection with the Marine Algorithm.srt	1	3	1339	1339	1	video-explainer	external-critical-reference	standardgalactic/guardrails
+theuniversethatrunsitself	The_Universe_That_Runs_Itself.srt	1	3	1316	1316	1	probable-video-explainer | video-explainer		standardgalactic/alphabet
+beyondgitunlockingsemanticinfrastructureandauniversalcomputablemultiverse	Beyond_Git__Unlocking_Semantic_Infrastructure_and_a_Universal_Computable_Multiverse.srt	1	3	1234	1234	1	conversational-overview	probable-user-directed-generation	standardgalactic/guardrails
+rsvptartancosmicroaststocausalai	RSVP-TARTAN__Cosmic_Roasts_to_Causal_AI.txt	1	1	1157	1157	0	probable-video-explainer		standardgalactic/guardrails
+elmetamarcoflyxionunificandofísicacognicióneiaatravésdersvp20250805	El Meta-Marco Flyxion_ Unificando Física, Cognición e IA a través de RSVP_2025_08_05.srt	2	3	1141	1141	1	conversational-overview	probable-user-directed-generation	standardgalactic/kitbash
+beyondllmsbuildingaconsciousoperatingsysteminrust	Beyond LLMs： Building a Conscious Operating System in Rust.srt	1	3	1128	1128	1	probable-video-explainer | video-explainer	probable-external-8bit	standardgalactic/guardrails
+greyareas	Grey Areas.txt	1	1	1067	1067	0	song	user-directed-generation	standardgalactic/guardrails
+beyondthinkingoutloudunpackingaistruereasoningandthefutureoftrustworthyai	Beyond__Thinking_Out_Loud__Unpacking_AI_s_True_Reasoning_and_the_Future_of_Trustworthy_AI.srt	1	3	1056	1056	1	conversational-overview		standardgalactic/HYDRA | standardgalactic/guardrails
+theparadoxofprecaution	The_Paradox_of_Precaution.txt	1	2	1047	1047	1	probable-video-explainer		standardgalactic/alphabet
+humecapabilitiestest	Hume Capabilities Test.txt	1	1	1028	1028	0	interactive-ai-experiment		standardgalactic/backward-compatibility
+thelieofthedisciplineofsymboliclogic	The Lie of the Discipline of Symbolic Logic.txt	1	1	967	967	0	third-party-audiobook	third-party	standardgalactic/alphabet
+semanticcollapse	semantic-collapse.txt	1	1	939	939	0	third-party-podcast	third-party	standardgalactic/library
+theboardroomcartel	The Boardroom Cartel.txt	1	1	864	864	0	probable-video-explainer	probable-external	standardgalactic/guardrails
+lostbook	lost-book.txt	1	1	853	853	0	literary-reconstruction		standardgalactic/library
+beyondvectors	Beyond Vectors.srt	1	3	811	811	1	probable-video-explainer | video-explainer	probable-external-8bit	standardgalactic/guardrails
+768khzultrahifiaudiothesizeofanmp3	768kHz Ultra Hi-Fi Audio... the Size of an MP3？.srt	1	3	801	801	1	video-explainer	external-critical-reference	standardgalactic/guardrails
+hayakawasladder	hayakawas-ladder.txt	1	1	773	773	0	third-party-podcast	third-party	standardgalactic/quadrivium
+thedifferencethatremains	the-difference-that-remains.txt	1	1	756	756	0	philosophical-verse		standardgalactic/standardgalactic
+beyondtcpipwhythe6gerademandsamemorynetwork1	Beyond TCP IP  Why the 6G Era Demands a  Memory Network  1.srt	1	3	729	729	1	video-explainer	external-critical-reference	standardgalactic/guardrails
+thegreatdebate	The Great Debate.txt	1	2	723	723	1	dramatic-dialogue	user-associated	standardgalactic/alphabet
+howdisneytrappedusinthepast	How Disney Trapped Us in the Past.txt	1	1	686	686	0	archived-ai-exchange		standardgalactic/abraxas
+roomforanotherway	Room for Another Way.vtt	1	1	673	673	1	song		standardgalactic/persistent-distinctions
+myresearchframeworks	my-research-frameworks.txt	1	2	658	658	1	synthetic-self-narration	user-directed-voice-cloning	standardgalactic/voice-cloning
+inflationwithoutexpansion	Inflation without Expansion.txt	1	1	591	591	0	song		standardgalactic/guardrails
+exegesistextualis	Exegesis Textualis.txt	2	2	467	583	0	ai-retrospective-commentary		standardgalactic/alphabet
+geniusprodigyandtalent	Genius, Prodigy, and Talent.txt	1	1	560	560	0	song	user-directed-generation	standardgalactic/alphabet
+themeasureofthingsunseen	The Measure of Things Unseen.txt	1	2	557	557	1	philosophical-verse	user-associated	standardgalactic/micromegas
+concretecracks	concrete_cracks.txt	1	1	481	481	0	song		standardgalactic/guardrails
+verticalscaling	𝘝𝘦𝘳𝘵𝘪𝘤𝘢𝘭 𝘚𝘤𝘢𝘭𝘪𝘯𝘨.txt	1	1	458	458	0	song	user-directed-generation	standardgalactic/alphabet
+μέροστοῦκόσμου	Μέρος τοῦ Κόσμου.txt	1	1	422	422	0	song-adaptation		standardgalactic/alphabet
+healingthejaggededge	healing_the_jagged_edge.txt	1	1	381	381	0	song		standardgalactic/guardrails
+pixelationreview	pixelation-review.txt	1	1	361	361	0	ai-retrospective-commentary		standardgalactic/alphabet
+bubblegumeconomy	Bubblegum Economy.txt	1	1	316	316	0	song		standardgalactic/alphabet
+psychocinemaarabicenglish	Psychocinema - Arabic English.txt	1	1	302	302	0	ai-transliteration-interaction		standardgalactic/alphabet
+baileexcesivo	baile_excesivo.txt	1	1	288	288	0	song		standardgalactic/guardrails
+botparade	Bot Parade.srt	3	4	259	284	1	song		standardgalactic/guardrails | standardgalactic/userland
+youdontsaybot	You don't say, Bot？.txt	1	1	283	283	0	song	probable-external-8bit	standardgalactic/guardrails
+malignantnovelty	malignant_novelty.txt	1	1	262	262	0	song		standardgalactic/guardrails
+صرخةفيالضباب	صرخة في الضباب.txt	1	1	206	206	0	song		standardgalactic/guardrails
+kelpdreams	Kelp Dreams.txt	1	1	185	185	0	song		standardgalactic/alphabet
+ifounda700mglitchonpublicmaps	I Found a $700M Glitch on Public Maps.txt	1	1	175	175	0	probable-video-explainer	probable-external-8bit	standardgalactic/guardrails
+parstuimundi	Pars Tui Mundi.txt	1	1	173	173	0	song-adaptation		standardgalactic/alphabet

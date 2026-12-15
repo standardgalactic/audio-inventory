@@ -1,0 +1,152 @@
+\section{Directional Semantic Organization}
+
+\subsection{The orientation problem}
+
+The preceding experiments establish that the original sequential arrangement of the corpus exhibits detectable local semantic organization. However, the existence of local continuity does not establish the existence of recoverable orientation. A sequence and its reversal possess identical undirected adjacency relations and identical values under symmetric path-coherence objectives. The recovery of orientation therefore requires information beyond the symmetric similarities employed in the preceding experiments. One possibility is that extended discourse exhibits recurring representational displacements associated with the progression from earlier to later material. Such displacements need not be identical across recordings. They may nevertheless possess a shared directional component that remains detectable despite differences in subject matter and vocabulary.
+
+The directional experiments investigate whether this component can be estimated from a training population and detected in previously withheld recordings.
+
+\subsection{Estimation of a shared direction}
+
+For each eligible recording, the opening and closing portions are represented through windows of three consecutive segments. Let \(u_k^{\mathrm{early}}\) and \(u_k^{\mathrm{late}}\) denote the normalized centroids of these windows.
+
+The recording-specific directional
+representation is
+\[
+    \delta_k
+    =
+    \frac{
+        u_k^{\mathrm{late}}
+        -
+        u_k^{\mathrm{early}}
+    }{
+        \|u_k^{\mathrm{late}}
+        -
+        u_k^{\mathrm{early}}\|_2
+    }.
+\]
+
+Normalization prevents recordings with comparatively large displacement magnitudes from dominating the estimated shared direction.
+
+For each training partition
+\(\mathcal{T}\), the shared direction
+is estimated as
+\[
+    g_{\mathcal{T}}
+    =
+    \frac{\sum_{k\in\mathcal{T}}\delta_k}
+         {\|\sum_{k\in\mathcal{T}}\delta_k\|_2}.
+\]
+
+The directional alignment of a
+withheld recording is then
+\[
+    a_k
+    =
+    \delta_k^\top g_{\mathcal{T}}.
+\]
+
+Positive alignment indicates that the recording's displacement possesses a component consistent with the direction estimated from the training population. Negative alignment indicates an opposing component. The magnitude of alignment is not interpreted as the proportion of semantic information preserved by the representation.
+
+\subsection{Recording-level cross-validation}
+
+The initial directional experiment includes 768 recordings containing at least eight segments. Five-fold cross-validation is performed at the recording level, using a fixed randomized partition. For every held-out recording, the shared direction is estimated exclusively from the corresponding training partition. This distinction is essential. If a recording contributes to the direction against which it is subsequently evaluated, its alignment will contain a positive self-contribution. Recording-level exclusion prevents this direct source of circularity. It does not eliminate possible dependencies between different recordings derived from common source material.
+
+\subsection{Reversal-based null model}
+
+The directional null model randomly reverses recording orientations.
+
+Since reversal exchanges the early
+and late windows, its effect on
+the normalized displacement is
+\[
+    \delta_k\longmapsto-\delta_k.
+\]
+
+A randomized population can
+therefore be constructed through
+independent sign assignments
+\[
+    \delta_k^{(b)}
+    =
+    \epsilon_k^{(b)}\delta_k,
+    \qquad
+    \epsilon_k^{(b)}\in\{-1,+1\}.
+\]
+
+For each randomized population, the shared direction is re-estimated within the training partitions. The held-out alignments are then recomputed under the randomized orientations. This procedure preserves the individual displacement magnitudes and the unoriented axes associated with the recordings. It removes the systematic association between those axes and their reference orientations. The experiment uses 2,000 randomized orientation assignments.
+
+\subsection{Observed directional alignment}
+
+\input{tables/directional-progression}
+
+The initial directional experiment produces a mean held-out alignment of approximately 0.249. Positive alignment occurs in 763 of the 768 eligible recordings, corresponding to approximately 99.35 percent of the population. The mean alignment under the randomized-orientation null is approximately zero. None of the 2,000 sampled null configurations attains the observed aggregate alignment, yielding the minimum attainable corrected permutation probability of \(1/2001\). The result establishes that the reference orientations of the recordings are not exchangeable under the declared sign-randomization null. More specifically, their normalized opening-to-closing displacements possess a recurring directional component that generalizes across recording-level validation partitions.
+
+\subsection{Boundary conventions as an alternative explanation}
+
+Generated conversational presentations may employ recurring introductory and concluding conventions. Opening passages may introduce a subject, establish a question, or identify the purpose of the discussion. Closing passages may summarize the material, emphasize its implications, or terminate the conversation through conventional expressions. An embedding model may represent these rhetorical differences consistently across recordings. Consequently, a shared direction estimated from opening and closing windows might reflect recurring boundary conventions rather than organization distributed throughout the interior of the discourse. The initial directional experiment cannot distinguish these possibilities. A boundary-ablation experiment is therefore introduced to examine whether directional alignment remains detectable after the removal of progressively larger opening and closing portions.
+
+\subsection{Controlled interior directionality}
+
+Let \(r\) denote the number of segments removed from each end of a recording.
+
+The retained sequence is
+\[
+    X_k^{(r)}
+    =
+    (x_{k,r+1},\ldots,x_{k,n_k-r}).
+\]
+
+The investigated trimming
+conditions are
+\[
+    r\in\{0,1,2,3,4\}.
+\]
+
+The directional displacement is recomputed from the first and final three-segment windows of the retained sequence. A common eligibility population of 605 recordings is used across all trimming conditions. The use of a fixed population prevents changes in recording eligibility from being confused with the effects of boundary removal. At the largest trimming condition, four nominal 512-word segments have been removed from each end. The nominal removal is therefore 2,048 whitespace- delimited units at each boundary, although the actual removal may be smaller at the closing boundary because of the potentially incomplete terminal segment.
+
+\input{tables/interior-directionality}
+
+The mean held-out alignment decreases monotonically with increasing boundary removal. Within the controlled population, the untrimmed mean alignment is approximately 0.259. After four segments have been removed from each end, the mean alignment is approximately 0.068. The latter retains approximately 26.1 percent of the untrimmed alignment magnitude. The positive-alignment fraction decreases from approximately 99.50 percent to 74.05 percent. Nevertheless, every investigated trimming condition attains the minimum sampled permutation probability under the declared randomized-orientation null. The results therefore indicate both substantial boundary sensitivity and persistent interior directionality. The shared directional component is considerably stronger when the original opening and closing material remains available.
+
+However, it is not eliminated by the removal of those outer portions.
+
+\subsection{Directional transfer between trimming conditions}
+
+The preceding experiment estimates a separate shared direction for each trimming condition. Positive alignment after boundary removal does not necessarily establish that the interior direction is the same as the direction identified from the original opening and closing windows. To investigate this distinction, a directional transfer matrix is constructed. Let \(g_{\mathcal{T}}^{(r)}\) denote the direction estimated from training recordings under trimming condition \(r\). Let \(\delta_k^{(s)}\) denote the displacement of a withheld recording under testing condition \(s\).
+
+Define the transfer measurement
+\[
+    T_{rs}
+    =
+    \frac{1}{N}
+    \sum_{k=1}^{N}
+    \left\langle
+        \delta_k^{(s)},
+        g_{\mathcal{T}(k)}^{(r)}
+    \right\rangle.
+\]
+
+The notation \(\mathcal{T}(k)\) denotes the training partition associated with the held-out recording \(k\). The diagonal entries reproduce the matched-condition directional measurements. The off-diagonal entries measure the transfer of learned directions between different degrees of boundary removal.
+
+\input{tables/directional-transfer}
+
+All 25 aggregate transfer measurements are positive. A direction learned from untrimmed recordings retains positive alignment when applied to the most extensively trimmed interiors. The corresponding mean alignment is approximately 0.038. Conversely, a direction learned from the most extensively trimmed interiors produces a mean alignment of approximately 0.111 when applied to untrimmed recordings. The asymmetry of the transfer matrix is not anomalous. The training conditions determine different estimated directions, while the testing conditions determine different distributions of normalized displacements.
+
+There is no mathematical
+requirement that
+\[
+    T_{rs}=T_{sr}.
+\]
+
+\subsection{Transfer and condition-specific estimation}
+
+The matched-condition direction does not always produce the largest mean alignment for a given testing condition. For the most extensively trimmed testing condition, the direction learned at trim two produces a mean alignment of approximately 0.0743. The direction learned at trim four produces a mean alignment of approximately 0.0691. This difference suggests that the training condition may affect the stability with which a shared component is estimated. A less extensively trimmed population may retain a stronger directional signal while still suppressing some boundary-specific variation. However, the transfer matrix does not independently establish this explanation. The differences may also reflect sampling variability, differences in displacement geometry, or the finite training population.
+
+No separate significance claim is made for the ranking of the off-diagonal transfer conditions.
+
+\subsection{Interpretation of directional organization}
+
+The combined results support a distinction between boundary-associated directionality and directionality that remains detectable within the retained interiors. The evidence does not require the existence of a single linear trajectory followed by every recording. A recording may contain substantial local reversals, digressions, repetitions, and changes of subject while exhibiting a positive aggregate displacement along a shared direction. Nor does the experiment establish that this direction is specific to the underlying research material. The recurring organization may arise from the presentation system, the source documents, shared rhetorical conventions, or interactions among these factors. The directional results nevertheless demonstrate that symmetric local coherence is not the only recoverable property of the segment population.
+
+The original orientation possesses statistical regularities that can be learned from other recordings. The next section examines whether these regularities can support the more demanding task of assigning individual passages approximate positions within a sequence.

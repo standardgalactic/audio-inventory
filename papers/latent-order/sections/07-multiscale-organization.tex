@@ -1,0 +1,266 @@
+\section{Multiscale Semantic Organization}
+
+\subsection{From constituent permutation
+to block permutation}
+
+The preceding experiments randomize individual segment representations. Such randomization destroys both the local adjacency structure and the larger arrangement of the recording. A more restrictive transformation preserves selected consecutive subsequences while randomizing their relative arrangement. This transformation permits the investigation of semantic organization at several scales without changing the underlying segmentation or embedding model.
+
+Let a recording be
+partitioned into
+consecutive blocks
+\[
+    X=B_1\Vert B_2\Vert\cdots\Vert B_m,
+\]
+where \(\Vert\) denotes
+sequence concatenation.
+
+For nominal block size \(b\), each block contains \(b\) consecutive segment representations, except for a potentially shorter terminal block.
+
+The block-permutation
+transformation is
+\[
+    X_\sigma
+    =
+    B_{\sigma_1}\Vert
+    B_{\sigma_2}\Vert
+    \cdots\Vert
+    B_{\sigma_m},
+\]
+where
+\(\sigma\in\Perm_m\).
+
+The internal ordering of each block is preserved. Only the ordering of the blocks themselves is randomized.
+
+\subsection{Preserved and destroyed relations}
+
+Block permutation preserves every adjacency relation whose endpoints belong to the same block. It may destroy adjacency relations whose endpoints belong to different blocks.
+
+The number of
+internal directed
+adjacencies preserved
+by construction is
+\[
+    \sum_{r=1}^{m}(|B_r|-1)
+    =
+    n-m.
+\]
+
+The number of original interblock adjacencies is \(m-1\).
+
+Consequently, at
+least
+\[
+    \frac{n-m}{n-1}
+\]
+of the original
+directed adjacency
+relations survive
+every block
+permutation.
+
+Additional original adjacencies may survive whenever consecutive blocks retain their reference arrangement.
+
+\begin{proposition}
+Under uniform random
+permutation of \(m\)
+consecutive blocks,
+the expected directed
+adjacency recovery is
+\[
+    \E[A_D]
+    =
+    \frac{
+        n-m+(m-1)/m
+    }{n-1}.
+\]
+\end{proposition}
+
+\begin{proof}
+There are \(n-m\)
+internal adjacencies,
+all of which are
+preserved deterministically.
+
+Each of the \(m-1\) original interblock adjacencies is preserved if its two blocks occur consecutively in the original orientation. Under uniform block permutation, the probability of this event is \(1/m\).
+
+Linearity of
+expectation gives
+an expected total
+of
+\[
+    n-m+\frac{m-1}{m}
+\]
+recovered directed
+adjacencies.
+
+Division by the
+total number
+\(n-1\) of
+reference adjacencies
+yields the result.
+\end{proof}
+
+The expected adjacency recovery under block permutation therefore increases as more internal structure is protected. A direct comparison of total adjacent coherence across block sizes would be similarly affected by the increasing proportion of unchanged transitions. The empirical analysis avoids this problem by restricting its measurement to interblock boundaries.
+
+\subsection{Boundary-specific coherence}
+
+Let \(a_r\) and \(e_r\) denote the first and final segment embeddings of block \(B_r\), respectively.
+
+Define the directed
+boundary similarity
+matrix
+\[
+    M_{rs}
+    =
+    e_r^\top a_s.
+\]
+
+Although the underlying cosine similarity is symmetric, this block-level matrix need not be symmetric.
+
+In general,
+\[
+    e_r^\top a_s
+    \neq
+    e_s^\top a_r.
+\]
+
+The asymmetry arises because the internal orientation of each block is preserved.
+
+The observed
+interblock coherence
+is
+\[
+    S_b^{\mathrm{obs}}
+    =
+    \frac{1}{m-1}
+    \sum_{r=1}^{m-1}
+        M_{r,r+1}.
+\]
+
+The corresponding
+uniform block-
+permutation expectation
+is
+\[
+    S_b^{\mathrm{null}}
+    =
+    \frac{1}{m(m-1)}
+    \sum_{r\neq s}M_{rs}.
+\]
+
+The boundary
+coherence excess
+is therefore
+\[
+    \Delta S_b
+    =
+    S_b^{\mathrm{obs}}
+    -
+    S_b^{\mathrm{null}}.
+\]
+
+For \(b=1\), the block starts and ends coincide with the individual segment embeddings. The boundary experiment then reduces to the original sequential coherence experiment. For larger \(b\), the comparison concerns the arrangement of internally preserved subsequences.
+
+\subsection{Relation to total path coherence}
+
+For a fixed partition into \(m\) blocks, let \(I_b\) denote the sum of the cosine similarities of all internal block transitions.
+
+The total adjacent
+coherence of
+a block permutation
+can be expressed as
+\[
+    S_1(X_\sigma)
+    =
+    \frac{
+        I_b+
+        \sum_{r=1}^{m-1}
+        M_{\sigma_r,\sigma_{r+1}}
+    }{n-1}.
+\]
+
+The internal contribution \(I_b\) is invariant under block permutation.
+
+It follows that
+\[
+    S_1(X)
+    -
+    \E[S_1(X_\sigma)]
+    =
+    \frac{m-1}{n-1}
+    \Delta S_b.
+\]
+
+This identity clarifies the relationship between the boundary-specific measurement and the total path measurement. Even if the boundary-specific excess remains constant, the total coherence difference decreases as the proportion of transitions protected within blocks increases. The boundary normalization is therefore essential when comparing different block sizes.
+
+\subsection{Experimental scales}
+
+The experiment
+examines nominal
+block sizes
+\[
+    b\in\{1,2,3,4,6\}.
+\]
+
+Given the nominal segment length of 512 whitespace- delimited units, these correspond to block lengths of approximately 512, 1024, 1536, 2048, and 3072 units. The terminal block may be shorter than its nominal length. Recordings are required to contain at least four blocks under the relevant partition. For each eligible recording and block size, the observed boundary coherence is compared with 2,000 random block permutations. Multiple-comparison adjustment is performed separately within each investigated scale. The changing eligibility requirement means that aggregate results at different scales need not describe identical recording populations. This motivates the controlled cohort comparisons reported below.
+
+\subsection{Controlled block-scale comparisons}
+
+To distinguish block-size effects from changes in population composition, fixed cohorts are constructed according to the largest block size included in each comparison. Every recording within a cohort is eligible at all block sizes reported for that cohort.
+
+\input{tables/controlled-block-profiles}
+
+The controlled profiles indicate that positive boundary coherence excess persists across all investigated block sizes. Within the cohort supporting the six-segment condition, the mean boundary excess at block size one is approximately 0.04688. At block size six, the corresponding mean is approximately 0.04212. The latter is approximately 89.8 percent of the former. This comparison uses the same 176 recordings at both scales. The persistence of boundary excess indicates that the original arrangement remains distinguishable from alternative arrangements even when relatively large internal subsequences are preserved. The results also show that the boundary excess does not decrease monotonically with nominal block size.
+
+Several intermediate conditions exhibit slightly greater mean excess than the single-segment condition. These differences may reflect the particular boundaries selected by each partition, the number of available blocks, or properties of the underlying discourse. The observed profiles do not establish a universal scaling law.
+
+\subsection{Limits of the multiscale interpretation}
+
+The persistence of boundary coherence under block permutation must be distinguished from direct evidence of long-range semantic dependence. The original boundaries of large blocks still connect immediately adjacent segments. The experiment does not measure similarity between segments separated by an entire block. Instead, it measures whether the original arrangement of preserved blocks produces greater boundary coherence than alternative block arrangements. A purely local generative process could produce positive boundary coherence at every investigated block size. The result therefore demonstrates the persistence of discriminative boundary information under increasingly restrictive permutation conditions. It does not independently establish hierarchical discourse planning, long-range causal dependence, or a multiscale semantic grammar.
+
+Such stronger claims would require experiments that explicitly distinguish local transition mechanisms from genuinely nonlocal constraints.
+
+\subsection{Opening and closing recurrence}
+
+A different form of organization may occur through semantic recurrence between the beginning and end of a recording. An extended presentation may introduce a question, establish a conceptual framework, develop its implications, and return to the original question in its concluding passages. Such organization would not necessarily be captured by local adjacency measurements. The boundary recurrence experiment therefore compares the opening and closing segment representations and their corresponding multi-segment windows. A comparison with the overall random-pair baseline provides an initial measure of opening--closing similarity excess. A more restrictive comparison uses other widely separated windows within the same recording.
+
+This second comparison is intended to distinguish boundary- specific recurrence from the general similarity of passages separated by large sequential distances. The long-distance control is exploratory rather than an exact matching procedure for every possible window separation. Moreover, the potentially shorter terminal segment may influence opening--closing comparisons. Boundary recurrence is therefore treated as a separate empirical property, not as a necessary consequence of local semantic coherence. A separate experiment investigated whether the opening and closing portions of recordings exhibit special semantic recurrence. The eligible population comprised 768 recordings containing at least eight segments. The experiment compared the first and last segments, three-segment boundary windows, and a selected long-distance interior control.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Boundary recurrence measurements across
+768 eligible recordings.}
+\label{tab:boundary-recurrence}
+\begin{tabular}{lrrr}
+\toprule
+Measurement & Mean & Median & Positive fraction \\
+\midrule
+Opening--closing excess
+    & 0.000331 & 0.010446 & 0.5768 \\
+Boundary-window excess
+    & -0.002041 & -0.002054 & 0.4648 \\
+Boundary-specific excess
+    & 0.003731 & 0.003922 & 0.6016 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The mean similarity excess between the first and last segments is close to zero. The mean excess between the larger boundary windows is slightly negative relative to the recording-wide similarity baseline. However, the boundary windows exhibit a small positive mean excess relative to the selected long-distance control. The corresponding positive fraction is approximately 60 percent. These results suggest modest relative boundary recurrence rather than a strong universal return to an initial semantic state. The long-distance control is exploratory and does not constitute an exact distance-matched comparison. Furthermore, the final segment may be shorter than the nominal segment length, introducing an additional representational difference between the boundaries.
+
+The boundary recurrence measurements therefore complement, rather than replace, the directional analysis. A discourse can exhibit systematic directional development while retaining some thematic similarity between its opening and closing material. The two measurements concern distinct properties of the semantic trajectory.
+
+\subsection{Effect magnitude and permutation resolution}
+
+The block-permutation experiments exhibit positive mean boundary excess at every investigated block size. Nevertheless, no recordings attain false-discovery-rate-adjusted significance at block sizes four and six. This distinction between effect magnitude and significance requires consideration of the finite permutation space.
+
+For a recording partitioned into \(m\)
+distinct blocks, there are at most
+\[
+    m!
+\]
+possible block arrangements.
+
+As the number of blocks decreases, the conditional permutation distribution becomes increasingly discrete. For example, an exact permutation test with four distinct blocks has only 24 possible arrangements. The smallest attainable exact one-sided probability in that case is \(1/24\), before any multiple-comparison adjustment. Repeated Monte Carlo sampling cannot increase the number of distinct arrangements in the underlying permutation space. The numbers of recordings attaining adjusted significance at block sizes one, two, three, four, and six are 747 of 831, 654 of 785, 433 of 728, zero of 648, and zero of 176, respectively. The disappearance of adjusted significance at larger block sizes must therefore be interpreted alongside the reduced permutation resolution and changing eligible populations. It does not by itself establish the disappearance of boundary coherence. Conversely, positive mean excess alone does not establish recording-level statistical significance.
+
+Both the effect measurements and the conditional testing limitations are necessary for interpreting the multiscale results. The adjusted significance counts at block sizes one, two, three, four, and six are respectively 747, 654, 433, 0, and 0.

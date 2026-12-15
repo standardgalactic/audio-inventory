@@ -1,0 +1,236 @@
+\section{Representational Construction}
+
+\subsection{Complementary representational systems}
+
+The experimental design employs two principal representational systems: sparse lexical representations and dense neural embeddings. The lexical representation characterizes the distribution of observable linguistic features within a passage or recording. The neural representation maps linguistic material into a continuous vector space whose geometry is determined by a previously trained embedding model. Neither representation is assumed to provide a complete specification of semantic content. Each constitutes a transformation that makes certain properties accessible while suppressing or reorganizing others. Their comparison is consequently useful for determining whether an observed organizational regularity is specific to a particular representational construction or remains detectable under substantially different feature systems.
+
+The two representations are not statistically independent observations of discourse. Both originate from the same representative transcripts, and their agreement constitutes cross-representational corroboration rather than independent replication.
+
+\subsection{Consecutive transcript segmentation}
+
+Let the representative transcript of recording
+\(k\) be expressed as a sequence of
+whitespace-delimited units,
+\[
+    W_k=(w_{k,1},\ldots,w_{k,m_k}).
+\]
+
+The transcript is partitioned into consecutive, nonoverlapping segments of nominal length \(\ell=512\).
+
+The number of segments associated with the
+recording is
+\[
+    n_k=\left\lceil\frac{m_k}{\ell}\right\rceil.
+\]
+
+Segment \(j\) contains the units whose indices
+satisfy
+\[
+    (j-1)\ell < i \leq \min(j\ell,m_k).
+\]
+
+Every segment other than a potentially shorter terminal segment therefore contains exactly 512 whitespace-delimited units. The segmentation procedure does not attempt to identify sentences, paragraphs, speaker turns, argumentative units, or changes of subject matter. This decision provides a reproducible partition that is independent of the organizational properties subsequently measured. A linguistically informed segmentation procedure might produce more coherent individual passages, but it would also introduce additional assumptions concerning the location of meaningful boundaries. Fixed-length segmentation avoids selecting boundaries through the same semantic criteria later used to evaluate sequential organization. The resulting segments should therefore be interpreted as consecutive observational windows rather than independently identified units of discourse.
+
+\subsection{Segmentation coverage}
+
+The segmentation procedure produces 12,719 segments from 839 representative transcripts, containing a total of 6,305,942 whitespace-delimited units.
+
+\begin{table}[H]
+\centering
+\caption{Properties of the sequential
+representational population.}
+\label{tab:segmentation-properties}
+\begin{tabular}{lr}
+\toprule
+Property & Value\\
+\midrule
+Recording families & 839\\
+Whitespace-delimited units & 6,305,942\\
+Nominal segment length & 512\\
+Total segments & 12,719\\
+Mean segments per recording & 15.160\\
+Minimum segments per recording & 1\\
+Maximum segments per recording & 26\\
+Embedding dimensionality & 768\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The segmentation inventory retains the recording identity, segment index, starting word offset, segment length, and corresponding numerical array index. These fields establish a reproducible mapping between each numerical representation and its location in the representative transcript. The original segment indices are retained for evaluation and archival purposes. They are not supplied as predictive features to the sequence reconstruction procedures.
+
+\subsection{Neural embedding construction}
+
+Dense representations are constructed using the \texttt{nomic-embed-text} model through a local Ollama embedding interface \citep{nussbaum2024nomic,ollama}. The archived configuration identifies the model and its representation parameters. Each embedding has dimensionality \(d=768\). The embedding request uses the \texttt{search\_document:} prefix, which identifies the input as document material within the model's supported representation conventions.
+
+Let \(f_\theta\) denote the embedding
+function with fixed model parameters
+\(\theta\). For a textual segment
+\(S_{k,j}\), the initial representation
+is
+\[
+    y_{k,j}=f_\theta(S_{k,j}).
+\]
+
+The vector is subsequently normalized:
+\[
+    x_{k,j}
+    =
+    \frac{y_{k,j}}{\|y_{k,j}\|_2}.
+\]
+
+All retained segment representations therefore lie on the unit sphere in the embedding space, subject to numerical precision.
+
+For two such representations,
+cosine similarity reduces to their
+Euclidean inner product:
+\[
+    s(x_i,x_j)=x_i^\top x_j.
+\]
+
+The corresponding cosine dissimilarity
+is
+\[
+    d_{\cos}(x_i,x_j)=1-x_i^\top x_j.
+\]
+
+This dissimilarity is symmetric and nonnegative, but it is not assumed to satisfy every axiom of a metric.
+
+For unit vectors,
+\[
+    \|x_i-x_j\|_2^2
+    =
+    2d_{\cos}(x_i,x_j).
+\]
+
+Squared Euclidean distance and cosine dissimilarity consequently induce equivalent pairwise rankings within the normalized representation.
+
+\subsection{Adaptive subdivision under context constraints}
+
+A fixed number of whitespace-delimited units does not correspond to a fixed number of model tokens. Tokenization depends upon linguistic form, vocabulary, punctuation, notation, and the tokenization properties of the embedding model. Consequently, a segment that satisfies the declared whitespace-length constraint may nevertheless exceed the effective context capacity of the embedding interface. This issue is particularly relevant to multilingual material and text containing unusual symbolic or orthographic constructions. The embedding procedure disables silent truncation of submitted material. When a batch request encounters a context-related rejection, the procedure first subdivides the batch in order to isolate the problematic input.
+
+If an individual segment remains too long, its textual contents are subdivided into smaller consecutive parts. Let a nominal segment be divided into \(q\) parts of lengths \(a_1,\ldots,a_q\), with corresponding normalized embeddings \(u_1,\ldots,u_q\).
+
+The replacement representation is
+constructed through length-weighted
+aggregation:
+\[
+    \widetilde x
+    =
+    \frac{\sum_{r=1}^{q}a_r u_r}
+         {\left\|\sum_{r=1}^{q}a_r u_r\right\|_2}.
+\]
+
+The original analytical segment boundary is retained. Adaptive subdivision therefore changes the internal construction of the affected representation without introducing additional observations into the sequential population. The archived subdivision record contains 29 affected nominal segments distributed across eight recordings. These segments constitute approximately 0.228 percent of the complete segment population. The maximum observed subdivision depth is one. The procedure avoids the systematic loss of material that would result from silent truncation. Nevertheless, an aggregated representation of subsegments need not equal the representation that would have been produced by embedding the complete segment directly. The affected representations should therefore be understood as explicitly documented approximations.
+
+Their small proportion limits their numerical contribution to corpus-wide averages, but does not establish that their effects are negligible for every individual recording or language.
+
+\subsection{Recording-level semantic representations}
+
+A recording-level representation is constructed by aggregating its constituent segment embeddings. Let \(a_{k,j}\) denote the number of whitespace-delimited units in segment \(j\) of recording \(k\).
+
+The length-weighted recording
+centroid is
+\[
+    c_k=
+    \frac{
+        \sum_{j=1}^{n_k}a_{k,j}x_{k,j}
+    }{
+        \left\|
+        \sum_{j=1}^{n_k}a_{k,j}x_{k,j}
+        \right\|_2
+    }.
+\]
+
+Length weighting prevents a short terminal segment from receiving the same contribution to the recording-level representation as a complete nominal segment. The resulting centroid is invariant under a permutation of the segments, provided their associated weights are permuted together. It consequently provides an order-insensitive representation of aggregate semantic content. This property is useful for the global semantic classification experiments, but also establishes a limitation: the centroid cannot directly distinguish alternative arrangements of the same constituent representations. The recording centroid is therefore not used as a substitute for the sequential embedding array in experiments concerning local continuity, directionality, or sequence reconstruction.
+
+\subsection{Recording-centred segment representations}
+
+The positional decoding experiments additionally employ recording-centred representations.
+
+For recording \(k\), define the
+unweighted arithmetic mean
+\[
+    \mu_k=
+    \frac{1}{n_k}
+    \sum_{j=1}^{n_k}x_{k,j}.
+\]
+
+The centred representation of
+segment \(j\) is
+\[
+    z_{k,j}=x_{k,j}-\mu_k.
+\]
+
+Unlike the normalized, length-weighted recording centroid used for global classification, this arithmetic mean is constructed specifically for the retained segment population of the positional decoding condition. For boundary-trimmed experiments, the mean is recomputed using only the retained interior segments. The centring transformation is permutation invariant and therefore does not require knowledge of the original segment ordering.
+
+It removes the recording-specific
+mean vector while preserving
+pairwise displacement vectors:
+\[
+    z_{k,i}-z_{k,j}
+    =
+    x_{k,i}-x_{k,j}.
+\]
+
+It also satisfies
+\[
+    \sum_{j=1}^{n_k}z_{k,j}=0.
+\]
+
+Consequently, a linear positional decoder applied to the centred representations has mean prediction equal to its fitted intercept within each recording. Centring does not remove all topic-specific information. Topic-dependent variation may remain in the distribution, covariance, and relative displacements of the segments. The transformation should therefore be interpreted as removing a recording-level additive component, rather than as producing a topic-independent representation.
+
+\subsection{Sparse lexical representations}
+
+The lexical experiments employ term-frequency inverse-document-frequency representations \citep{salton1988term} constructed from unigram and bigram features.
+
+For a lexical feature \(t\) and
+document \(d\), a conventional
+smoothed inverse-document-frequency
+weight has the form
+\[
+    \operatorname{idf}(t)
+    =
+    1+\log
+    \frac{1+N}{1+\operatorname{df}(t)},
+\]
+where \(N\) is the number of
+documents in the fitted population
+and \(\operatorname{df}(t)\)
+is the number containing the
+feature.
+
+Sublinear term-frequency weighting reduces the influence of repeated occurrences of the same feature.
+
+For a positive feature count
+\(f_{t,d}\), the corresponding
+unnormalized weight is
+\[
+    a_{t,d}
+    =
+    (1+\log f_{t,d})
+    \operatorname{idf}(t).
+\]
+
+Absent features receive zero weight. The resulting vectors are normalized before similarity measurement. The document-level and segment-level lexical experiments employ different feature configurations because their observational units and analytical purposes differ. The global topic analysis operates on complete representative transcripts, using English stopword removal, unigram and bigram features, a minimum document frequency of three, a maximum document frequency of 0.85, and a feature limit of 60,000. The sequential lexical analysis operates on the consecutive transcript segments, using a minimum document frequency of three, a maximum document frequency of 0.95, and a feature limit of 100,000.
+
+Two sequential lexical representations are constructed: one retaining the available word features and one removing English stopwords. The resulting comparison helps determine whether sequential coherence depends predominantly upon the recurrence of common grammatical features. English stopword removal is not a language-neutral operation. Its effects differ across the languages represented in the corpus. The filtered representation must therefore be interpreted as a declared feature-selection condition rather than a universally equivalent removal of grammatical information.
+
+\subsection{Representation verification}
+
+The archived numerical population
+contains a recording-centroid
+array of shape
+\[
+    839\times768
+\]
+and a sequential embedding
+array of shape
+\[
+    12{,}719\times768.
+\]
+
+The construction procedure verifies the correspondence between the representative transcript hashes and the analytical population. The completed numerical arrays are checked for finite values, expected dimensionality, and unit normalization. Intermediate checkpoints associate computed embeddings with the corresponding text and configuration hashes. These checks reduce the risk of silently reusing numerical representations constructed from different textual material or incompatible configurations. They do not establish that future versions of the same embedding service will produce bitwise-identical outputs. The preservation of the completed arrays therefore provides an important additional form of reproducibility: subsequent investigators can repeat the downstream experiments using the actual numerical representations employed in the reported analysis.
+
+\subsection{Interpretive restrictions}
+
+The neural embedding space is treated as an observational representation of the corpus, not as an independently validated geometry of meaning. A measured direction within that space need not correspond to a unique linguistic, psychological, or logical variable. Likewise, proximity between two passages does not establish equivalence of their propositions, agreement between their claims, or interchangeability within an argument. The experiments investigate organizational properties accessible through these declared representations. The extent to which the observed properties survive alternative embedding models, segmentation scales, languages, and discourse populations remains an empirical question.
