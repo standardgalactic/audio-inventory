@@ -34,3 +34,9 @@ inventories/source-repos.txt
 /analysis/consolidated-transcript-openings.txt
 
 /analysis/consolidated-residual-openings.txt
+
+# Semantic organization experiment
+experiments/semantic-organization/embeddings/checkpoints/
+experiments/semantic-organization/embeddings/*.npy
+experiments/semantic-organization/results/*.log
+experiments/semantic-organization/inventories/*.bak

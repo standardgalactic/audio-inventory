@@ -1,0 +1,12 @@
+{
+  "model": "nomic-embed-text:latest",
+  "model_id": "0a109f422b47",
+  "dimensions": 768,
+  "segment_words": 512,
+  "batch_size": 16,
+  "prefix": "search_document: ",
+  "overlap_words": 0,
+  "truncate": false,
+  "centroid_weighting": "whitespace-word-count",
+  "normalization": "l2"
+}

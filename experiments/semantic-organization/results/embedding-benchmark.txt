@@ -1,0 +1,19 @@
+BENCHMARK RECORDING
+Why_Reachability_Matters_More_Than_Prediction
+Whitespace words: 7993
+
+Warming up model...
+
+SEGMENT LENGTH BENCHMARK
+words= 128 tokens=  162 dimensions=768 seconds=0.988
+words= 256 tokens=  330 dimensions=768 seconds=0.091
+words= 512 tokens=  667 dimensions=768 seconds=0.101
+words= 768 tokens=  984 dimensions=768 seconds=0.131
+words=1024 tokens= 1323 dimensions=768 seconds=0.162
+
+BATCH THROUGHPUT BENCHMARK
+batch= 1 seconds=0.039 segments_per_second=25.349 tokens=667
+batch= 2 seconds=0.068 segments_per_second=29.435 tokens=1329
+batch= 4 seconds=0.094 segments_per_second=42.635 tokens=2629
+batch= 8 seconds=0.175 segments_per_second=45.843 tokens=5257
+batch=16 seconds=0.305 segments_per_second=52.395 tokens=10274

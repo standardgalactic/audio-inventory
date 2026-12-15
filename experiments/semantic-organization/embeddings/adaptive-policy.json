@@ -1,0 +1,17 @@
+{
+  "policy": "adaptive-context-subdivision",
+  "trigger": "model-context-length-rejection",
+  "subdivision": "recursive-whitespace-word-bisection",
+  "recombination": "normalized-length-weighted-average",
+  "original_segment_boundaries_preserved": true,
+  "truncation_enabled": false,
+  "affected_recordings": 8,
+  "affected_segments": 29,
+  "total_recordings": 850,
+  "total_segments": 12850,
+  "affected_recording_fraction": 0.009411764705882352,
+  "affected_segment_fraction": 0.002256809338521401,
+  "maximum_subdivision_depth": 1,
+  "event_inventory": "inventories/embedding-subdivisions.jsonl",
+  "configuration_hash_scope": "original embedding configuration; adaptive policy documented separately"
+}
