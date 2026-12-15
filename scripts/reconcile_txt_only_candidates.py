@@ -9,6 +9,28 @@ from heapq import heappush, heapreplace
 
 from transcript_normalization import read_words
 
+import argparse
+
+parser = argparse.ArgumentParser()
+
+parser.add_argument(
+    "--classifications",
+    default="inventories/txt-only-classifications.tsv",
+)
+
+parser.add_argument(
+    "--output-prefix",
+    default="analysis/txt-only",
+)
+
+parser.add_argument(
+    "--include-all",
+    action="store_true",
+)
+
+args = parser.parse_args()
+
+
 
 def read_tsv(path):
     with open(path, encoding="utf-8", newline="") as f:
@@ -123,9 +145,10 @@ partials = read_tsv(
 
 candidates = [
     r for r in read_tsv(
-        "inventories/txt-only-classifications.tsv"
+        args.classifications
     )
-    if r["presentation_type"] == "conversational-overview"
+    if args.include_all
+    or r["presentation_type"] == "conversational-overview"
 ]
 
 primary_ids = {
@@ -220,7 +243,7 @@ for name in (
     "inventories/canonical-transcripts.tsv",
     "inventories/supplementary-cluster-members.tsv",
     "inventories/partial-transcript-associations.tsv",
-    "inventories/txt-only-classifications.tsv",
+    args.classifications,
     "scripts/transcript_normalization.py",
     "scripts/reconcile_txt_only_candidates.py",
 ):
@@ -365,7 +388,7 @@ for number, candidate in enumerate(prepared, 1):
             break
 
     write_tsv(
-        "analysis/txt-only-reference-reconciliation.tsv",
+        args.output_prefix + "-reference-reconciliation.tsv",
         results,
     )
 
@@ -402,7 +425,7 @@ for a, b in combinations(prepared, 2):
         )
 
 write_tsv(
-    "analysis/txt-only-pairwise-reconciliation.tsv",
+    args.output_prefix + "-pairwise-reconciliation.tsv",
     pairwise,
 )
 
