@@ -1,103 +1,131 @@
-\contentsline {section}{\numberline {1}Introduction}{4}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Explicit and latent organization}{4}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}The inadequacy of thematic fidelity}{5}{subsection.1.2}%
-\contentsline {subsection}{\numberline {1.3}The empirical inverse problem}{5}{subsection.1.3}%
-\contentsline {subsection}{\numberline {1.4}Relational complementarity}{6}{subsection.1.4}%
-\contentsline {subsection}{\numberline {1.5}Scope of the investigation}{6}{subsection.1.5}%
-\contentsline {section}{\numberline {2}Mathematical Framework}{7}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Sequences and relational structures}{7}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Representational transformations}{7}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Reconstruction procedures}{8}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Relational evaluation functionals}{8}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Random reconstruction baselines}{9}{subsection.2.5}%
-\contentsline {subsection}{\numberline {2.6}Chance-normalized recoverability}{10}{subsection.2.6}%
-\contentsline {subsection}{\numberline {2.7}Ordinal accuracy does not imply adjacency recovery}{11}{subsection.2.7}%
-\contentsline {subsection}{\numberline {2.8}Reversal invariance of symmetric path objectives}{11}{subsection.2.8}%
-\contentsline {subsection}{\numberline {2.9}Sequential coherence}{12}{subsection.2.9}%
-\contentsline {subsection}{\numberline {2.10}Lag-dependent semantic organization}{13}{subsection.2.10}%
-\contentsline {subsection}{\numberline {2.11}Directional organization}{14}{subsection.2.11}%
-\contentsline {subsection}{\numberline {2.12}Positional decoding}{15}{subsection.2.12}%
-\contentsline {subsection}{\numberline {2.13}Hybrid reconstruction}{15}{subsection.2.13}%
-\contentsline {subsection}{\numberline {2.14}Multiobjective evaluation}{16}{subsection.2.14}%
-\contentsline {subsection}{\numberline {2.15}Recoverability and preservation}{16}{subsection.2.15}%
-\contentsline {section}{\numberline {3}Corpus and Provenance}{17}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Corpus construction}{17}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Primary and supplementary populations}{17}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Recording identity and derivative matching}{18}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Representative transcript selection}{18}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}Historical coverage}{19}{subsection.3.5}%
-\contentsline {subsection}{\numberline {3.6}Duration provenance}{19}{subsection.3.6}%
-\contentsline {subsection}{\numberline {3.7}Lexical and segmentation word counts}{20}{subsection.3.7}%
-\contentsline {subsection}{\numberline {3.8}Experimental eligibility}{20}{subsection.3.8}%
-\contentsline {subsection}{\numberline {3.9}Population dependence and generalizability}{21}{subsection.3.9}%
-\contentsline {subsection}{\numberline {3.10}Reproducibility and archival organization}{22}{subsection.3.10}%
-\contentsline {section}{\numberline {4}Representational Construction}{22}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Complementary representational systems}{22}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Consecutive transcript segmentation}{22}{subsection.4.2}%
-\contentsline {subsection}{\numberline {4.3}Segmentation coverage}{23}{subsection.4.3}%
-\contentsline {subsection}{\numberline {4.4}Neural embedding construction}{24}{subsection.4.4}%
-\contentsline {subsection}{\numberline {4.5}Adaptive subdivision under context constraints}{24}{subsection.4.5}%
-\contentsline {subsection}{\numberline {4.6}Recording-level semantic representations}{25}{subsection.4.6}%
-\contentsline {subsection}{\numberline {4.7}Recording-centred segment representations}{26}{subsection.4.7}%
-\contentsline {subsection}{\numberline {4.8}Sparse lexical representations}{26}{subsection.4.8}%
-\contentsline {subsection}{\numberline {4.9}Representation verification}{27}{subsection.4.9}%
-\contentsline {subsection}{\numberline {4.10}Interpretive restrictions}{28}{subsection.4.10}%
-\contentsline {section}{\numberline {5}Global Semantic Organization}{28}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Purpose of the global analysis}{28}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Lexical topic decomposition}{29}{subsection.5.2}%
-\contentsline {subsection}{\numberline {5.3}Topic resolution and normalization}{29}{subsection.5.3}%
-\contentsline {subsection}{\numberline {5.4}Interpretation of lexical components}{30}{subsection.5.4}%
-\contentsline {subsection}{\numberline {5.5}Neural semantic clustering}{30}{subsection.5.5}%
-\contentsline {subsection}{\numberline {5.6}Cluster separation}{31}{subsection.5.6}%
-\contentsline {subsection}{\numberline {5.7}Partition balance}{31}{subsection.5.7}%
-\contentsline {subsection}{\numberline {5.8}Agreement between lexical and neural partitions}{32}{subsection.5.8}%
-\contentsline {subsection}{\numberline {5.9}Observed global organization}{32}{subsection.5.9}%
-\contentsline {subsection}{\numberline {5.10}Selection of the thematic validation partition}{33}{subsection.5.10}%
-\contentsline {subsection}{\numberline {5.11}Thematic organization and sequential organization}{33}{subsection.5.11}%
-\contentsline {section}{\numberline {6}Sequential Semantic Dependence}{34}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Experimental question}{34}{subsection.6.1}%
-\contentsline {subsection}{\numberline {6.2}Recording-specific permutation null}{34}{subsection.6.2}%
-\contentsline {subsection}{\numberline {6.3}Permutation inference}{34}{subsection.6.3}%
-\contentsline {subsection}{\numberline {6.4}Observed sequential coherence}{35}{subsection.6.4}%
-\contentsline {subsection}{\numberline {6.5}The distinction between prevalence and magnitude}{36}{subsection.6.5}%
-\contentsline {subsection}{\numberline {6.6}Lag-dependent attenuation}{36}{subsection.6.6}%
-\contentsline {subsection}{\numberline {6.7}Changing eligibility across separations}{37}{subsection.6.7}%
-\contentsline {subsection}{\numberline {6.8}Lexical continuity and neural continuity}{38}{subsection.6.8}%
-\contentsline {subsection}{\numberline {6.9}Chronological variation}{38}{subsection.6.9}%
-\contentsline {subsection}{\numberline {6.10}Interpretation of sequential dependence}{39}{subsection.6.10}%
-\contentsline {section}{\numberline {7}Multiscale Semantic Organization}{39}{section.7}%
-\contentsline {subsection}{\numberline {7.1}From constituent permutation to block permutation}{39}{subsection.7.1}%
-\contentsline {subsection}{\numberline {7.2}Preserved and destroyed relations}{40}{subsection.7.2}%
-\contentsline {subsection}{\numberline {7.3}Boundary-specific coherence}{41}{subsection.7.3}%
-\contentsline {subsection}{\numberline {7.4}Relation to total path coherence}{41}{subsection.7.4}%
-\contentsline {subsection}{\numberline {7.5}Experimental scales}{42}{subsection.7.5}%
-\contentsline {subsection}{\numberline {7.6}Controlled block-scale comparisons}{42}{subsection.7.6}%
-\contentsline {subsection}{\numberline {7.7}Limits of the multiscale interpretation}{43}{subsection.7.7}%
-\contentsline {subsection}{\numberline {7.8}Opening and closing recurrence}{43}{subsection.7.8}%
-\contentsline {subsection}{\numberline {7.9}From proximity to orientation}{44}{subsection.7.9}%
-\contentsline {section}{\numberline {8}Directional Semantic Organization}{44}{section.8}%
-\contentsline {subsection}{\numberline {8.1}The orientation problem}{44}{subsection.8.1}%
-\contentsline {subsection}{\numberline {8.2}Estimation of a shared direction}{45}{subsection.8.2}%
-\contentsline {subsection}{\numberline {8.3}Recording-level cross-validation}{45}{subsection.8.3}%
-\contentsline {subsection}{\numberline {8.4}Reversal-based null model}{45}{subsection.8.4}%
-\contentsline {subsection}{\numberline {8.5}Observed directional alignment}{46}{subsection.8.5}%
-\contentsline {subsection}{\numberline {8.6}Boundary conventions as an alternative explanation}{47}{subsection.8.6}%
-\contentsline {subsection}{\numberline {8.7}Controlled interior directionality}{47}{subsection.8.7}%
-\contentsline {subsection}{\numberline {8.8}Directional transfer between trimming conditions}{48}{subsection.8.8}%
-\contentsline {subsection}{\numberline {8.9}Transfer and condition-specific estimation}{49}{subsection.8.9}%
-\contentsline {subsection}{\numberline {8.10}Interpretation of directional organization}{50}{subsection.8.10}%
-\contentsline {section}{\numberline {9}Positional Decoding and Thematic Generalization}{50}{section.9}%
-\contentsline {subsection}{\numberline {9.1}From directional alignment to positional inference}{50}{subsection.9.1}%
-\contentsline {subsection}{\numberline {9.2}Normalized positional targets}{50}{subsection.9.2}%
-\contentsline {subsection}{\numberline {9.3}Regularized linear decoding}{51}{subsection.9.3}%
-\contentsline {subsection}{\numberline {9.4}Absolute and recording-centred representations}{51}{subsection.9.4}%
-\contentsline {subsection}{\numberline {9.5}An intercept property of centred decoding}{52}{subsection.9.5}%
-\contentsline {subsection}{\numberline {9.6}Evaluation measurements}{53}{subsection.9.6}%
-\contentsline {subsection}{\numberline {9.7}Controlled positional decoding}{53}{subsection.9.7}%
-\contentsline {subsection}{\numberline {9.8}Effects of recording centring}{54}{subsection.9.8}%
-\contentsline {subsection}{\numberline {9.9}Attenuation under boundary removal}{55}{subsection.9.9}%
-\contentsline {subsection}{\numberline {9.10}Ordinal discrimination and positional calibration}{55}{subsection.9.10}%
-\contentsline {subsection}{\numberline {9.11}Aggregate positional profiles}{55}{subsection.9.11}%
-\contentsline {subsection}{\numberline {9.12}Thematic generalization}{56}{subsection.9.12}%
-\contentsline {subsection}{\numberline {9.13}Restrictions on the thematic validation design}{56}{subsection.9.13}%
-\contentsline {subsection}{\numberline {9.14}From positional estimates to reconstructed sequences}{57}{subsection.9.14}%
+\contentsline {section}{\numberline {1}Introduction}{5}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Explicit and latent organization}{5}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}The inadequacy of thematic fidelity}{6}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}The empirical inverse problem}{6}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Relational complementarity}{7}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Scope of the investigation}{7}{subsection.1.5}%
+\contentsline {section}{\numberline {2}Mathematical Framework}{8}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Sequences and relational structures}{8}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Representational transformations}{8}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Reconstruction procedures}{9}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Relational evaluation functionals}{9}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Random reconstruction baselines}{10}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Chance-normalized recoverability}{11}{subsection.2.6}%
+\contentsline {subsection}{\numberline {2.7}Ordinal accuracy does not imply adjacency recovery}{12}{subsection.2.7}%
+\contentsline {subsection}{\numberline {2.8}Reversal invariance of symmetric path objectives}{12}{subsection.2.8}%
+\contentsline {subsection}{\numberline {2.9}Sequential coherence}{13}{subsection.2.9}%
+\contentsline {subsection}{\numberline {2.10}Lag-dependent semantic organization}{14}{subsection.2.10}%
+\contentsline {subsection}{\numberline {2.11}Directional organization}{15}{subsection.2.11}%
+\contentsline {subsection}{\numberline {2.12}Positional decoding}{16}{subsection.2.12}%
+\contentsline {subsection}{\numberline {2.13}Hybrid reconstruction}{16}{subsection.2.13}%
+\contentsline {subsection}{\numberline {2.14}Multiobjective evaluation}{17}{subsection.2.14}%
+\contentsline {subsection}{\numberline {2.15}Recoverability and preservation}{17}{subsection.2.15}%
+\contentsline {section}{\numberline {3}Corpus and Provenance}{18}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Corpus construction}{18}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Primary and supplementary populations}{18}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Recording identity and derivative matching}{19}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Representative transcript selection}{19}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Historical coverage}{20}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Duration provenance}{20}{subsection.3.6}%
+\contentsline {subsection}{\numberline {3.7}Lexical and segmentation word counts}{21}{subsection.3.7}%
+\contentsline {subsection}{\numberline {3.8}Experimental eligibility}{21}{subsection.3.8}%
+\contentsline {subsection}{\numberline {3.9}Population dependence and generalizability}{22}{subsection.3.9}%
+\contentsline {subsection}{\numberline {3.10}Reproducibility and archival organization}{23}{subsection.3.10}%
+\contentsline {section}{\numberline {4}Representational Construction}{23}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Complementary representational systems}{23}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Consecutive transcript segmentation}{23}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Segmentation coverage}{24}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Neural embedding construction}{25}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Adaptive subdivision under context constraints}{25}{subsection.4.5}%
+\contentsline {subsection}{\numberline {4.6}Recording-level semantic representations}{26}{subsection.4.6}%
+\contentsline {subsection}{\numberline {4.7}Recording-centred segment representations}{27}{subsection.4.7}%
+\contentsline {subsection}{\numberline {4.8}Sparse lexical representations}{27}{subsection.4.8}%
+\contentsline {subsection}{\numberline {4.9}Representation verification}{28}{subsection.4.9}%
+\contentsline {subsection}{\numberline {4.10}Interpretive restrictions}{29}{subsection.4.10}%
+\contentsline {section}{\numberline {5}Global Semantic Organization}{29}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Purpose of the global analysis}{29}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Lexical topic decomposition}{30}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Topic resolution and normalization}{30}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Interpretation of lexical components}{31}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Neural semantic clustering}{31}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}Cluster separation}{32}{subsection.5.6}%
+\contentsline {subsection}{\numberline {5.7}Partition balance}{32}{subsection.5.7}%
+\contentsline {subsection}{\numberline {5.8}Agreement between lexical and neural partitions}{33}{subsection.5.8}%
+\contentsline {subsection}{\numberline {5.9}Observed global organization}{33}{subsection.5.9}%
+\contentsline {subsection}{\numberline {5.10}Selection of the thematic validation partition}{34}{subsection.5.10}%
+\contentsline {subsection}{\numberline {5.11}Thematic organization and sequential organization}{34}{subsection.5.11}%
+\contentsline {section}{\numberline {6}Sequential Semantic Dependence}{35}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Experimental question}{35}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Recording-specific permutation null}{35}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Permutation inference}{35}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Observed sequential coherence}{36}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}The distinction between prevalence and magnitude}{37}{subsection.6.5}%
+\contentsline {subsection}{\numberline {6.6}Lag-dependent attenuation}{37}{subsection.6.6}%
+\contentsline {subsection}{\numberline {6.7}Changing eligibility across separations}{38}{subsection.6.7}%
+\contentsline {subsection}{\numberline {6.8}Lexical continuity and neural continuity}{39}{subsection.6.8}%
+\contentsline {subsection}{\numberline {6.9}Chronological variation}{39}{subsection.6.9}%
+\contentsline {subsection}{\numberline {6.10}Interpretation of sequential dependence}{40}{subsection.6.10}%
+\contentsline {section}{\numberline {7}Multiscale Semantic Organization}{40}{section.7}%
+\contentsline {subsection}{\numberline {7.1}From constituent permutation to block permutation}{40}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Preserved and destroyed relations}{41}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Boundary-specific coherence}{42}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Relation to total path coherence}{42}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.5}Experimental scales}{43}{subsection.7.5}%
+\contentsline {subsection}{\numberline {7.6}Controlled block-scale comparisons}{43}{subsection.7.6}%
+\contentsline {subsection}{\numberline {7.7}Limits of the multiscale interpretation}{44}{subsection.7.7}%
+\contentsline {subsection}{\numberline {7.8}Opening and closing recurrence}{44}{subsection.7.8}%
+\contentsline {subsection}{\numberline {7.9}From proximity to orientation}{45}{subsection.7.9}%
+\contentsline {section}{\numberline {8}Directional Semantic Organization}{45}{section.8}%
+\contentsline {subsection}{\numberline {8.1}The orientation problem}{45}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Estimation of a shared direction}{46}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Recording-level cross-validation}{46}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}Reversal-based null model}{46}{subsection.8.4}%
+\contentsline {subsection}{\numberline {8.5}Observed directional alignment}{47}{subsection.8.5}%
+\contentsline {subsection}{\numberline {8.6}Boundary conventions as an alternative explanation}{48}{subsection.8.6}%
+\contentsline {subsection}{\numberline {8.7}Controlled interior directionality}{48}{subsection.8.7}%
+\contentsline {subsection}{\numberline {8.8}Directional transfer between trimming conditions}{49}{subsection.8.8}%
+\contentsline {subsection}{\numberline {8.9}Transfer and condition-specific estimation}{50}{subsection.8.9}%
+\contentsline {subsection}{\numberline {8.10}Interpretation of directional organization}{51}{subsection.8.10}%
+\contentsline {section}{\numberline {9}Positional Decoding and Thematic Generalization}{51}{section.9}%
+\contentsline {subsection}{\numberline {9.1}From directional alignment to positional inference}{51}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Normalized positional targets}{51}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Regularized linear decoding}{52}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Absolute and recording-centred representations}{52}{subsection.9.4}%
+\contentsline {subsection}{\numberline {9.5}An intercept property of centred decoding}{53}{subsection.9.5}%
+\contentsline {subsection}{\numberline {9.6}Evaluation measurements}{54}{subsection.9.6}%
+\contentsline {subsection}{\numberline {9.7}Controlled positional decoding}{54}{subsection.9.7}%
+\contentsline {subsection}{\numberline {9.8}Effects of recording centring}{55}{subsection.9.8}%
+\contentsline {subsection}{\numberline {9.9}Attenuation under boundary removal}{56}{subsection.9.9}%
+\contentsline {subsection}{\numberline {9.10}Ordinal discrimination and positional calibration}{56}{subsection.9.10}%
+\contentsline {subsection}{\numberline {9.11}Aggregate positional profiles}{56}{subsection.9.11}%
+\contentsline {subsection}{\numberline {9.12}Thematic generalization}{57}{subsection.9.12}%
+\contentsline {subsection}{\numberline {9.13}Restrictions on the thematic validation design}{57}{subsection.9.13}%
+\contentsline {subsection}{\numberline {9.14}From positional estimates to reconstructed sequences}{58}{subsection.9.14}%
+\contentsline {section}{\numberline {10}Sequence Reconstruction from Unordered Representations}{58}{section.10}%
+\contentsline {subsection}{\numberline {10.1}The reconstruction problem}{58}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Controlled destruction of sequence order}{58}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}Random reconstruction}{59}{subsection.10.3}%
+\contentsline {subsection}{\numberline {10.4}Reconstruction by positional sorting}{59}{subsection.10.4}%
+\contentsline {subsection}{\numberline {10.5}Reconstruction by semantic path optimization}{60}{subsection.10.5}%
+\contentsline {subsection}{\numberline {10.6}Reversal symmetry of semantic paths}{60}{subsection.10.6}%
+\contentsline {subsection}{\numberline {10.7}Orientation of a semantic path}{61}{subsection.10.7}%
+\contentsline {subsection}{\numberline {10.8}Hybrid reconstruction}{61}{subsection.10.8}%
+\contentsline {subsection}{\numberline {10.9}The limiting positional objective}{62}{subsection.10.9}%
+\contentsline {subsection}{\numberline {10.10}Evaluation population}{63}{subsection.10.10}%
+\contentsline {subsection}{\numberline {10.11}Observed reconstruction performance}{64}{subsection.10.11}%
+\contentsline {subsection}{\numberline {10.12}Effects of learned orientation}{65}{subsection.10.12}%
+\contentsline {subsection}{\numberline {10.13}Complementarity of the hybrid objective}{65}{subsection.10.13}%
+\contentsline {subsection}{\numberline {10.14}The rarity of exact reconstruction}{65}{subsection.10.14}%
+\contentsline {section}{\numberline {11}Complementarity and Normalized Recoverability}{66}{section.11}%
+\contentsline {subsection}{\numberline {11.1}The problem of changing chance baselines}{66}{subsection.11.1}%
+\contentsline {subsection}{\numberline {11.2}Chance-adjusted relational measurements}{66}{subsection.11.2}%
+\contentsline {subsection}{\numberline {11.3}Interpretation of normalized recovery}{67}{subsection.11.3}%
+\contentsline {subsection}{\numberline {11.4}Observed normalized reconstruction}{68}{subsection.11.4}%
+\contentsline {subsection}{\numberline {11.5}Persistence of local relational recovery}{69}{subsection.11.5}%
+\contentsline {subsection}{\numberline {11.6}Stability of hybrid adjacency recovery}{69}{subsection.11.6}%
+\contentsline {subsection}{\numberline {11.7}Empirical Pareto dominance}{69}{subsection.11.7}%
+\contentsline {subsection}{\numberline {11.8}Observed reconstruction frontiers}{70}{subsection.11.8}%
+\contentsline {subsection}{\numberline {11.9}Paired reconstruction comparisons}{71}{subsection.11.9}%
+\contentsline {subsection}{\numberline {11.10}Observed paired improvements}{71}{subsection.11.10}%
+\contentsline {subsection}{\numberline {11.11}Complementarity without statistical independence}{72}{subsection.11.11}%
+\contentsline {subsection}{\numberline {11.12}A multidimensional account of recoverability}{72}{subsection.11.12}%
