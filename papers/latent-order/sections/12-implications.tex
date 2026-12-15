@@ -2,92 +2,19 @@
 
 \subsection{Constituents and organizational relations}
 
-The empirical investigation supports a distinction
-between the preservation of constituents and the
-preservation of the relations through which those
-constituents participate in an organized whole.
+The empirical investigation supports a distinction between the preservation of constituents and the preservation of the relations through which those constituents participate in an organized whole. An unordered collection of segment representations retains the constituent population while removing its explicit sequential arrangement. The resulting representation may preserve thematic identity to a considerable degree without preserving the particular transitions, precedence relations, and directional organization of the original discourse. The reconstruction experiments demonstrate that these losses are not uniform across relational dimensions. Global precedence, local adjacency, and directional orientation exhibit different patterns of operational recoverability. Consequently, the preservation of an organized object cannot generally be characterized solely through the preservation of its constituent representations.
 
-An unordered collection of segment representations
-retains the constituent population while removing
-its explicit sequential arrangement. The resulting
-representation may preserve thematic identity to
-a considerable degree without preserving the
-particular transitions, precedence relations,
-and directional organization of the original
-discourse.
+The relations among those constituents constitute additional objects of representational analysis. Let \(X\) denote an organized object and let \(F(X)\) denote a transformed representation. For a relational property \(\rho\), explicit preservation concerns whether the representation retains an encoding of \(\rho(X)\) as part of its declared structure. Inferential recoverability concerns whether an admissible procedure can reconstruct an approximation to \(\rho(X)\) from the surviving representation. These properties need not coincide. The unordered segment representation does not explicitly retain the original precedence relation. Nevertheless, the positional decoder recovers a substantial proportion of that relation from the surviving constituent representations.
 
-The reconstruction experiments demonstrate that
-these losses are not uniform across relational
-dimensions. Global precedence, local adjacency,
-and directional orientation exhibit different
-patterns of operational recoverability.
+Similarly, semantic path optimization recovers a substantial proportion of the original undirected adjacency relations without receiving an explicit encoding of those relations. The destruction of an explicit relational encoding therefore does not imply the destruction of every statistical regularity associated with that relation. Conversely, the existence of recoverable regularities does not imply that the original relation remains uniquely identifiable. This distinction is particularly important when discussing the consequences of lossy representational transformations. A relation may be absent as an explicit structural object while remaining partially accessible through inference. The global classification experiments establish that recording-level representations retain substantial thematic organization.
 
-Consequently, the preservation of an organized
-object cannot generally be characterized solely
-through the preservation of its constituent
-representations.
+However, thematic fidelity does not establish relational fidelity. A representation may preserve the general subject of a recording while losing the distinctions between its premises, intermediate developments, examples, objections, and concluding implications. The recording centroid illustrates this distinction particularly clearly. Its construction aggregates the segment representations through a commutative operation. Permuting the segments together with their associated weights leaves the resulting centroid unchanged. Consequently, a centroid may preserve useful evidence concerning thematic identity while remaining invariant under transformations that destroy the original sequential arrangement. The unordered segment collection retains additional information relative to the centroid, including the distribution of constituent representations and their pairwise geometry.
 
-The relations among those constituents constitute
-additional objects of representational analysis.
-
-\subsection{Explicit preservation and inferential recovery}
-
-Let \(X\) denote an organized object and let
-\(F(X)\) denote a transformed representation.
-
-For a relational property \(\rho\), explicit
-preservation concerns whether the representation
-retains an encoding of \(\rho(X)\) as part of
-its declared structure.
-
-Inferential recoverability concerns whether an
-admissible procedure can reconstruct an
-approximation to \(\rho(X)\) from the surviving
-representation.
-
-These properties need not coincide.
-
-The unordered segment representation does not
-explicitly retain the original precedence
-relation. Nevertheless, the positional decoder
-recovers a substantial proportion of that
-relation from the surviving constituent
-representations.
-
-Similarly, semantic path optimization recovers
-a substantial proportion of the original
-undirected adjacency relations without receiving
-an explicit encoding of those relations.
-
-The destruction of an explicit relational
-encoding therefore does not imply the
-destruction of every statistical regularity
-associated with that relation.
-
-Conversely, the existence of recoverable
-regularities does not imply that the original
-relation remains uniquely identifiable.
-
-This distinction is particularly important
-when discussing the consequences of lossy
-representational transformations.
-
-A relation may be absent as an explicit
-structural object while remaining partially
-accessible through inference.
+This additional structure supports partial reconstruction of relations that the centroid does not explicitly encode. The distinction suggests a hierarchy of representational capabilities rather than a single hierarchy of semantic fidelity.
 
 \subsection{Recoverability relative to admissible procedures}
 
-Recoverability is not solely a property of
-a representation considered in isolation.
-
-It also depends upon the operations available
-to an interpreting or reconstructing system.
-
-Let \(\mathcal{A}\) denote a class of admissible
-reconstruction procedures and let \(Q_\rho\)
-denote an evaluation functional for a relational
-property \(\rho\).
+Recoverability is not solely a property of a representation considered in isolation. It also depends upon the operations available to an interpreting or reconstructing system. Let \(\mathcal{A}\) denote a class of admissible reconstruction procedures and let \(Q_\rho\) denote an evaluation functional for a relational property \(\rho\).
 
 For a distribution \(\mathcal{D}\) of organized
 objects, define the idealized operational
@@ -103,21 +30,7 @@ recoverability
     \right].
 \]
 
-The definition makes explicit three dependencies:
-the transformation applied to the object, the
-admissible reconstruction procedures, and the
-population over which reconstruction is evaluated.
-
-The evaluation functional additionally determines
-which relational property is being recovered.
-
-The empirical experiments do not evaluate this
-supremum. They evaluate a finite collection of
-specified reconstruction procedures.
-
-Their measurements are therefore attained
-operational performances rather than estimates
-of an absolute limit on recoverability.
+The definition makes explicit three dependencies: the transformation applied to the object, the admissible reconstruction procedures, and the population over which reconstruction is evaluated. The evaluation functional additionally determines which relational property is being recovered. The empirical experiments do not evaluate this supremum. They evaluate a finite collection of specified reconstruction procedures. Their measurements are therefore attained operational performances rather than estimates of an absolute limit on recoverability.
 
 \begin{proposition}
 If
@@ -140,23 +53,15 @@ larger class cannot decrease the attainable
 evaluation value.
 \end{proof}
 
-This elementary monotonicity property clarifies
-why an unsuccessful reconstruction procedure
-cannot by itself establish the irrecoverability
-of a relational property.
-
-A stronger reconstruction procedure may expose
-regularities that remain inaccessible to a
-weaker one.
+This elementary monotonicity property clarifies why an unsuccessful reconstruction procedure cannot by itself establish the irrecoverability of a relational property. A stronger reconstruction procedure may expose regularities that remain inaccessible to a weaker one.
 
 \subsection{Representational degradation and operational monotonicity}
 
-A complementary property concerns successive
-representational transformations.
+A complementary property concerns successive representational transformations.
 
 Suppose that
 \[
-    F_2=H\circ F_1,
+    F_2=T\circ F_1,
 \]
 so that the second representation can be
 constructed from the first through a further
@@ -165,7 +70,7 @@ transformation.
 \begin{proposition}
 Suppose that for every reconstruction procedure
 \(G\in\mathcal{A}_2\), the composite procedure
-\(G\circ H\) belongs to \(\mathcal{A}_1\).
+\(G\circ T\) belongs to \(\mathcal{A}_1\).
 Then
 \[
     \mathfrak{R}_{\rho}
@@ -181,57 +86,20 @@ For every \(G\in\mathcal{A}_2\),
 \[
     G(F_2(X))
     =
-    (G\circ H)(F_1(X)).
+    (G\circ T)(F_1(X)).
 \]
 
-By assumption, the composite reconstruction
-procedure is admissible under \(\mathcal{A}_1\).
-
-Its expected evaluation value therefore cannot
-exceed the supremum defining recoverability
-under \(F_1\).
+By assumption, the composite reconstruction procedure is admissible under \(\mathcal{A}_1\). Its expected evaluation value therefore cannot exceed the supremum defining recoverability under \(F_1\).
 
 Taking the supremum over \(\mathcal{A}_2\)
 establishes the inequality.
 \end{proof}
 
-The proposition concerns idealized operational
-recoverability under a specified compatibility
-condition between procedure classes.
-
-It does not require every particular algorithm
-to perform better on the less degraded
-representation.
-
-A restricted algorithm may benefit from the
-removal of distracting features, from a simpler
-optimization problem, or from a transformation
-that exposes a previously inaccessible regularity.
-
-This distinction helps explain why some empirical
-reconstruction measurements improve after
-boundary removal without implying that the
-removal operation creates additional information.
-
-The trimming experiments also change the
-reference sequence being reconstructed.
-
-They therefore do not constitute a direct
-comparison under a fixed relational target.
+The proposition concerns idealized operational recoverability under a specified compatibility condition between procedure classes. It does not require every particular algorithm to perform better on the less degraded representation. A restricted algorithm may benefit from the removal of distracting features, from a simpler optimization problem, or from a transformation that exposes a previously inaccessible regularity. This distinction helps explain why some empirical reconstruction measurements improve after boundary removal without implying that the removal operation creates additional information. The trimming experiments also change the reference sequence being reconstructed. They therefore do not constitute a direct comparison under a fixed relational target.
 
 \subsection{Non-identifiability and population regularity}
 
-A representational transformation may identify
-multiple distinct organized objects with the
-same surviving representation.
-
-For example, every permutation of a fixed
-collection of segment embeddings produces the
-same unordered collection.
-
-Without further assumptions, the original
-ordering cannot be uniquely identified from
-that collection.
+A representational transformation may identify multiple distinct organized objects with the same surviving representation. For example, every permutation of a fixed collection of segment embeddings produces the same unordered collection. Without further assumptions, the original ordering cannot be uniquely identified from that collection.
 
 Suppose that \(X_1\) and \(X_2\) satisfy
 \[
@@ -242,98 +110,18 @@ while
     \rho(X_1)\neq\rho(X_2).
 \]
 
-A deterministic reconstruction procedure
-receiving only \(F(X)\) must produce the same
-output for both objects.
-
-It cannot exactly recover both distinct
-relational targets.
-
-The empirical success of reconstruction
-therefore depends upon regularities of the
-population from which the reference objects
-are drawn.
-
-The learned positional decoder exploits
-recurring associations between representational
-features and sequential location.
-
-Semantic path optimization exploits recurring
-associations between semantic proximity and
-original adjacency.
-
-These associations restrict the plausibility
-of alternative arrangements without making
-the transformation injective.
-
-The reconstruction problem is thus an
-inference problem under population regularity,
-rather than an algebraic inversion of the
-unordered representation.
-
-\subsection{The insufficiency of thematic fidelity}
-
-The global classification experiments establish
-that recording-level representations retain
-substantial thematic organization.
-
-However, thematic fidelity does not establish
-relational fidelity.
-
-A representation may preserve the general
-subject of a recording while losing the
-distinctions between its premises, intermediate
-developments, examples, objections, and
-concluding implications.
-
-The recording centroid illustrates this
-distinction particularly clearly.
-
-Its construction aggregates the segment
-representations through a commutative operation.
-Permuting the segments together with their
-associated weights leaves the resulting
-centroid unchanged.
-
-Consequently, a centroid may preserve useful
-evidence concerning thematic identity while
-remaining invariant under transformations
-that destroy the original sequential arrangement.
-
-The unordered segment collection retains
-additional information relative to the centroid,
-including the distribution of constituent
-representations and their pairwise geometry.
-
-This additional structure supports partial
-reconstruction of relations that the centroid
-does not explicitly encode.
-
-The distinction suggests a hierarchy of
-representational capabilities rather than
-a single hierarchy of semantic fidelity.
+A deterministic reconstruction procedure receiving only \(F(X)\) must produce the same output for both objects. It cannot exactly recover both distinct relational targets. The empirical success of reconstruction therefore depends upon regularities of the population from which the reference objects are drawn. The learned positional decoder exploits recurring associations between representational features and sequential location. Semantic path optimization exploits recurring associations between semantic proximity and original adjacency. These associations restrict the plausibility of alternative arrangements without making the transformation injective. The reconstruction problem is thus an inference problem under population regularity, rather than an algebraic inversion of the unordered representation.
 
 \subsection{Relationally preservative compression}
 
-Compression is frequently evaluated through
-the reduction of representational size together
-with the preservation of selected content
-properties.
-
-The present results suggest that organizational
-relations should be included explicitly among
-those properties.
-
-Let \(L(F(X))\) denote the description length
-of a transformed representation under a
-declared encoding convention.
+Compression is frequently evaluated through the reduction of representational size together with the preservation of selected content properties. The present results suggest that organizational relations should be included explicitly among those properties. Let \(\operatorname{DL}(F(X))\) denote the description length of a transformed representation under a declared encoding convention.
 
 A relational compression problem can be
 formulated as
 \[
     \min_F
     \mathbb{E}_{X\sim\mathcal{D}}
-    [L(F(X))]
+    [\operatorname{DL}(F(X))]
 \]
 subject to constraints of the form
 \[
@@ -343,179 +131,22 @@ subject to constraints of the form
     \qquad j=1,\ldots,m.
 \]
 
-The thresholds \(\theta_j\) specify the
-required levels of operational recovery
-for the selected relational properties.
-
-Such a formulation differs from requiring
-only the preservation of a single aggregate
-similarity score.
-
-A representation satisfying a thematic
-similarity constraint may fail an adjacency
-constraint or an ordinal constraint.
-
-Conversely, a representation that preserves
-local transitions may fail to preserve the
-global orientation of the discourse.
-
-The relevant compression requirements
-depend upon the intended use of the
-surviving representation.
-
-The present investigation does not measure
-description-length tradeoffs directly.
-
-The formulation is a theoretical extension
-motivated by the observed differentiation
-of relational recovery.
+The thresholds \(\theta_j\) specify the required levels of operational recovery for the selected relational properties. Such a formulation differs from requiring only the preservation of a single aggregate similarity score. A representation satisfying a thematic similarity constraint may fail an adjacency constraint or an ordinal constraint. Conversely, a representation that preserves local transitions may fail to preserve the global orientation of the discourse. The relevant compression requirements depend upon the intended use of the surviving representation. This study does not measure description-length tradeoffs directly. The formulation is a theoretical extension motivated by the observed differentiation of relational recovery.
 
 \subsection{Scalar inadequacy and relational profiles}
 
-The empirical Pareto frontiers demonstrate
-that different reconstruction configurations
-can exhibit incompatible advantages.
+The empirical Pareto frontiers demonstrate that different reconstruction configurations can exhibit incompatible advantages. A configuration may improve directed adjacency recovery while slightly reducing ordinal accuracy. Another may improve ordinal accuracy while recovering fewer undirected neighbourhood relations. A scalar evaluation can combine these measurements through a declared weighting scheme, but the weighting scheme introduces a preference over relational properties. It does not eliminate their differences. The resulting scalar is therefore meaningful only relative to the purposes encoded by its construction. The multidimensional recovery profile retains these distinctions until an application provides grounds for resolving the tradeoffs.
 
-A configuration may improve directed
-adjacency recovery while slightly reducing
-ordinal accuracy.
+This observation does not establish that scalar evaluation is impossible. It establishes that a scalar evaluation cannot be assumed to preserve every distinction relevant to reconstruction without an explicit account of its aggregation rule. The controlled boundary-removal experiments provide a particularly useful empirical instance of relational differentiation. Directional alignment and ordinal decoding attenuate substantially as the original opening and closing material is removed. Chance-adjusted local adjacency recovery exhibits a considerably more stable profile under the investigated reconstruction conditions. This suggests that the operational evidence supporting global orientation is distributed differently from the evidence supporting local neighbourhood recovery.
 
-Another may improve ordinal accuracy
-while recovering fewer undirected
-neighbourhood relations.
-
-A scalar evaluation can combine these
-measurements through a declared weighting
-scheme, but the weighting scheme introduces
-a preference over relational properties.
-
-It does not eliminate their differences.
-
-The resulting scalar is therefore meaningful
-only relative to the purposes encoded by
-its construction.
-
-The multidimensional recovery profile retains
-these distinctions until an application
-provides grounds for resolving the tradeoffs.
-
-This observation does not establish that
-scalar evaluation is impossible.
-
-It establishes that a scalar evaluation
-cannot be assumed to preserve every
-distinction relevant to reconstruction
-without an explicit account of its
-aggregation rule.
-
-\subsection{Boundary-sensitive and boundary-resilient organization}
-
-The controlled boundary-removal experiments
-provide a particularly useful empirical
-instance of relational differentiation.
-
-Directional alignment and ordinal decoding
-attenuate substantially as the original
-opening and closing material is removed.
-
-Chance-adjusted local adjacency recovery
-exhibits a considerably more stable
-profile under the investigated reconstruction
-conditions.
-
-This suggests that the operational evidence
-supporting global orientation is distributed
-differently from the evidence supporting
-local neighbourhood recovery.
-
-The distinction should not be interpreted
-as a demonstrated decomposition of discourse
-into independent organizational modules.
-
-The experiments do not identify separate
-causal mechanisms responsible for each
-measurement.
-
-They nevertheless demonstrate that the
-corresponding relational properties respond
-differently to the same family of
-representational interventions.
-
-This differential response is precisely
-what a single aggregate measure of
-preservation would obscure.
+The distinction should not be interpreted as a demonstrated decomposition of discourse into independent organizational modules. The experiments do not identify separate causal mechanisms responsible for each measurement. They nevertheless demonstrate that the corresponding relational properties respond differently to the same family of representational interventions. This differential response is precisely what a single aggregate measure of preservation would obscure.
 
 \subsection{Implications for retrieval and recomposition}
 
-Many computational systems divide extended
-documents into independently retrievable
-passages.
+Many computational systems divide extended documents into independently retrievable passages. Such systems frequently prioritize thematic relevance between a query and an individual passage. The resulting retrieval operation may identify relevant constituents without preserving their original organizational relations. When the intended task requires extended explanation, argumentative continuity, or procedural reconstruction, thematic retrieval alone may therefore be insufficient. The present results suggest that retrieval and recomposition should be distinguished as separate computational problems. Retrieval identifies a population of potentially relevant constituents. Recomposition determines an arrangement through which those constituents can participate in a coherent extended object. The hybrid reconstruction experiment illustrates how different organizational criteria may contribute to the second problem.
 
-Such systems frequently prioritize thematic
-relevance between a query and an individual
-passage.
-
-The resulting retrieval operation may
-identify relevant constituents without
-preserving their original organizational
-relations.
-
-When the intended task requires extended
-explanation, argumentative continuity,
-or procedural reconstruction, thematic
-retrieval alone may therefore be insufficient.
-
-The present results suggest that retrieval
-and recomposition should be distinguished
-as separate computational problems.
-
-Retrieval identifies a population of
-potentially relevant constituents.
-
-Recomposition determines an arrangement
-through which those constituents can
-participate in a coherent extended object.
-
-The hybrid reconstruction experiment
-illustrates how different organizational
-criteria may contribute to the second
-problem.
-
-It does not establish that the investigated
-methods are optimal for retrieval-augmented
-generation or other deployed systems.
-
-Those applications would introduce additional
-requirements, including incomplete constituent
-populations, heterogeneous source documents,
-and task-specific criteria of adequacy.
+It does not establish that the investigated methods are optimal for retrieval-augmented generation or other deployed systems. Those applications would introduce additional requirements, including incomplete constituent populations, heterogeneous source documents, and task-specific criteria of adequacy.
 
 \subsection{Latent order as an operational concept}
 
-The expression latent order is used here
-to designate relational regularities that
-remain accessible after their explicit
-organizational encoding has been removed.
-
-It does not designate a uniquely determined
-hidden sequence.
-
-Nor does it imply that every original
-relation is recoverable from the surviving
-representation.
-
-The empirical results demonstrate several
-forms of partial recovery, each conditional
-upon a particular representation, evaluation
-functional, reconstruction procedure, and
-validation population.
-
-Latent order is consequently best understood
-as an operationally differentiated property
-rather than as a single quantity.
-
-The central theoretical implication is that
-representational loss must be evaluated
-relative to the relations at issue and
-the admissible procedures through which
-those relations might be recovered.
+The expression latent order is used here to designate relational regularities that remain accessible after their explicit organizational encoding has been removed. It does not designate a uniquely determined hidden sequence. Nor does it imply that every original relation is recoverable from the surviving representation. The empirical results demonstrate several forms of partial recovery, each conditional upon a particular representation, evaluation functional, reconstruction procedure, and validation population. Latent order is consequently best understood as an operationally differentiated property rather than as a single quantity. The central theoretical implication is that representational loss must be evaluated relative to the relations at issue and the admissible procedures through which those relations might be recovered.

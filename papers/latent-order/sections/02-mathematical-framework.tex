@@ -28,10 +28,7 @@ are of particular interest:
     \{\{v_i,v_{i+1}\}:1\leq i<n\}.
 \end{align}
 
-The first is the strict precedence relation,
-the second is the directed adjacency
-relation, and the third is the undirected
-adjacency relation.
+The first is the strict precedence relation, the second is the directed adjacency relation, and the third is the undirected adjacency relation.
 
 Their cardinalities are
 \[
@@ -40,26 +37,7 @@ Their cardinalities are
     |E_X^+|=|E_X|=n-1.
 \]
 
-These relations are not independent as
-mathematical objects. The directed
-adjacency relation determines the entire
-sequence through traversal of its directed
-path, and its transitive closure recovers
-the precedence relation. The undirected
-adjacency relation determines the sequence
-up to reversal.
-
-Nevertheless, the approximate recovery
-of these relations need not be equivalent.
-A reconstruction may correctly recover
-a large proportion of precedence
-relations while recovering relatively
-few original adjacencies.
-
-The distinction between exact relational
-determination and approximate relational
-recoverability is fundamental to the
-subsequent analysis.
+These relations are not independent as mathematical objects. The directed adjacency relation determines the entire sequence through traversal of its directed path, and its transitive closure recovers the precedence relation. The undirected adjacency relation determines the sequence up to reversal. Nevertheless, the approximate recovery of these relations need not be equivalent. A reconstruction may correctly recover a large proportion of precedence relations while recovering relatively few original adjacencies. The distinction between exact relational determination and approximate relational recoverability is fundamental to the subsequent analysis.
 
 \subsection{Representational transformations}
 
@@ -88,25 +66,7 @@ Consider the transformation
 where the double braces denote a
 multiset.
 
-This transformation eliminates the
-explicit ordering while retaining
-the represented constituents and
-their multiplicities.
-
-The use of a multiset rather than an
-ordinary set is important because
-distinct constituents may possess
-identical representations. Such
-collisions introduce additional
-ambiguity into the reconstruction
-problem.
-
-For the empirical evaluation,
-constituent identities are retained
-as opaque labels. Their original
-indices are withheld from the
-reconstruction procedure and used
-only to evaluate its output.
+This transformation eliminates the explicit ordering while retaining the represented constituents and their multiplicities. The use of a multiset rather than an ordinary set is important because distinct constituents may possess identical representations. Such collisions introduce additional ambiguity into the reconstruction problem. For the empirical evaluation, constituent identities are retained as opaque labels. Their original indices are withheld from the reconstruction procedure and used only to evaluate its output.
 
 The elimination of explicit ordering
 is distinct from aggregation. For
@@ -120,23 +80,11 @@ eliminates both the explicit sequence
 and the separate availability of
 its constituent representations.
 
-These transformations therefore
-produce different inverse problems.
-Reconstruction from an unordered
-collection concerns the arrangement
-of surviving constituents, whereas
-reconstruction from a centroid
-would additionally require the
-recovery of the constituents
-themselves.
-
-The present investigation addresses
-the former problem.
+These transformations therefore produce different inverse problems. Reconstruction from an unordered collection concerns the arrangement of surviving constituents, whereas reconstruction from a centroid would additionally require the recovery of the constituents themselves. This study addresses the former problem.
 
 \subsection{Reconstruction procedures}
 
-Let \(Z=C_{\mathrm{ord}}(\Phi(X))\)
-be the unordered representation.
+Let \(Z=C_{\mathrm{ord}}(\Phi(X))\) be the unordered representation.
 
 A reconstruction procedure \(D\)
 assigns an ordering to the
@@ -156,30 +104,11 @@ be expressed through a permutation
     (v_{\pi_1},\ldots,v_{\pi_n}).
 \]
 
-The distinction between information
-available in \(Z\) and information
-available through \(\theta\) must
-be maintained. A learned decoder
-may exploit regularities acquired
-from other sequences, rather than
-information that is uniquely
-determined by the representation
-of the sequence under examination.
-
-Consequently, recoverability is
-a property of a specified
-representational and reconstruction
-system. It is not treated here
-as an intrinsic scalar property
-of an embedding vector.
+The distinction between information available in \(Z\) and information available through \(\theta\) must be maintained. A learned decoder may exploit regularities acquired from other sequences, rather than information that is uniquely determined by the representation of the sequence under examination. Consequently, recoverability is a property of a specified representational and reconstruction system. It is not treated here as an intrinsic scalar property of an embedding vector.
 
 \subsection{Relational evaluation functionals}
 
-Let \(R_X\) be a nonempty relation
-determined by the reference
-sequence, and let \(R_{\widehat X}\)
-be the corresponding relation
-determined by a reconstruction.
+Let \(R_X\) be a nonempty relation determined by the reference sequence, and let \(R_{\widehat X}\) be the corresponding relation determined by a reconstruction.
 
 Define the relational recovery
 functional
@@ -193,15 +122,7 @@ functional
     }.
 \]
 
-For the relations considered here,
-the reference and reconstructed
-relations have equal cardinalities.
-The functional therefore measures
-both the proportion of reference
-relations recovered and the
-proportion of reconstructed
-relations that agree with the
-reference.
+For the relations considered here, the reference and reconstructed relations have equal cardinalities. The functional therefore measures both the proportion of reference relations recovered and the proportion of reconstructed relations that agree with the reference.
 
 The ordinal recovery functional is
 \[
@@ -214,7 +135,7 @@ The ordinal recovery functional is
 
 Directed adjacency recovery is
 \[
-    A_+(\pi)
+    A_D(\pi)
     =
     \frac{1}{n-1}
     \sum_{i=1}^{n-1}
@@ -223,7 +144,7 @@ Directed adjacency recovery is
 
 Undirected adjacency recovery is
 \[
-    A_E(\pi)
+    A_U(\pi)
     =
     \frac{1}{n-1}
     \sum_{i=1}^{n-1}
@@ -231,10 +152,7 @@ Undirected adjacency recovery is
     [|\pi_{i+1}-\pi_i|=1].
 \]
 
-Each functional takes values in
-the interval \([0,1]\), with unity
-indicating exact recovery of the
-corresponding relation.
+Each functional takes values in the interval \([0,1]\), with unity indicating exact recovery of the corresponding relation.
 
 For a permutation without ties,
 Kendall's rank correlation
@@ -244,19 +162,11 @@ satisfies
     \tau(\pi)=2A_P(\pi)-1.
 \]
 
-The ordinal recovery functional
-is thus equivalent to a linear
-rescaling of Kendall's rank
-correlation.
+The ordinal recovery functional is thus equivalent to a linear rescaling of Kendall's rank correlation.
 
 \subsection{Random reconstruction baselines}
 
-Raw relational recovery fractions
-are not directly comparable across
-all relation types and sequence
-lengths. Different relations possess
-different probabilities of accidental
-recovery.
+Raw relational recovery fractions are not directly comparable across all relation types and sequence lengths. Different relations possess different probabilities of accidental recovery.
 
 \begin{proposition}
 Let \(\pi\) be uniformly distributed
@@ -265,11 +175,11 @@ over \(\Perm_n\). Then
     \E[A_P(\pi)]=\frac12,
 \]
 \[
-    \E[A_+(\pi)]=\frac1n,
+    \E[A_D(\pi)]=\frac1n,
 \]
 and
 \[
-    \E[A_E(\pi)]=\frac2n.
+    \E[A_U(\pi)]=\frac2n.
 \]
 \end{proposition}
 
@@ -280,24 +190,7 @@ place the first before the second.
 Linearity of expectation therefore
 gives the ordinal result.
 
-For a specified directed adjacency
-\((v_i,v_{i+1})\), treat the two
-constituents as a single ordered
-block. There are \((n-1)!\)
-permutations containing this block
-in the specified orientation,
-out of \(n!\) possible permutations.
-The probability of recovering the
-directed adjacency is consequently
-\(1/n\).
-
-For an undirected adjacency,
-either internal orientation of
-the block is admissible. There
-are therefore \(2(n-1)!\)
-permutations containing the
-adjacency, giving probability
-\(2/n\).
+For a specified directed adjacency \((v_i,v_{i+1})\), treat the two constituents as a single ordered block. There are \((n-1)!\) permutations containing this block in the specified orientation, out of \(n!\) possible permutations. The probability of recovering the directed adjacency is consequently \(1/n\). For an undirected adjacency, either internal orientation of the block is admissible. There are therefore \(2(n-1)!\) permutations containing the adjacency, giving probability \(2/n\).
 
 Summing the corresponding
 indicator variables and dividing
@@ -306,9 +199,7 @@ reference relation yields the
 stated expectations.
 \end{proof}
 
-These expectations require no
-assumption that the individual
-recovery events are independent.
+These expectations require no assumption that the individual recovery events are independent.
 
 The probability of exact sequence
 reconstruction under uniform
@@ -317,11 +208,7 @@ randomization is
     \Pr(\widehat X=X)=\frac1{n!}.
 \]
 
-The corresponding probability
-of exact undirected path recovery
-is \(2/n!\), since both the
-reference sequence and its reversal
-recover every undirected adjacency.
+The corresponding probability of exact undirected path recovery is \(2/n!\), since both the reference sequence and its reversal recover every undirected adjacency.
 
 \subsection{Chance-normalized recoverability}
 
@@ -342,45 +229,22 @@ Define
 provided \(b_R<1\).
 \end{definition}
 
-The normalization assigns zero
-to the expected performance of
-the null model and unity to
-perfect relational recovery.
-Negative values indicate
-performance below the expected
-null baseline.
+The normalization assigns zero to the expected performance of the null model and unity to perfect relational recovery. Negative values indicate performance below the expected null baseline.
 
 For the three relations considered
 here,
 \begin{align}
-    \Rec_P
+    R_P
     &=2A_P-1,\\
-    \Rec_+
+    R_D
     &=
-    \frac{A_+-1/n}{1-1/n},\\
-    \Rec_E
+    \frac{A_D-1/n}{1-1/n},\\
+    R_U
     &=
-    \frac{A_E-2/n}{1-2/n}.
+    \frac{A_U-2/n}{1-2/n}.
 \end{align}
 
-The undirected normalization
-requires \(n>2\), since every
-arrangement of two constituents
-recovers their sole undirected
-adjacency.
-
-These coefficients are operational
-measures of recovery above chance.
-They are not estimates of mutual
-information, entropy reduction,
-or the fraction of all information
-retained by a representation.
-
-In particular, a coefficient of
-one half does not imply that
-half of the information required
-to specify the original sequence
-has been preserved.
+The undirected normalization requires \(n>2\), since every arrangement of two constituents recovers their sole undirected adjacency. These coefficients are operational measures of recovery above chance. They are not estimates of mutual information, entropy reduction, or the fraction of all information retained by a representation. In particular, a coefficient of one half does not imply that half of the information required to specify the original sequence has been preserved.
 
 For a heterogeneous corpus,
 normalization is performed
@@ -394,20 +258,12 @@ before aggregation:
     \Rec_R(X_k,\widehat X_k).
 \]
 
-This procedure accounts for the
-sequence-specific random baseline
-and assigns equal weight to each
-recording.
+This procedure accounts for the sequence-specific random baseline and assigns equal weight to each recording.
 
 \subsection{Ordinal accuracy does not imply
 adjacency recovery}
 
-The precedence relation contains
-quadratically many ordered pairs,
-whereas adjacency contains only
-linearly many edges. Consequently,
-high ordinal accuracy may coexist
-with poor adjacency recovery.
+The precedence relation contains quadratically many ordered pairs, whereas adjacency contains only linearly many edges. Consequently, high ordinal accuracy may coexist with poor adjacency recovery.
 
 \begin{proposition}
 There exists a family of
@@ -425,11 +281,7 @@ the permutation
     \pi=(2,1,4,3,\ldots,n,n-1).
 \]
 
-Each adjacent pair in the reference
-sequence is exchanged within its
-respective two-element block.
-There are exactly \(n/2\)
-inversions.
+Each adjacent pair in the reference sequence is exchanged within its respective two-element block. There are exactly \(n/2\) inversions.
 
 It follows that
 \[
@@ -440,37 +292,17 @@ It follows that
     1-\frac{1}{n-1}.
 \]
 
-Thus \(A_P(\pi)\to 1\) as
-\(n\to\infty\).
-
-Within each exchanged block,
-the directed transition has
-difference \(-1\). Between
-successive blocks, the transition
-has difference \(3\).
+Thus \(A_P(\pi)\to 1\) as \(n\to\infty\). Within each exchanged block, the directed transition has difference \(-1\). Between successive blocks, the transition has difference \(3\).
 
 No transition has difference
 \(1\), so
 \[
-    A_+(\pi)=0
+    A_D(\pi)=0
 \]
 for every member of the family.
 \end{proof}
 
-This construction demonstrates
-that approximate precedence
-recovery cannot provide a
-general guarantee of directed
-adjacency recovery.
-
-The result is particularly
-relevant when evaluating
-representations intended to
-support subsequent operations
-that depend upon the original
-transitions rather than merely
-the relative ordering of
-distant constituents.
+This construction demonstrates that approximate precedence recovery cannot provide a general guarantee of directed adjacency recovery. The result is particularly relevant when evaluating representations intended to support subsequent operations that depend upon the original transitions rather than merely the relative ordering of distant constituents.
 
 \subsection{Reversal invariance of symmetric
 path objectives}
@@ -484,7 +316,7 @@ the representational space:
 
 Define the path objective
 \[
-    L(\pi)
+    C_S(\pi)
     =
     \frac{1}{n-1}
     \sum_{i=1}^{n-1}
@@ -493,10 +325,10 @@ Define the path objective
 where \(x_i=\phi(v_i)\).
 
 Let the reversal operator
-\(\rho\) act on permutations
+\(\operatorname{rev}\) act on permutations
 according to
 \[
-    \rho(\pi)_i=\pi_{n+1-i}.
+    \operatorname{rev}(\pi)_i=\pi_{n+1-i}.
 \]
 
 \begin{proposition}[Reversal invariance]
@@ -504,7 +336,7 @@ For every permutation \(\pi\)
 and every symmetric dissimilarity
 function \(d\),
 \[
-    L(\rho(\pi))=L(\pi).
+    C_S(\operatorname{rev}(\pi))=C_S(\pi).
 \]
 \end{proposition}
 
@@ -525,12 +357,12 @@ therefore unchanged.
 \begin{proposition}
 For any permutation \(\pi\),
 \begin{align}
-    A_P(\rho(\pi))
+    A_P(\operatorname{rev}(\pi))
     &=1-A_P(\pi),\\
-    A_E(\rho(\pi))
-    &=A_E(\pi),\\
-    A_+(\pi)+A_+(\rho(\pi))
-    &=A_E(\pi).
+    A_U(\operatorname{rev}(\pi))
+    &=A_U(\pi),\\
+    A_D(\pi)+A_D(\operatorname{rev}(\pi))
+    &=A_U(\pi).
 \end{align}
 \end{proposition}
 
@@ -540,9 +372,7 @@ order of every distinct pair
 of constituents, proving the
 first identity.
 
-It preserves the collection
-of undirected neighbouring
-pairs, proving the second.
+It preserves the collection of undirected neighbouring pairs, proving the second.
 
 Every recovered undirected
 adjacency is traversed either
@@ -555,34 +385,7 @@ sum to the undirected
 adjacency recovery fraction.
 \end{proof}
 
-The symmetry of the path
-objective implies that the
-objective alone cannot
-distinguish the orientation
-of a recovered path.
-
-A reconstruction algorithm
-may nevertheless select one
-orientation through an
-additional rule, an asymmetric
-feature, or an incidental
-tie-breaking convention.
-Such orientation is not
-identified by the symmetric
-objective itself.
-
-Under reversal-symmetric
-selection of path orientations,
-expected ordinal accuracy
-is one half and expected
-directed adjacency recovery
-is one half of undirected
-adjacency recovery.
-
-This establishes a structural
-reason for separating
-neighbourhood reconstruction
-from directional inference.
+The symmetry of the path objective implies that the objective alone cannot distinguish the orientation of a recovered path. A reconstruction algorithm may nevertheless select one orientation through an additional rule, an asymmetric feature, or an incidental tie-breaking convention. Such orientation is not identified by the symmetric objective itself. Under reversal-symmetric selection of path orientations, expected ordinal accuracy is one half and expected directed adjacency recovery is one half of undirected adjacency recovery. This establishes a structural reason for separating neighbourhood reconstruction from directional inference.
 
 \subsection{Sequential coherence}
 
@@ -652,19 +455,7 @@ is
     S_1-S_{\mathrm{null}}.
 \]
 
-This quantity measures the
-extent to which actual
-neighbouring passages are
-more similar than randomly
-selected distinct passages
-from the same recording.
-
-It controls for the average
-within-recording similarity
-but does not independently
-control for all lexical,
-rhetorical, or compositional
-sources of local continuity.
+This quantity measures the extent to which actual neighbouring passages are more similar than randomly selected distinct passages from the same recording. It controls for the average within-recording similarity but does not independently control for all lexical, rhetorical, or compositional sources of local continuity.
 
 \subsection{Lag-dependent semantic organization}
 
@@ -725,38 +516,11 @@ subtracting the weighted
 baseline yields zero.
 \end{proof}
 
-Positive excess at short
-separations must therefore
-be balanced by negative
-excess at other separations,
-unless all excesses vanish.
-
-Negative long-distance excess
-cannot consequently be treated
-as independent evidence of
-semantic repulsion. Its
-interpretation must account
-for the algebraic constraint
-introduced by the common
-within-recording baseline.
+Positive excess at short separations must therefore be balanced by negative excess at other separations, unless all excesses vanish. Negative long-distance excess cannot consequently be treated as independent evidence of semantic repulsion. Its interpretation must account for the algebraic constraint introduced by the common within-recording baseline.
 
 \subsection{Directional organization}
 
-A symmetric similarity measure
-characterizes proximity without
-providing an intrinsic
-orientation.
-
-Directional organization may
-instead be investigated through
-the displacement between
-representational summaries of
-earlier and later passages.
-
-Let \(B_{\mathrm{early}}\)
-and \(B_{\mathrm{late}}\)
-be disjoint boundary windows
-of equal cardinality.
+A symmetric similarity measure characterizes proximity without providing an intrinsic orientation. Directional organization may instead be investigated through the displacement between representational summaries of earlier and later passages. Let \(B_{\mathrm{early}}\) and \(B_{\mathrm{late}}\) be disjoint boundary windows of equal cardinality.
 
 Define their normalized
 centroids as
@@ -809,35 +573,11 @@ recording is then
     \langle\delta_X,g_{\mathcal{T}}\rangle.
 \]
 
-Reversing the reference
-sequence exchanges its
-boundary windows and
-negates its displacement.
-
-This supplies the basis
-for reversal-based null
-experiments in which
-recording orientations
-are randomized and the
-shared direction is
-re-estimated.
-
-Positive held-out alignment
-indicates a recurring
-directional component in
-the selected representational
-space. It does not establish
-physical irreversibility,
-logical implication, or
-causal dependence between
-the represented passages.
+Reversing the reference sequence exchanges its boundary windows and negates its displacement. This supplies the basis for reversal-based null experiments in which recording orientations are randomized and the shared direction is re-estimated. Positive held-out alignment indicates a recurring directional component in the selected representational space. It does not establish physical irreversibility, logical implication, or causal dependence between the represented passages.
 
 \subsection{Positional decoding}
 
-A positional decoder assigns
-a scalar estimate of
-sequential location to
-each constituent.
+A positional decoder assigns a scalar estimate of sequential location to each constituent.
 
 For a sequence of length
 \(n\), the normalized
@@ -867,41 +607,11 @@ and
     \frac1n\sum_{j=1}^{n}x_j.
 \]
 
-The latter removes the
-recording-specific centroid
-and is invariant to
-permutation of the
-constituents.
-
-The decoder is estimated
-through regularized least
-squares \citep{hoerl1970ridge} on training
-recordings, with weights
-chosen to give each
-recording equal total
-contribution to the
-training loss.
-
-Sorting the constituents
-by their predicted positions
-produces a candidate
-reconstruction.
-
-A positional decoder can
-exploit a shared discursive
-orientation without
-necessarily identifying
-the original local
-neighbourhoods.
+The latter removes the recording-specific centroid and is invariant to permutation of the constituents. The decoder is estimated through regularized least squares \citep{hoerl1970ridge} on training recordings, with weights chosen to give each recording equal total contribution to the training loss. Sorting the constituents by their predicted positions produces a candidate reconstruction. A positional decoder can exploit a shared discursive orientation without necessarily identifying the original local neighbourhoods.
 
 \subsection{Hybrid reconstruction}
 
-The preceding results
-motivate a reconstruction
-objective combining local
-semantic proximity with
-learned positional
-information.
+The preceding results motivate a reconstruction objective combining local semantic proximity with learned positional information.
 
 For unit-normalized
 embeddings, let
@@ -912,7 +622,7 @@ embeddings, let
 Define the positional
 disagreement functional
 \[
-    H(\pi)
+    C_P(\pi)
     =
     \frac1n
     \sum_{i=1}^{n}
@@ -925,39 +635,13 @@ disagreement functional
 
 The hybrid objective is
 \[
-    J_\lambda(\pi)
+    C_\lambda(\pi)
     =
-    L(\pi)+\lambda H(\pi),
+    C_S(\pi)+\lambda C_P(\pi),
     \qquad \lambda\geq 0.
 \]
 
-The parameter \(\lambda\)
-determines the relative
-importance of the two
-terms in the optimization
-objective.
-
-The case \(\lambda=0\)
-reduces to symmetric
-semantic path optimization.
-For positive values of
-\(\lambda\), the positional
-term may break the
-reversal symmetry.
-
-Neither term directly
-measures the recovery
-of the original reference
-relations. Both are
-surrogate objectives
-constructed from information
-available to the decoder.
-
-The adequacy of their
-combination must therefore
-be evaluated against
-withheld reference
-sequences.
+The parameter \(\lambda\) determines the relative importance of the two terms in the optimization objective. The case \(\lambda=0\) reduces to symmetric semantic path optimization. For positive values of \(\lambda\), the positional term may break the reversal symmetry. Neither term directly measures the recovery of the original reference relations. Both are surrogate objectives constructed from information available to the decoder. The adequacy of their combination must therefore be evaluated against withheld reference sequences.
 
 \subsection{Multiobjective evaluation}
 
@@ -966,9 +650,9 @@ The recoverability profile
 of a reconstruction is
 the vector
 \[
-    \boldsymbol{\Rec}
+    \mathcal R
     =
-    (\Rec_P,\Rec_+,\Rec_E).
+    (R_P,R_D,R_U).
 \]
 \end{definition}
 
@@ -982,99 +666,10 @@ define weak dominance by
     \quad\text{for every }j.
 \]
 
-Strict Pareto dominance
-holds when weak dominance
-is accompanied by a
-strict inequality in at
-least one coordinate.
-
-A configuration is
-Pareto optimal within
-a specified collection
-if no other configuration
-strictly dominates it.
-
-The empirical frontier
-depends upon the chosen
-evaluation coordinates
-and the collection of
-tested reconstruction
-configurations.
-
-A frontier computed
-from observed aggregate
-performance does not
-establish that its
-members are globally
-optimal among all
-possible reconstruction
-procedures.
-
-Moreover, an observed
-dominance relation does
-not by itself establish
-statistical superiority.
-Sampling uncertainty and
-model-selection procedures
-must be considered
-separately.
+Strict Pareto dominance holds when weak dominance is accompanied by a strict inequality in at least one coordinate. A configuration is Pareto optimal within a specified collection if no other configuration strictly dominates it. The empirical frontier depends upon the chosen evaluation coordinates and the collection of tested reconstruction configurations. A frontier computed from observed aggregate performance does not establish that its members are globally optimal among all possible reconstruction procedures. Moreover, an observed dominance relation does not by itself establish statistical superiority. Sampling uncertainty and model-selection procedures must be considered separately.
 
 \subsection{Recoverability and preservation}
 
-The formalism distinguishes
-three claims that must
-not be conflated.
+The formalism distinguishes three claims that must not be conflated. A relation is explicitly preserved when it remains available in the transformed representation through a specified representation of that relation. A relation is operationally recoverable when a declared reconstruction procedure can reproduce it above an appropriate baseline. A relation is functionally preserved when the transformation retains the consequences of that relation for a specified class of subsequent operations. The second claim does not entail either the first or the third. A reconstruction may recover a substantial proportion of reference relations while failing to recover a small number of relations that are indispensable to a particular downstream operation.
 
-A relation is explicitly
-preserved when it remains
-available in the transformed
-representation through
-a specified representation
-of that relation.
-
-A relation is operationally
-recoverable when a declared
-reconstruction procedure
-can reproduce it above
-an appropriate baseline.
-
-A relation is functionally
-preserved when the
-transformation retains
-the consequences of that
-relation for a specified
-class of subsequent
-operations.
-
-The second claim does
-not entail either the
-first or the third.
-
-A reconstruction may
-recover a substantial
-proportion of reference
-relations while failing
-to recover a small
-number of relations
-that are indispensable
-to a particular
-downstream operation.
-
-Conversely, an operation
-may remain effective
-despite the destruction
-of relations irrelevant
-to its requirements.
-
-The present experiments
-measure operational
-recoverability. They
-provide a basis for
-investigating functional
-preservation but do
-not directly establish
-it.
-
-This restriction is
-essential to interpreting
-the empirical results.
+Conversely, an operation may remain effective despite the destruction of relations irrelevant to its requirements. The present experiments measure operational recoverability. They provide a basis for investigating functional preservation but do not directly establish it. This restriction is essential to interpreting the empirical results.

@@ -7,34 +7,34 @@
 
 \bibitem[Benjamini and Hochberg(1995)]{benjamini1995controlling}
 Yoav Benjamini and Yosef Hochberg.
-\newblock Controlling the false discovery rate: A practical and powerful
-  approach to multiple testing.
+\newblock {Controlling the False Discovery Rate: A Practical and Powerful
+  Approach to Multiple Testing}.
 \newblock \emph{Journal of the Royal Statistical Society: Series B},
   57\penalty0 (1):\penalty0 289--300, 1995.
 
 \bibitem[Efron and Tibshirani(1993)]{efron1993introduction}
 Bradley Efron and Robert~J. Tibshirani.
-\newblock \emph{An Introduction to the Bootstrap}.
+\newblock \emph{{An Introduction to the Bootstrap}}.
 \newblock Chapman and Hall, 1993.
 
 \bibitem[Hoerl and Kennard(1970)]{hoerl1970ridge}
 Arthur~E. Hoerl and Robert~W. Kennard.
-\newblock Ridge regression: Biased estimation for nonorthogonal problems.
+\newblock {Ridge Regression: Biased Estimation for Nonorthogonal Problems}.
 \newblock \emph{Technometrics}, 12\penalty0 (1):\penalty0 55--67, 1970.
 
 \bibitem[Hubert and Arabie(1985)]{hubert1985comparing}
 Lawrence Hubert and Phipps Arabie.
-\newblock Comparing partitions.
+\newblock {Comparing Partitions}.
 \newblock \emph{Journal of Classification}, 2:\penalty0 193--218, 1985.
 
 \bibitem[Kendall(1938)]{kendall1938measure}
 Maurice~G. Kendall.
-\newblock A new measure of rank correlation.
+\newblock {A New Measure of Rank Correlation}.
 \newblock \emph{Biometrika}, 30\penalty0 (1/2):\penalty0 81--93, 1938.
 
 \bibitem[Lee and Seung(1999)]{lee1999learning}
 Daniel~D. Lee and H.~Sebastian Seung.
-\newblock Learning the parts of objects by non-negative matrix factorization.
+\newblock {Learning the Parts of Objects by Non-negative Matrix Factorization}.
 \newblock \emph{Nature}, 401:\penalty0 788--791, 1999.
 \newblock \doi{10.1038/44565}.
 
@@ -47,26 +47,26 @@ Stuart~P. Lloyd.
 \bibitem[Nussbaum et~al.(2024)Nussbaum, Morris, Duderstadt, and
   Mulyar]{nussbaum2024nomic}
 Zach Nussbaum, John~X. Morris, Brandon Duderstadt, and Andriy Mulyar.
-\newblock Nomic embed: Training a reproducible long context text embedder,
-  2024.
+\newblock {Nomic Embed: Training a Reproducible Long Context Text Embedder}.
+\newblock arXiv preprint arXiv:2402.01613, 2024.
 
 \bibitem[Rousseeuw(1987)]{rousseeuw1987silhouettes}
 Peter~J. Rousseeuw.
-\newblock Silhouettes: A graphical aid to the interpretation and validation of
-  cluster analysis.
+\newblock {Silhouettes: A Graphical Aid to the Interpretation and Validation of
+  Cluster Analysis}.
 \newblock \emph{Journal of Computational and Applied Mathematics}, 20:\penalty0
   53--65, 1987.
 
 \bibitem[Salton and Buckley(1988)]{salton1988term}
 Gerard Salton and Christopher Buckley.
-\newblock Term-weighting approaches in automatic text retrieval.
+\newblock {Term-weighting Approaches in Automatic Text Retrieval}.
 \newblock \emph{Information Processing and Management}, 24\penalty0
   (5):\penalty0 513--523, 1988.
 
 \bibitem[Vinh et~al.(2010)Vinh, Epps, and Bailey]{vinh2010information}
 Nguyen~Xuan Vinh, Julien Epps, and James Bailey.
-\newblock Information theoretic measures for clusterings comparison: Variants,
-  properties, normalization and correction for chance.
+\newblock {Information Theoretic Measures for Clusterings Comparison: Variants,
+  Properties, Normalization and Correction for Chance}.
 \newblock \emph{Journal of Machine Learning Research}, 11:\penalty0 2837--2854,
   2010.
 
