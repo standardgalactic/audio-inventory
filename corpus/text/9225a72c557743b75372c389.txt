@@ -1,0 +1,1301 @@
+You know, you hear this statistic, like, literally everywhere.
+People say autism is 80% genetic, or sometimes you hear 85% or 90%.
+Yeah, it's one of those numbers that just gets passed around constantly.
+Right.
+It's in popular science articles, it gets cited in clinical settings,
+and, I mean, you definitely see it weaponized in online debates.
+Oh, absolutely.
+It carries an immense amount of cultural weight.
+It really does.
+It sounds like this beacon of absolute scientific certainty, you know?
+It gives you the impression that human behavior is as, like,
+solved and mapped out as the blueprint of a house.
+Well, and it's important to acknowledge right out of the gate
+that this number isn't just, you know, pulled out of thin air by somebody with an agenda.
+Yeah, it comes from real data.
+Right.
+It is grounded in massive, rigorous, decades-long studies.
+I mean, we are talking about extensive meta-analyses of twin studies
+that consistently place the heritability of autism spectrum conditions somewhere between 64% and 91%.
+Wow, that's a huge range, but still really high.
+Yeah, and there was this landmark registry study that looked at over 2 million children
+across five different countries, and that reported a median heritability estimate near 81%.
+So the arithmetic happening in those specific data sets is solid.
+But the arithmetic isn't what's on trial today.
+No, not at all.
+What that math actually means, and more importantly, the massive, like, almost invisible assumptions
+we make when we hear that math, that is exactly what we are diving into.
+Because today, we're going to show you how a rather brilliant mathematical study
+tears those everyday assumptions just, well, completely down to the studs.
+Yeah, we are looking at a highly provocative, deeply dense, 2026 paper by an independent
+researcher named Flyxion.
+So dense.
+It really is.
+It's titled, The Heritability of a Definition, Diagnostic Reification, Developmental Neoteny,
+and the Counterfactual Limits of Behavioral Genetics.
+A mouthful.
+To say the least.
+But what this paper does is something we rarely see.
+It doesn't argue about biology.
+It uses pure mathematics and statistical logic to examine the limits of what our current data
+can actually prove.
+Which is why this deep dive is so critical.
+Whether you're a psychology student, a statistician, someone navigating the diagnostic world yourself,
+or just someone curious about how society labels human behavior, this conversation is
+going to fundamentally rewire how you think about any trait that gets called genetic.
+I should probably establish a few ground rules before we get into the heavy lifting, though,
+because the paper itself is very careful to do this.
+Yeah, good idea.
+This analysis is completely impartial.
+It does not dispute the raw data of genetic studies.
+It absolutely does not deny the reality of profound neurological differences or the very
+real need for accommodation, support, and services.
+Right.
+It's not a denial of people's lived realities.
+Exactly.
+It is strictly an impartial examination of logical inferences.
+We aren't here to take sides on neurological, psychological, or, you know, political debates.
+Our goal is to look at the statistical mechanics and figure out where the blind spots are.
+I think the best place to start is with our own brains, because the paper argues that the
+moment the average person, and frankly, the average medical professional, too, hears a phrase
+like 80% genetic, our brains immediately make four distinct cognitive leaps.
+Yeah, we fill in the blanks in a way the math doesn't actually support.
+Right.
+And those leaps are pervasive because they feel so, I don't know, intuitively correct
+to us.
+The human brain loves a simple, linear narrative.
+It really does.
+So the first false leap we make is assuming that because a diagnosis is highly heritable,
+there must be a single biological thing, like a unitary, cohesive, causal entity that
+the diagnosis is pointing to.
+We assume there's a singular, quote unquote, autism gene or a specific localized brain structure
+that is just sitting there waiting to be found.
+Exactly.
+We treat the diagnosis as a biological noun.
+Right.
+And that leads to the second leap, which is the assumption that this thing is mostly written
+in advance, predetermined before birth, coded into the hard drive, ready to execute its
+program regardless of what happens.
+The destiny narrative.
+Right, the destiny narrative, which brings us to the third leap.
+People tend to think that if a trait is 80% inheritable in a population, that 80% of an
+individual's specific condition is owed to their inheritance.
+They view it as a pie chart of a person.
+Yes, a pie chart.
+Oh, I see this all the time.
+People think, well, my personality is 80% from my parents and the other 20% is because
+I played sports in high school.
+And that ties into the fourth and final false leap.
+The idea that the remaining 20% represents the absolute maximum that the environment could
+ever possibly alter.
+Wow.
+Yeah.
+People view that 20% as a hard cap on human potential or a hard limit on how much environmental
+accommodation could actually help.
+It makes the environment look like a minor supporting character in a play directed entirely
+by DNA.
+But the paper methodically tears every single one of these leaps apart.
+And to understand how it does that, we have to talk about what the word heritability actually
+means to a statistician.
+Because it is definitely not what it means to the general public.
+The disconnect there is massive.
+When geneticists talk about heritability, they are generally separating it into two categories.
+There is narrow sense heritability, which focuses strictly on additive genetic variance, meaning
+the cumulative effect of individual genes passed down.
+Okay.
+Narrow sense.
+Got it.
+Then there is broad sense heritability, which brings in dominance and epistasis, which is
+how different genes interact with each other.
+Wait, let me stop you there because epistasis is one of those words that makes people's eyes
+glaze over.
+What is the actual mechanism happening there?
+Think of it like a combination lock.
+A single number on the lock doesn't open the door.
+It only does something when combined with the specific other numbers in the sequence.
+Oh, I like that.
+Epistasis is when one gene's effect is entirely dependent on the presence of another completely
+different gene.
+Okay.
+That makes total sense.
+But whether we are talking about the additive stuff or the combination lock stuff, the core
+problem remains the same, right?
+Yes, exactly.
+The core issue is that regardless of the specific model, heritability is exclusively a measure
+of population variance.
+Population variance.
+Right.
+It is a retrospective description of how differences in a specific group of people living under specific
+environmental conditions at one specific slice of time distribute.
+It is absolutely not a measure of individual cause.
+Okay.
+Let's unpack this.
+This is where I want to bring in a baking analogy because it completely shifted how I view this.
+It's a classic way to explain variance.
+Let's hear it.
+So let's imagine you have a bakery and you have 100 identical cake recipes, the exact same
+measurements for flour, sugar, baking powder, all of it.
+That recipe is your genotype.
+So there is zero genetic variation.
+Every recipe is identical.
+Exactly.
+Right.
+But you hand those 100 identical recipes to 100 different bakers and they bake them in 100
+wildly different ovens.
+That's your environment.
+Okay.
+Different ovens.
+Right.
+One oven is state of the art, calibrated perfectly.
+Another oven is missing a door and barely hits 200 degrees.
+Another baker accidentally drops their pan on the floor.
+The resulting cakes are going to look completely different.
+Some will be perfect.
+Some will be flat.
+Some will be burned.
+Right.
+And if a statistician walks into that bakery and measures the variance in those final cakes,
+they will conclude the variance is 100% environmental.
+The heritability of the cake's fluffiness is zero because the recipe didn't vary at all.
+That's a great way to put it.
+Now, what's fascinating here is let's flip this scenario to illustrate the other side.
+Let's do it.
+Imagine you have 100 wildly different recipes.
+You have a recipe for sponge cake, pound cake, angel food cake, and I don't know, a literal loaf of sourdough bread.
+The genotypes are entirely diverse.
+But this time they are all baked in the exact same hyper-controlled identical commercial oven.
+Exactly.
+Under those uniform environmental conditions, any difference in the final baked goods is 100% due to the recipe.
+The variance in fluffiness or sweetness is 100% genetic.
+The heritability is 1.0.
+But, and this is the hammer that shatters that third cognitive leap,
+that does not mean a single slice of that pound cake is 100% recipe and 0% oven.
+No, of course not.
+You literally cannot bake a cake without an oven.
+A single cake requires 100% of the recipe and 100% of the environment to exist.
+Which perfectly encapsulates evolutionary biologist Richard Lewontin's famous distinction from the 1970s.
+He pointed out that the analysis of variance is completely different from the analysis of causes.
+Variance versus causes.
+Yes.
+You can mathematically map the variance of a population flawlessly without understanding the causal biological mechanism of a single individual in that population.
+So, measuring how traits vary across a group tells you nothing about how the trait is actually built inside a single person.
+Correct.
+Okay.
+And the Flyxion paper formalizes this disconnect in a concept it calls reclassification without change.
+It's proposition 3.1 in the text.
+Walk me through what that looks like in the real world.
+If I'm looking at a diagnostic manual, how does reclassification happen?
+Well, imagine the committee of psychiatrists who write the diagnostic and statistical manual, or the DSM.
+They sit in a room and decide to update the criteria for a condition.
+They widen the net, or they change how many symptoms you need to get the diagnosis.
+So, they just move the boundary lines.
+The moment they publish that new manual, they have entirely changed which variance in the general population is being decomposed by statisticians.
+The heritability estimate of that diagnosis will shift, perhaps dramatically.
+Wow.
+Okay.
+But think about what actually happened biologically.
+Not a single chromosome in the global population changed.
+The joint distribution of human genotypes, their environments, and their actual behaviors remained completely untouched.
+The only thing that changed was the human-made instruction manual for how to group people.
+Exactly.
+The biology remained static, but the math changed because the human category changed.
+That really challenges you to pause every time you read a pop science headline claiming that a trait is highly genetic.
+Whether we're talking about intelligence or introversion or even something like political affiliation, which I've definitely seen studies on.
+Oh, they are out there.
+It's not that DNA isn't involved.
+It's that the very act of drawing a circle around a specific group of behaviors heavily dictates the statistical outcome.
+Yeah.
+And if changing the manual changes the genetics without altering the biology, the paper asks a brilliant follow-up question.
+Which is?
+What happens if we invent a diagnosis entirely from scratch?
+This is hands down my favorite part of the source material.
+It is a devastating piece of mathematical satire.
+The author invents a completely fictional condition just to prove a point about the math.
+It's called Pervasive Particularity Syndrome, or PPS, and it is incredibly effective because it looks exactly like something you would see in a modern medical journal.
+It really does.
+The author stipulates five core characteristics for this fake syndrome.
+Let's list them because I'm pretty sure I know people who have all five.
+First is culinary selectivity, essentially extreme food fussiness.
+Check.
+Second is acoustic intolerance, a high sensitivity to specific noises.
+Third is procedural fastidiousness, which means needing things done in a very specific rigid order.
+Okay, yeah.
+Fourth is dissatisfaction with imprecise language.
+So basically correcting people's grammar at dinner parties?
+Essentially, yes.
+And the fifth is resistance to arbitrary interruption, getting highly agitated if a deep focus state is broken.
+Honestly, if you put those five traits on a WebMD page right now, millions of people would self-diagnose by tomorrow morning.
+Undoubtedly.
+But the crucial part of this thought experiment is how these traits are generated in the simulation, right?
+Yes.
+In the mathematical model running this simulation, these five traits are completely independent.
+The generating process ensures that no single variable, no single gene, and no single environmental factor influences two different traits.
+Wow.
+Okay.
+They share zero causal mechanisms.
+They are distinct, isolated human quirks.
+So there is absolutely no underlying disease connecting food fussiness to grammar obsession.
+None whatsoever.
+But then the paper applies what it calls Theorem 3.4.
+This theorem explores what happens when you combine independent traits into a single composite category.
+Okay.
+Combining them.
+It proves that the heritability of a composite category is mathematically bound by the extreme eigenvalues of its constituent parts.
+Okay.
+I am going to need you to unpack extreme eigenvalues.
+Let's translate that into something I can visualize because my math classes were a long time ago.
+Sure.
+Think of an eigenvalue in this context as a mathematical bounding box.
+It represents the absolute limits of a system.
+If you take a handful of different traits and you combine them into a single score, the heritability of that new invented score is guaranteed by the laws of linear algebra to fall somewhere between the heritability of the least heritable trait in your bucket and the most heritable trait in your bucket.
+Okay.
+So if the least heritable trait is, say, 40% genetic and the most heritable is 80%, the new fake syndrome has to land somewhere in that window.
+It's a mathematical certainty.
+You cannot escape those bounds.
+So the paper creates a diagnostic rule for pervasive particularity syndrome.
+It says if your total weighted score across these five independent traits is in the top 2% of the population, you have PPS.
+And what happens to the heritability of this completely fake syndrome?
+It looks incredibly robust.
+Depending on how the traits are weighted in the simulation, the heritability of PPS lands comfortably between 0.45 and 0.75.
+That is wild.
+Isn't it?
+You could have a committee of doctors sitting in a conference room.
+They decide, based on clinical vibes, that acoustic intolerance is more central to the disorder than food fussiness.
+So they change the diagnostic weighting.
+Right.
+And they magically shift the heritability of the syndrome without ever looking at a brain scan or a DNA sequence.
+The paper mathematically proves that you can have a highly heritable category with beautiful replicable data made entirely of independently inherited traits that share absolutely no single underlying causal mechanism.
+Let me play devil's advocate, though.
+I hear the math, but surely if this were happening in the real world, a clinician or a researcher would look at the people actually getting diagnosed and they'd realize it was just a hodgepodge, right?
+You would think.
+They'd see who this syndrome really affects and notice the inconsistencies.
+You would hope so.
+But the paper anticipates that exact objection and it destroys it with a simulation presented in Table 5.
+Table 5 looks at the rate of classification, who actually gets the diagnosis, across different fictitious demographic groups based purely on how the symptoms are weighted.
+Walk me through the demographics because this is where the illusion becomes terrifyingly real.
+Imagine we have different subgroups in our simulated population and they naturally have different trait profiles.
+If our fictional medical committee decides to heavily weight dissatisfaction with imprecise language as the core symptom of PPS.
+Then a fictitious group called editors suddenly experiences an epidemic.
+Exactly.
+The table shows that under that specific weighting scheme, editors have an 11.9 times higher rate of pervasive particularity syndrome than the general population.
+Oh my God.
+A researcher would write a paper claiming they have discovered an occupational hazard or a cognitive condition that specifically afflicts writers.
+But then the medical committee meets again a few years later.
+They revise the manual.
+Now PPS is defined heavily by culinary selectivity and resistance to arbitrary interruption.
+And overnight, the editors are essentially cured.
+The diagnostic rate plummets.
+But suddenly, toddlers who refuse to eat vegetables and throw tantrums when their playtime is interrupted become the primary sufferers.
+Of course they do.
+They now have the 11.9 times higher rate.
+It's a pediatric epidemic now.
+And if you combine procedural fastidiousness with linguistic dissatisfaction, mathematicians become the overwhelming victims.
+The point the paper is making is that the syndrome looks entirely real at every stage.
+The data is clean.
+The afflicted populations are clearly defined.
+But the syndrome is nothing more than a reflection of the weighting scheme chosen by the committee.
+That is incredibly unsettling.
+Because if you are a well-intentioned researcher studying this syndrome, you are going to look at the patients in your clinic who meet the criteria.
+And you are going to start seeing patterns that don't actually exist in the outside world.
+And that introduces one of the most counterintuitive statistical traps in modern science, Berkson's Paradox.
+The paper formalizes this in Proposition 3.6 as Within Category Association.
+Here's where it gets really interesting.
+I want to spend some time on Berkson's Paradox because it explains so much about how we view the world.
+Where does this concept even come from?
+It was originally described by Joseph Berkson in the 1940s looking at hospital data.
+He noticed that if you only look at people who are admitted to a hospital, you will find false correlations between completely unrelated diseases.
+Wait, why?
+Because to be in the hospital, you have to be sick enough to be admitted.
+If you have a mild case of diabetes, you might not be in the hospital.
+If you have a mild case of asthma, you might not be in the hospital.
+But if you have mild diabetes and mild asthma?
+The combination pushes you over the threshold for admission.
+So inside the hospital walls, the diseases look like they are mysteriously linked.
+Exactly.
+The admission rule creates the illusion of association.
+The analogy I've always loved for this is college admissions or maybe a professional sports draft.
+Let's build this out.
+Imagine an elite university has a strict admissions rule.
+To get in, you need a very high combined score of athletics and academics.
+That is a classic composite threshold rule.
+So out in the general population, being good at sports and being good at math have zero correlation.
+They are totally independent traits.
+But let's look at the students who actually get into this elite university.
+Okay, let's look at them.
+You have the genius who can't throw a ball.
+You have the star quarterback who barely passes English.
+And you have a few people who are pretty good at both.
+Now, what happens if a researcher decides to study the relationship between intelligence and athletic ability,
+but they only survey the students enrolled at this specific university?
+They are going to find a massive negative correlation.
+If they look at the students who just barely made the cut,
+the athletic recruits are guaranteed to have lower grades because if they had high grades, they wouldn't be borderline.
+Right.
+And the academic recruits are guaranteed to be worse at sports.
+The researcher will publish a peer-reviewed paper claiming they have discovered a fundamental biological tradeoff between brains and brawn.
+They will hypothesize about how neurological resources are diverted from the motor cortex to the prefrontal cortex.
+But the biological tradeoff is a total phantom.
+The opposing mechanism isn't in the brain.
+It's literally just the admissions policy of the university.
+And if we connect this to the bigger picture,
+when you apply that exact same logic to a diagnostic clinic,
+it completely upends how we interpret clinical case series.
+A researcher studying our fake pervasive particularity syndrome will look at their patients
+and notice that the ones who aren't very fussy about food tend to be extremely intolerant of noise and vice versa.
+Because if they weren't extreme in at least one category,
+they wouldn't have met the diagnostic threshold to get into the clinic.
+Precisely.
+The diagnostic criteria manufacture the negative correlation.
+The researchers will spend millions of dollars in grant money
+trying to find the neurological pathway that links auditory processing to the digestive tract,
+chasing a ghost created by a summation rule.
+Okay, I am having a moment here.
+Because that makes so much sense for a composite score where you just add up points.
+But a lot of real-world diagnoses don't work like that.
+The DSM often uses what are called conjunctive rules.
+You can't just have a high total score.
+You have to check specific boxes in distinct categories.
+You're anticipating section 3.5 of the paper.
+You are absolutely right.
+The diagnosis for autism, for example,
+requires that a person exhibits persistent differences in social communication
+and restricted repetitive patterns of behavior.
+You have to pass the threshold in domain A and you must also pass the threshold in domain B.
+So a high score in repetition can't compensate for a low score in the social differences.
+You need both.
+Does Berkson's paradox still apply there?
+The paper models this brilliantly.
+It sets up two completely independent, unlinked biological liabilities in a simulation.
+Let's call them Liability U and Liability V.
+They have no shared genetic cause.
+Then it applies a conjunctive diagnostic rule.
+You must pass a threshold in both U and V to get the diagnosis.
+Okay, so we've established the fake disease using real-world rules.
+What happens when we run this through a standard twin study?
+Because twin studies are the gold standard for proving something is deeply genetic, right?
+They are.
+In behavioral genetics, researchers look at identical twins, who share 100% of their DNA,
+and fraternal twins, who share about 50%.
+The paper runs the conjunctive rule through the twin model,
+and the math proves something alarming.
+What's that?
+Identical twins will be concordant, meaning they both get the diagnosis,
+at a profoundly higher rate than fraternal twins.
+Let me make sure I understand why.
+Because identical twins share all their DNA,
+if twin one happens to independently hit the genetic threshold for domain A
+and independently hits the threshold for domain B,
+twin two is incredibly likely to hit those exact same independent thresholds.
+Yes, but fraternal twins only share half their DNA.
+The probability of them hitting the threshold in domain A drops.
+And because they also have to hit the threshold in domain B,
+that probability compounds downward exponentially.
+It's like flipping a coin twice and needing heads both times.
+Table 2 in the paper shows the raw math.
+If both of these independent domains have a heritability of 0.8,
+the correlation for identical twins is more than double the correlation for fraternal twins.
+Why is more than double significant?
+I mean, beyond just being a big number.
+Because in standard quantitative genetics,
+when the identical twin correlation is more than twice the fraternal twin correlation,
+the statistical models interpret that as evidence of non-additive genetic effects,
+things like epistasis or gene interactions.
+So a researcher will look at this twin data,
+run it through their standard liability software,
+and the software will output a result saying,
+congratulations, you have discovered a highly complex singular disease caused by interacting genes.
+The model fits perfectly.
+The researchers are fooled into believing they have found a unitary condition.
+But the biological interaction they think they found
+was actually just written into the human-made AND conjunctive rule.
+The rule itself forced the math to look like a complex genetic disease.
+As the paper starkly concludes,
+prevalence and concordance rates in one kind of twin pair
+carry literally zero mathematical information
+that could count against a single liability model,
+no matter what actual biological process generated the traits.
+The twin study in this context is mathematically blind.
+I am going to push back again.
+Because I can hear a clinician screaming at their device right now.
+What about reliability?
+If you have two independent, highly trained psychiatrists,
+and they observe the exact same patient,
+and they agree on the diagnosis 98% of the time,
+doesn't that consistency prove that the condition is a real biological entity?
+You can't have that much agreement over an illusion.
+This is a foundational confusion in the sciences,
+and the paper addresses it head-on in propositions 3.9 and 3.10.
+It is the confusion between reliability and validity.
+Explain the difference.
+Reliability is simply a measure of agreement.
+If two people look at something and come to the same conclusion,
+that process is reliable.
+Validity is a measure of truth.
+Does the thing you are measuring actually exist as a distinct natural entity in the real world?
+I like the tape measure analogy for this.
+If you and I both buy the same brand of tape measure,
+and we both measure the length of a table,
+we are going to get the exact same number.
+We have 100% reliability.
+Right.
+But that doesn't mean the table is a naturally occurring biological organism.
+It just means we both know how to use the tool.
+That is a perfect analogy.
+High diagnostic agreement just means the DSM is an incredibly clear instruction manual,
+and the doctors have been trained beautifully in how to read it.
+It says absolutely nothing about whether the category they are assigning is an explanatory natural kind.
+The paper even proves this with a simulation, doesn't it?
+It does.
+It adds random rater error, human noise, to our fake pervasive particularity syndrome.
+If the syndrome is relatively rare, say it only affects 2% of the population,
+the raw agreement between two independent doctors evaluating random patients will stay above 96%.
+Because 98% of the time they are both just agreeing that the patient doesn't have it.
+Precisely. You have to look at complex metrics like Cohen's kappa or positive agreement to see the real picture.
+But the broader philosophical point is that excellent instruction in the use of a rule improves agreement.
+But it is completely without effect on whether the class picked out by the rule is held together by something biologically real.
+Okay, so we've established that heritability doesn't prove causal unity.
+A highly heritable, highly reliable diagnosis can be a complete statistical artifact.
+But let me pivot to the destiny narrative we talked about at the beginning.
+Surely, if a specific trait, let's say a lack of social eye contact, is shown to be 80% heritable in a population,
+it at least proves that the trait is hardwired, right?
+That it's relatively unchangeable.
+This is what the paper identifies as the destiny fallacy.
+And it uses the mathematics of dynamical systems to prove that this assumption is categorically false.
+To understand why, we have to look at definition 5.1 in the text, which separates heritability from what the author calls the reachable set.
+Heritability versus reachability.
+Mm-hmm.
+Let's break those down.
+We established that heritability is retrospective.
+It looks backward.
+It asks, what did happen to the variance in the specific environments that we actually observed?
+Right, the environments that already exist.
+Reachability, on the other hand, is prospective.
+It looks forward.
+It asks, what could happen to this exact same genotype if we introduced it to entirely unobserved novel environments?
+What is the total set of possible outcomes?
+I am struggling with this a bit, because if something is proven to be 100% heritable in a given population, meaning every ounce of difference between people is explained by their genes, how could the environment possibly change it?
+If the environment mattered, the heritability wouldn't be 100%.
+It feels like a contradiction.
+It feels like a contradiction, but mathematically, it isn't.
+The paper formalizes this in theorem 5.2, the non-identifiability of developmental limits.
+It mathematically demonstrates that no heritability estimate, no matter how accurate or how close to 100%, can bound or limit the effect of an environment outside the observed range.
+I need a very clear, real-world example to ground this, because my brain is still resisting it.
+The paper provides a stunning one.
+It's called Example 5.6, Literacy Paradox.
+Let's really flesh this out.
+Imagine a modern, utopian society.
+In this society, every single child gets the exact same highest quality reading instruction.
+The schools are identical.
+The teachers are identical.
+The access to books is identical.
+The environment is perfectly uniform.
+Exactly.
+Now, in this utopian society, children will still learn to read at slightly different speeds.
+Some will comprehend complex texts earlier than others.
+Because the environment is held perfectly constant, 100% of the variance in their reading ability is due to genetic differences in their cognitive development.
+So, in this society, the heritability of reading ability is 1.0.
+It is a 100% genetic trait.
+Now, imagine a completely different society.
+Okay.
+Let's go deep into the past, before the invention of written language.
+Nobody reads.
+There are no books, no scrolls, no alphabet.
+In that society, the environment, specifically the exposure to text, is 100% necessary for the skill of reading to exist at all.
+Without the environment, the genetic capacity to read is completely irrelevant.
+Right.
+The environment is entirely indispensable.
+But, let's go back to our utopian society.
+In that first society, the indispensable environment is statistically invisible.
+Wait, why is it invisible?
+Because it doesn't vary.
+Everyone has it.
+Variance analysis only measures differences.
+If everyone has a book, the book explains 0% of the differences between people.
+A uniform necessity cannot mathematically show up in a decomposition of variance.
+Wow.
+I need a second to process that.
+The thing that is most critical to the outcome becomes mathematically invisible if everyone has access to it.
+So, apply this logic back to neurodevelopment.
+But, just because an autistic trait, or any human behavioral trait, shows high heritability under our current societal conditions,
+it tells us literally zero about how that exact same trait would develop under completely different support structures.
+The reachable set is what the math leaves out.
+The reachable set records what the heritability coefficient actively ignores,
+what becomes of the exact same genotype when the supplied conditions are radically changed.
+We routinely mistake what has been tried for what is possible.
+We look at the struggles people face today, we measure the high genetic variance,
+and we assume, well, it's 80% genetic, so that's just biological destiny.
+But we have no idea what the reachable set looks like.
+We have no idea what would happen if we built a progressively enriched,
+truly accommodating environment that doesn't currently exist in our data set.
+And this leads us to a crucial turning point in the paper,
+because if we acknowledge that the environment can radically alter outcomes,
+we are forced to examine one of the most powerful, immediate environmental interventions a person can ever experience.
+An intervention that happens the moment they step into a clinic.
+The diagnosis itself.
+Yes.
+Section 6 of the paper dives into the observer effect,
+and what happens when description is converted into instruction.
+It's where the math meets deep psychology.
+Theorem 6.1.
+The observational equivalence of discovery and induction.
+Let's translate that.
+Discovery means a label accurately detects a pre-existing hardwired disposition.
+The doctor finds the thing that was already there.
+Induction means the label causes the behavior to manifest.
+The label creates the reality.
+And the theorem proves what?
+It proves that if a label is allowed to influence a person's surroundings,
+how they are treated, what resources they get,
+then discovery and induction are statistically indistinguishable from each other.
+The analogy I keep returning to is a kid who gets labeled the clumsy one at age four.
+Maybe they tripped over their own feet a few times during a growth spurt.
+It could have been a passing phase,
+but the parents decide, oh, they are just clumsy.
+That's their nature.
+And how does that label change the environment?
+Well, the parents stop throwing baseballs to them.
+They don't enroll them in martial arts to build core strength.
+The kid internalizes the label, feels awkward,
+and stops climbing trees because they're afraid they'll fall.
+Ten years later, at age 14,
+that kid has terrible hand-eye coordination and awful balance.
+Now, if a researcher evaluates that child at 14,
+they will look at the data and say,
+look how incredibly accurate that clinical label was at age four.
+It had perfect predictive validity.
+We correctly identified a chronic motor deficit.
+But the label didn't predict the future.
+It manufactured it.
+The environment reacted to the label,
+and the environment shaped the kid.
+And this raises an important question.
+And it's exactly what philosopher Ian Hacking called looping effects,
+and what sociologist Robert Merton defined in 1948
+as the self-fulfilling prophecy.
+When you apply a label, you change expectations.
+You alter the opportunity structures around the person.
+And crucially, you change the person's own self-concept.
+There is a study cited in the paper about how kids process language
+that blew my mind in this context.
+The noun versus verb study?
+The carrot eater study.
+It is deeply revealing.
+Researchers took children between five and seven years old
+and described characters to them.
+For one group, they used a verb phrase.
+He eats carrots.
+For the other group, they used a noun phrase.
+He is a carrot eater.
+Just a slight grammatical shift.
+But the psychological impact was massive.
+The children who heard the verb viewed the action as a behavior,
+something the character was choosing to do in that moment,
+which could change.
+The children who heard the noun viewed it as an essential,
+permanent, unchangeable part of the character's identity.
+They assumed he would eat carrots tomorrow, next year, and forever.
+Now take that innate human psychological bias
+and apply it to a clinical diagnosis.
+When we apply a static, essentialist noun to a developing child,
+he is autistic, or he is ADHD,
+we alter the entire developmental trajectory.
+The child believes it is permanent.
+The teachers believe it is permanent.
+And theorem 6.1 mathematically proves that,
+because of this looping effect,
+the predictive validity of a label in 2036
+does not prove it was biologically destined in 2026.
+You literally cannot retroactively separate the underlying biology
+from the consequences of the label itself.
+That is heavy.
+But it makes me wonder,
+if labels can shape development over time,
+and can even stall it by changing our expectations,
+how should we accurately measure developmental differences?
+Because we can't ignore the fact that kids do develop at different rates.
+If we can't trust these simplistic diagnostic categories,
+what is the right way to look at it?
+The paper addresses this in Section 7,
+introducing concepts from evolutionary biology,
+neoteny, and selective heterochrony.
+Let's define those because they sound intimidating.
+Heterochrony is simply a change in the timing or rate
+of developmental events during evolution.
+It means different parts of an organism develop at different speeds
+compared to its ancestors.
+Neoteny is a specific type of heterochrony,
+where juvenile traits,
+traits usually associated with youth,
+like curiosity, playfulness, or high neuroplasticity,
+are retained into adulthood
+because the rate of development has slowed down.
+We see this in animals, right?
+Like certain dog breeds that act like puppies their whole lives,
+or the axolotl that keeps its gills.
+Exactly.
+The paper introduces conjecture 7.1,
+which suggests that some characteristics we currently label as autistic
+might actually be the retention of exploratory juvenile traits,
+the kind of prolonged plasticity,
+while other traits, like abstract reasoning,
+might develop typically or even on an accelerated timeline.
+So instead of viewing the person as having a deficit or being broken,
+we should view them as operating on a totally different staggered timeline
+for specific developmental coordinates.
+It's a profound shift in perspective,
+but it comes with a massive mathematical caveat,
+formalized in Proposition 7.2,
+cross-sectional ambiguity.
+Cross-sectional meaning looking at a single point in time.
+Right.
+Looking at a child at age 6 is a cross-sectional view.
+The math proves that a single snapshot cannot tell you
+what the underlying developmental timeline actually is.
+If a child's social skill level is below typical expectations at age 6,
+you cannot mathematically distinguish
+between two completely different biological scenarios.
+What are the two scenarios?
+Scenario A, the child is developing at a slower rate,
+but is retaining high plasticity,
+and will eventually reach the exact same typical final plateau as their peers,
+just a few years later.
+Scenario B, the child is developing at a typical rate,
+but their absolute capacity is lower,
+and they are heading toward a permanently lower final plateau.
+You literally cannot tell the difference from a single snapshot.
+You need to see the whole movie to know the plot.
+Exactly.
+But our current diagnostic systems
+frequently treat these cross-sectional snapshots
+as evidence of permanent biological deficits.
+They mistake a slower rate for a lower capacity.
+So what does this all mean?
+Let me jump ahead in the timeline.
+What does this mean for how we view adult behavior?
+Let's say an autistic child has what the manuals call
+a restricted, repetitive interest in train schedules,
+and 15 years later, as an adult,
+they still have an intense interest in train schedules.
+Doesn't that prove they are stuck on a lower plateau?
+Doesn't the persistence of the behavior prove the deficit?
+The paper dismantles this assumption beautifully
+by distinguishing between reproductive repetition
+and expansive repetition,
+and it uses the example of a professional mathematician to do it.
+Tell me about the mathematician.
+Imagine a highly successful mathematician
+who spends 30 years sitting in an office
+focusing intensely on the exact same narrow class
+of abstract equations.
+They don't want to talk about sports.
+They don't care about small talk.
+They just want to look at these equations.
+If you gave them a coarse behavioral checklist
+from a diagnostic manual,
+they would score perfectly for
+persistent interest in a restricted topic
+and deficits in social reciprocity.
+The static label remains exactly the same
+over 30 years.
+The cross-sectional snapshot looks identical.
+But what is happening internally?
+The mathematician's repertoire,
+what they can actually do with the math,
+the subtle connections they are making,
+the immense depth of their understanding,
+is expanding infinitely.
+The behavior looks repetitive from the outside,
+but it is deeply generative
+and creative on the inside.
+This is expansive repetition.
+Contrast that with reproductive repetition,
+which would be someone writing down
+the exact same equation over and over
+without ever learning anything new from it.
+And Proposition 8.3 proves
+that our diagnostic checklist
+can't tell the difference.
+Mathematically, a coarse description,
+a checklist of observable behaviors,
+cannot distinguish between
+reproductive and expansive histories.
+It just records the constant label.
+Which ties perfectly into what the paper calls
+the myth of overall maturity.
+We have this idea that a person
+can be assigned a single number
+that dictates how mature or functional they are.
+Remark 7.3 points out that
+scalar maturity,
+the idea of a single maturity score,
+is a mathematical fiction.
+Think about it.
+If a person has highly advanced
+abstract symbolic reasoning,
+but retains juvenile exploratory habits,
+dislikes social conventions,
+and hates wearing uncomfortable clothes,
+are they immature or advanced?
+It entirely depends on who writes the test.
+Exactly.
+The score purely reflects
+which specific traits
+the test designer values more.
+There is no neutral, objective law of nature
+that can rank their overall maturity.
+The hierarchy is socially constructed.
+Which leads us directly
+into the fundamental question
+of how we measure human capacity
+in the first place.
+Who are we comparing people to and why?
+Because if the test designer
+dictates the maturity scale,
+they also dictate the baseline
+for what is considered normal.
+This is the subject of Section 9,
+the relativity of reference classes.
+Standardized scores are entirely dependent
+on the reference population chosen.
+Proposition 9.1 points out
+the simple arithmetic reality
+that for any given measurement,
+you can find a reference distribution
+that makes that exact measurement
+look average, exceptional, or deficient.
+The paper uses a pretty wild thought experiment
+to illustrate this.
+The chimp thought experiment.
+Let's walk through it
+because it highlights the absurdity
+of our testing models.
+Okay.
+Imagine a human child
+raised entirely among a troop
+of chimpanzees from birth.
+The child will naturally observe,
+imitate, and adapt
+to the chimp environment.
+They will learn to communicate in hoots.
+They will climb trees.
+They will forage.
+Now imagine a human researcher
+comes along when the kid is 10 years old
+and evaluates that child
+using human standardized tests
+for administrative, social,
+and linguistic competence.
+The child doesn't know
+how to speak English,
+hold a pencil,
+or sit still at a desk.
+They are going to score
+as profoundly limited,
+perhaps categorized
+as having a severe
+developmental disorder.
+But does that test score
+actually establish
+that the child's brain
+has a biological deficit?
+Absolutely not.
+It establishes that the researcher
+used the wrong reference class.
+The child's development
+was perfectly adapted
+to the environment
+they were raised in.
+The score reflects
+a massive lack
+of historical opportunity,
+not a lack
+of biological capacity.
+This logic is formalized
+in Proposition 9.2,
+absence of competence
+without opportunity.
+The theorem states that
+if a person has never
+had the opportunity
+to acquire a skill,
+or crucially,
+if the opportunity
+was presented
+in an environment
+mismatched to how
+their specific brain learns,
+then the fact
+that they haven't
+acquired the skill
+leaves the probability
+of their capacity
+to acquire it
+completely unchanged.
+I want to say that back to you
+just to make sure
+the listener really grasps it.
+If I am never taught
+how to read,
+or if I am taught
+in a way that makes
+no sense to my brain,
+the fact that I can't read
+at age 10
+tells you absolutely nothing
+about whether my brain
+is biologically capable
+of reading.
+Precisely.
+The mathematical probability
+of your innate capacity
+remains completely unchanged
+by the negative test score.
+But as the paper notes,
+in the real world,
+this logic frequently fails.
+Because we routinely mistake
+a lack of opportunity
+for a lack of capacity.
+We test a kid,
+they score poorly
+because the teaching method
+didn't match their coordinates.
+We judge them
+as biologically incapable.
+Because we judge them
+as incapable,
+we withdraw opportunities
+for progressive enrichment.
+We put them
+in a lower track.
+They fail to develop
+the skill.
+And then we point
+to that failure
+to justify our initial
+biological judgment.
+It is a vicious,
+self-validating cycle
+built on a statistical error.
+A standardized test score
+really just reflects
+three things.
+Your initial
+biological constitution,
+your accumulated history
+of opportunities
+and environments,
+and whatever specific
+behaviors the assessment
+happens to reward.
+You cannot isolate
+the biology
+from that mix.
+Okay, this has been
+a massive paradigm shift.
+We have systematically
+dismantled the
+everyday assumptions.
+We've taken apart
+the 80% genetic statistic
+and shown how
+variance isn't cause.
+We've looked at
+composite thresholds
+and how they invent
+syndromes.
+We've explored
+the Berkson illusion,
+the trap of twin studies,
+the observer effect
+of labeling,
+and the myth
+of scalar maturity.
+So, what is
+the actual truth?
+How do we empirically
+test how the human brain
+works if we can't trust
+the diagnostic boxes
+we currently use?
+Section 10 of the paper
+outlines the path forward.
+It sets up four distinct
+empirical models
+for human behavior
+and argues that future science
+must find ways
+to adjudicate between them.
+Let's lay out
+the four models.
+Model 1 is the
+common liability model.
+This is the traditional
+mainstream assumption.
+It posits that there is
+one core genetic factor,
+one unified biological thing,
+that causes all the
+disparate traits of autism.
+The search for the
+autism gene.
+Model 2 is the
+fractionable model.
+This suggests that
+distinct traits,
+for example,
+sensory sensitivities
+versus repetitive behaviors,
+actually have
+completely distinct
+genetic causes
+and unique
+developmental timelines.
+They just happen
+to co-occur sometimes,
+or we've artificially
+grouped them together
+in our manuals.
+Model 3?
+Model 3 is the
+aggregation model.
+This is essentially
+the pervasive
+particularity syndrome
+satire come to life.
+It posits that
+a diagnosis
+simply gathers
+entirely separate,
+independently heritable
+temperamental traits
+and forces them together
+through a human-made
+threshold rule.
+And the final model?
+Model 4 is the
+developmental interaction
+model.
+It is the most complex.
+It combines the ideas
+of neoteny,
+varying rates of development,
+and the profound
+interaction with
+environmental enrichment
+and looping effects
+over time.
+So looking at the
+modern landscape of
+genetics,
+which model is
+actually winning?
+What does the data
+support?
+The paper points out
+that recent massive
+technological leaps
+in data collection,
+specifically genome-wide
+association studies,
+or GWAS,
+massive exome sequencing,
+and structural equation
+models are actually
+counting heavily against
+the traditional
+common liability model.
+Why?
+What did they find
+when they scanned
+millions of genomes?
+They found that the
+genetics of these
+behavioral categories
+are highly polygenic,
+wildly heterogeneous,
+and often domain-specific.
+Meaning there is no
+single gene?
+There are hundreds,
+maybe thousands,
+of tiny genetic variations,
+and they affect
+different traits
+entirely independently
+of one another.
+Exactly.
+And the expert explains
+this through equation
+three in the paper,
+which looks at the
+crucial difference
+between genetic
+predictability
+and causal mediation.
+This is where we have
+to talk about
+pleiotropy.
+Pleiotropy,
+another heavy term.
+I need you to
+translate that into English.
+What is the mechanism there?
+Pleiotropy occurs
+when one single gene
+influences multiple,
+seemingly entirely
+unrelated phenotypic traits.
+For example,
+there might be a gene
+that influences
+how your brain
+processes loud noises,
+but that exact same gene
+also influences
+the motility
+of your digestive tract.
+Okay, so the same
+piece of code
+affects your ears
+and your stomach.
+Yes.
+Now, imagine a researcher
+discovers that people
+with a certain diagnosis
+often have this gene.
+They might assume
+that noise-sensitive
+digestion syndrome
+is a singular,
+cohesive,
+biological brain disorder.
+But it's not.
+The traits are
+biologically linked
+at the genetic level,
+but they do not cause
+a unified psychological syndrome.
+Even if we can
+accurately predict
+that someone will have
+both traits
+based on their DNA,
+it doesn't prove
+those traits add up
+to a single
+psychological entity.
+Precisely.
+And this leads
+to the paper's
+ultimate driving call
+to action
+for the scientific community.
+If we want to truly
+understand human variation,
+we have to decouple
+the traits.
+We have to stop
+forcing everything
+into the autism box
+or the ADHD box
+and assuming a single
+underlying condition.
+We need to study
+sensory integration
+completely on its own.
+We need to study
+motor coordination
+on its own.
+We need to study
+social inference
+and language processing
+independently.
+It is a demand
+for a much more precise,
+granular,
+and ultimately
+more respectful science
+of human development.
+One that looks
+at the actual
+mechanisms of variation
+rather than the
+statistical artifacts
+of our own
+diagnostic manuals.
+So, as we wrap up
+this incredible journey
+through Flyxion's
+mathematics,
+I think it's vital
+to synthesize
+exactly where we've
+landed.
+The paper leaves us
+with five deliberate
+negative conclusions,
+five assumptions
+that the math
+mathematically proves
+we cannot make.
+Let's review them.
+Number one,
+heritability does not
+establish causal unity.
+Just because a syndrome
+has a high genetic variance
+does not mean it is
+a single cohesive
+biological entity.
+Number two,
+heritability does not
+establish immutability.
+High genetic estimate
+does not mean a trait
+is fixed destiny
+or immune to
+environmental enrichment.
+The reachable set.
+Number three,
+absence of competence
+when opportunity
+was absent or mismatched
+does not establish
+an absence of
+biological capacity.
+The chimp experiment.
+Number four,
+the persistence
+of juvenile traits
+does not mean
+global immaturity.
+Repetition can be
+profoundly expansive.
+Like the mathematician.
+And number five,
+the fact that a
+diagnostic label
+accurately predicts
+a person's future
+does not establish
+that the label
+was biologically valid
+beforehand.
+Predictive validity
+can simply be
+a self-fulfilling prophecy.
+It completely
+shifts the ground
+beneath your feet.
+It forces you
+to rethink
+every article
+you've ever read
+about the genetics
+of behavior.
+Which leaves me
+with a final thought
+for you,
+the listener.
+It's something
+not explicitly
+debated in the episode
+but built directly
+on everything
+we just unpacked.
+I'm curious
+where you're taking this.
+What if we stopped
+thinking of human neurology
+as a series of
+bounded territories?
+What if we stopped
+viewing the mind
+as a landscape
+divided by the fences
+of clinical boxes?
+Autistic,
+typical,
+disordered,
+functional?
+What if,
+instead,
+we viewed human development
+as a near-infinite
+multidimensional
+coordinate space?
+A space where
+every single individual
+is navigating
+their own unique
+trajectory
+across thousands
+of different axes,
+sensory,
+motor,
+social,
+linguistic.
+Exactly.
+If every human
+is just a unique
+set of developmental
+coordinates,
+then what we call
+disorders
+aren't broken
+biological machines.
+They are just
+the friction
+between a unique
+coordinate profile
+and a society
+that was rigidly
+built to accommodate
+a very specific
+narrow cluster
+of coordinates.
+The friction
+is the disorder,
+not the person.
+How much of what
+you consider
+your own
+hardwired flaws,
+your anxieties,
+your sensitivities,
+your struggles
+to focus,
+are actually just
+a mismatch
+between your
+specific coordinates
+and your current
+environment?
+If you change
+the oven,
+how much
+would the cake
+change?
+That is the
+ultimate
+unanswered question
+of the reachable
+set.
+And it's a question
+that science
+is only just
+beginning to ask.
+Thank you so much
+for joining us
+on this deep dive.
+We hope it encourages
+you to question
+the labels you
+apply to yourself,
+the labels you
+apply to others,
+and the invisible
+math that shapes
+our world.
+Until next time.

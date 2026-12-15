@@ -1,0 +1,964 @@
+Picture this, right? You are a brilliant mathematician. Like, you have completely
+unfettered access to the most sophisticated, logical, and algebraic frameworks in human
+history. Right. The absolute cutting edge. Exactly. You've mastered Kripke's semantics.
+You, you know, you dream in real algebraic geometry, and you can execute these massive
+Fitch-style natural deductions in your sleep. The kind of multi-million dollar mental tools
+we use to, um, I don't know, understand quantum states or verify software that runs spacecraft.
+Yeah, exactly. Tools meant to unravel the fundamental truths of the universe. And what do you choose
+to apply all of this staggering intellectual firepower to? A piece of wood on hinges. A
+piece of wood on hinges. Specifically, a door in a hallway that just happens to be slightly
+open. It really is the ultimate mismatch of weapon and target, isn't it? And what makes
+it truly spectacular is that, well, the weapon breaks and the door remains entirely unharmed.
+Welcome to the deep dive. I want to speak directly to you, the listener, for a second here. If
+you have ever, you know, caught yourself aggressively overthinking a wildly simple problem.
+Oh, we've all been there.
+Like pacing around your living room for an hour, trying to optimize the phrasing of like
+a two-sentence email. I promise you, you have absolutely nothing on the author of today's
+source material.
+Not even close. We are looking at an independent research paper published in October, 2026
+by an author named Flyxion.
+And the title alone belongs in a museum of academic eccentricity.
+The Ajar Door in the Ideal of Intermediate Aperture.
+I just love that title. It sounds like a lost Victorian romance novel.
+But it is, in fact, an absolute gauntlet of formal mathematics.
+Right. And the core premise is just, well, it's delightfully absurd. The author is taking
+this incredibly mundane everyday concept, a door being ajar, meaning neither fully open
+nor fully closed, and they are subjecting it to the most punishing, heavy-duty, formal mathematical
+and logical regimes available.
+And they're doing it with a very specific, deeply philosophical mission in mind.
+Which is?
+They want to see if ajar is a distinct, irreducible third state of being.
+Okay. So like, does ajar exist as a fundamental truth of the universe?
+Exactly. Or is it just, you know, a linguistic shortcut for saying something is not closed and
+not open?
+Right. They want ajar to be its own primary color.
+Yes.
+But we have to set the tone immediately for you, the listener, because the greatest thing
+about this paper is its sheer transparency.
+Oh, completely.
+This document is a meticulous, highly rigorous exploration of a spectacular, over-engineered
+failure. Like, the author completely fails to prove their own hypothesis.
+And they use the most advanced math on earth to document that exact failure.
+It's amazing. Methodologically, it's a masterpiece. Right.
+It really is. I mean, it doesn't just fail. It fails systematically. It applies one branch
+of logic, watches it collapse.
+Just totally fall apart.
+Right. Then it picks up a completely different branch of abstract algebra, watches that warp
+reality, and documents every single dead end with total deadpan precision.
+So let's start exactly where the paper starts, which is in the realm of classical propositional
+logic.
+The foundation.
+Yeah. If you want to define the universe, you usually start with the Greeks. You know,
+you start with Aristotle. You start with classical logic.
+And the rules of classical logic are unforgiving. It operates on what we call the law of the
+excluded middle.
+Meaning there's no gray area?
+Exactly. A statement is either true or it is false. There is no maybe, no sort of. You
+are either pregnant or you are not. The door is closed or it is not closed.
+Okay. So the author sets up what they call hypothesis 2.1, and this is the dream.
+This is what they desperately want to be true.
+Right. The dream is that a jar, which they abbreviate beautifully as just capital A,
+lowercase j, cannot be strictly defined using only the terms closed and open.
+They want a jar to be something you can't just build out of basic Boolean logic blocks.
+So how do they test that?
+Well, the test is they have to mathematically build the universe that this door exists in.
+They establish a formal theory, which they just call T.
+Okay. Theory T.
+And this theory operates on a first order language with three simple predicates. Think
+of them as three labels you can slap onto a door.
+Labels like closed, open, and ajar.
+Exactly. CL for closed, OP for open, and AJ for ajar.
+Okay. So we have our labels, but labels don't mean anything without rules, right?
+Precisely. And the author lays down a very strict, very logical set of axioms.
+What's the first one?
+The first is the exhaustion axiom. It declares that for any given door, it absolutely must be closed,
+or open, or ajar. The universe is entirely exhausted by these three options.
+That tracks. I mean, if I'm looking at a door, it can't suddenly be,
+you know, a liquid. It can't be a concept of justice.
+No, it has to be a state of the door.
+Right. It has to be closed, open, or ajar. I look around my house,
+and my doors seem to obey this rule. What's the second rule?
+The second set of rules are the three exclusion axioms. These dictate that a door cannot occupy
+two of these states simultaneously. So it cannot be both closed and open?
+Correct.
+It cannot be both closed and ajar, and it cannot be both open and ajar. Again,
+that's just common sense translated into formal logic. If my bedroom door is closed, it isn't also
+open. Now, if you're looking closely at the machinery here, you might already spot the trap the
+author has built for themselves.
+Oh, I see it.
+The theory T does not contain a built-in intrinsic definition of what ajar actually is.
+Right. The hypothesis relies on the idea that ajar is mysteriously independent,
+but they have just defined a closed loop of three states where nothing can overlap and nothing else
+can exist.
+Exactly.
+If you define a universe with three non-overlapping states and then try to prove that the third one
+isn't just the absence of the other two, I mean, haven't you basically rigged the game
+against yourself from the very first keystroke?
+You have mathematically cornered yourself. And the author discovers this almost immediately
+in Theorem 2.2, which they title, Collapse of Ajar-ness.
+Collapse of Ajar-ness. I love that. It sounds like the title of a heartbreaking indie film.
+It really is a tragedy.
+Theorem 2.2 is the mathematical proof that under the rules the author just laid out,
+ajar simply means not closed and not open.
+So the dream is dead.
+Hypothesis 2.1 is completely destroyed by the very universe constructed to support it.
+The theory formally proves that ajar is entirely reducible.
+It has no independent identity at all.
+None. It is just a Boolean combination of the other two predicates.
+But the way they prove it, this is where I realized we were dealing with a wildly unique text.
+Let's talk about the mismatch of effort here.
+It's staggering.
+Because to prove that a door that isn't open and isn't closed is ajar,
+the author uses a 28-line formal Fitch-style natural deduction proof.
+Complete with sub-proofs, discharge assumptions, universal instantiations,
+disjunction eliminations, the entire heavy machinery of formal logic.
+For those of you listening who haven't taken a collegiate formal logic class,
+Fitch-style deduction is a very specific, visually rigid way of proving an argument.
+Very rigid.
+You write down an assumption on line one.
+You indent the page to show you are entering a hypothetical scenario.
+You apply strict rules to derive a bunch of logical consequences.
+And then you un-indent the page to show you proved a broader point in our exiting the hypothetical.
+Right. It's meticulous.
+You normally use this system to prove fundamental theorems of computation.
+It is incredibly dense.
+And this author uses 28 lines of it.
+28 lines.
+They spend 13 lines on the forward direction, deriving that if the door is ajar,
+it must logically be not closed and not open.
+Okay.
+Then they spend another 15 lines on the converse, utilizing a deeply complex proof-by-contradiction
+to show that if it is not closed and not open, it must be ajar.
+To put this into perspective for you, this is like building a multi-million dollar particle accelerator.
+You spend 10 years securing funding.
+You build a 30-mile underground tunnel in Switzerland.
+You align these superconducting magnets.
+Yeah.
+You cool the vacuum tubes to your absolute zero.
+You fire a beam of protons at the speed of light to crack open a walnut,
+only to discover the walnut was already open.
+You literally just had to look at it.
+Any five-year-old child knows that if a door isn't shut and it isn't wide open, it's ajar.
+The sheer mechanical weight of the proof is staggering compared to the triviality of the conclusion.
+And the brilliance of the paper is that the author is entirely self-aware about it.
+Right.
+If you look at Remark 2.4, they dryly assess the absurdity of their own labor.
+They actually calculate the ratio of their failure.
+They do.
+It's so funny.
+They note that the proof of the theorem, the 28 lines of heavy Fitch-style lifting,
+leads to a corollary that formally kills the hypothesis.
+But the proof of the corollary is only two lines long.
+So they write that the apparatus is 14 times the size of the conclusion drawn from it.
+Yes.
+The ratio of machinery to conclusion 14 to 1 is offered as a literal, physical measurement
+of how far the paper failed to support its own hypothesis.
+The paper does not support hypothesis 2.1, and the preceding sentence is a measurement of how far.
+It's comedy gold.
+But it also points to a real limitation, doesn't it?
+How do you mean?
+Well, the classical logic machine worked perfectly.
+It did exactly what it was designed to do, which is ruthlessly eliminate ambiguity.
+That is the very nature of classical logic.
+It is a system built to reject mystery.
+Because of the exhaustion axiom, there is no room for a door to be in a state of becoming.
+It just is.
+But a door isn't a static concept, right?
+It's a physical object that moves.
+So if the rigid rules of classical logic destroy your hypothesis because they can't handle ambiguity,
+what do you do?
+You flee to a logical framework that thrives on it.
+You abandon Aristotle, and you embrace intuitionistic logic.
+Okay, let's unpack intuitionistic logic for a second.
+Because to an outside observer, logic is just logic.
+Sure.
+But in mathematics, moving from classical to intuitionistic logic is like moving from a
+universe governed by absolute fate to a universe governed only by what you can currently prove.
+How does this work?
+The best way to understand intuitionistic logic is through the lens of constructivism.
+In classical logic, a statement is universally true or false, hovering in the ether, regardless
+of whether a human being has ever looked at it.
+So like the millionth digit of pi is either a seven or it is not a seven.
+It is fundamentally one or the other.
+Exactly.
+Even if we haven't calculated it yet, the truth exists out there.
+Okay.
+But in intuitionistic logic, truth is fundamentally tied to human knowledge and construction.
+Truth isn't an abstract property.
+Truth is what you can presently, actively prove.
+So you cannot claim A or B is true simply by arguing that they are the only options.
+Right.
+To claim A or B, you must hold the proof of A in your hand or you must hold the proof of
+B in your hand.
+Oh, wow.
+So it demands a receipt for every single claim.
+You can't just rely on the process of elimination.
+Exactly.
+And to model this, mathematicians use something called Kripke semantics, named after the philosopher
+Saul Kripke.
+Kripke semantics, right.
+These Kripke models use the concept of possible worlds or states of knowledge.
+And these worlds are ordered chronologically or logically.
+And the paper introduces a specific Kripke model in Proposition 3.1.
+This is where the paper transforms from dry math into something almost poetic.
+Walk us through this model.
+The author creates a very simple model with two worlds.
+We will call the starting point world W0.
+Okay, W0.
+And we will call the future state that it progresses into World W1.
+So W0 is the present moment and W1 is what happens next.
+Precisely.
+In World W1, the future, the door is definitively closed.
+The predicate for closed is completely undeniably forced to be true.
+Because we have the receipt.
+The door is closed in the future.
+But what about the present?
+What is actually happening in World W0?
+Well, in W0, the present, the door is not yet closed.
+We do not have the receipt for closed yet.
+Okay.
+We also know for a fact that it will not remain not closed.
+Because we know World W1 is coming.
+And it is certainly not known to be open.
+So wait, what happens to our exhaustion axiom?
+The rule that said the door must be closed, open, or ajar.
+In classical logic, that was a foundational law of gravity.
+In intuitionistic logic, it completely fails.
+The exhaustion statement is suddenly not forced at the root world W0.
+Why not?
+Because in this framework, to force the statement closed, or open, or ajar, you must be able to
+definitively hand me the proof for one of those three right now.
+And I can't.
+I mean, I can't hand you the proof for closed, because it hasn't happened yet.
+I can't hand you the proof for open.
+And I can't even definitively hand you the proof for ajar, because frankly, I don't know
+what's happening.
+Now, the author provides a physical reading of this exact Kripke model that is genuinely
+beautiful.
+They say that World W0 represents an observer watching a door actively in the process of
+swinging shut.
+Oh, I see.
+Put yourself in that room for a second, right?
+You are standing in a hallway.
+Someone pushes a heavy wooden door, and it is swinging toward the frame.
+Yes.
+In that specific fraction of a second, while it is moving through the air, what state is
+it in?
+The observer cannot definitively assert the door is closed.
+It hasn't hit the frame yet.
+They certainly can't assert it's open.
+And they can't even assert it is stably ajar, because it isn't resting.
+It is actively changing its state.
+As the author writes, it is merely on its way.
+Merely on its way.
+It is such a human way to describe a mathematical blind spot.
+But here is the critical question.
+Okay.
+The whole point of fleeing to this new logical universe was to save the dream.
+Does this intuitionistic evasion actually save hypothesis 2.1?
+Does it prove that ajar is its own unique irreducible state?
+Not even a little bit.
+Wait, really?
+So the author went through all of that, modeled the flow of time and human knowledge, and still
+failed?
+The paper is brutally honest about it.
+The mathematical gymnastics did not solve the problem.
+What happened?
+The forward direction of the classical proof, the part that says, if a door is ajar, it implies
+it is not closed and not open, that part still holds up perfectly in intuitionistic logic.
+Why?
+If the exhaustion axiom broke down, why does that part survive?
+Because that specific derivation only relies on the exclusion axioms.
+The rules that say a door can't be two things at once.
+And those rules are still perfectly valid in the intuitionistic world.
+Ah, I get it.
+So what did they lose?
+The only thing you lose is the converse.
+You lose the ability to forcefully say, well, it's not closed and it's not open, so it must
+be ajar.
+Because the observer is confused by the motion?
+Exactly.
+You haven't proven that ajar is a unique state of matter.
+You've simply proven that an observer watching a swinging door lacks the current knowledge
+to categorize it.
+So the hypothesis isn't proven, and it isn't refuted either.
+It just kind of slips away.
+It becomes completely evasive.
+The author basically found a loophole in the logic and parked the door inside it.
+It's like arguing with a referee in a basketball game, you know.
+Look, technically the rulebook doesn't say a golden retriever can't play point guard.
+Right, and the ref is just staring at you completely unamused.
+Exactly.
+The logic didn't give the author the sweeping victory they wanted.
+So if words, predicates, and the flow of time all fail us because they can't handle
+physical motion, how do we freeze the door?
+We have to strip away the language entirely.
+We have to stop talking about concepts like closed and open and start looking at the physical
+shape of the object.
+Turn the door into math.
+We have to turn the door into pure geometry.
+Which takes us out of the realm of logic and drops us squarely into the deep end of commutative
+algebra.
+This is where the paper stops being just a quirky logic puzzle and starts, well, warping
+reality.
+Section 4 of the paper is titled The Ideal of the Door.
+And the process of defining this ideal requires us to translate a physical piece of wood into
+an abstract polynomial equation.
+Walk us through that translation.
+How do you turn a hinge into math?
+You start with the most basic property of a hinge.
+A door swings on a fixed pivot point, which means its outer edge traces an arc.
+It moves in a circle.
+Right.
+Therefore, the position of any door at any given moment can be described entirely by a
+single swing angle.
+Let's call that angle theta.
+Okay.
+This is high school trigonometry.
+I am tracking.
+Once you have an angle, you can define a coordinate on a circle.
+The x-coordinate of the door's edge is the cosine of theta.
+Let's call that variable C.
+C for cosine.
+Got it.
+The y-coordinate is the sine of theta.
+Let's call that variable S.
+And the fundamental physical truth of any object moving in a circle, dating back to Pythagoras,
+is the identity.
+C squared plus S squared equals 1.
+Right.
+If you square the cosine and add it to the square of the sine, you always get 1.
+It is a perfect circle with a radius of 1.
+The hinge is at the center, the origin.
+The door is the radius swinging around.
+Exactly.
+Now, the paper models a standard interior door with a stop at 90 degrees.
+Let's map out the two places where the door physically stops moving.
+Okay.
+Let's start with the closed state.
+The closed state is when the door is flat against the wall at an angle of 0 degrees.
+At 0 degrees, the cosine is 1 and the sine is 0.
+So the coordinate is 1, 0.
+And the open state is when it swings out and hits the 90-degree stop, like straight out
+into the room.
+At 90 degrees, the cosine is 0 and the sine is 1.
+So the coordinate is 0, 1.
+Now, look closely at those two sets of coordinates, 1, 0, and 0, 1.
+If you multiply the C variable and the S variable together in both of those scenarios, what do you
+get?
+Well, 1 times 0 is 0.
+Precisely.
+The product C times S equals 0 perfectly describes the stops of the door.
+So the author defines what they call the stop ideal using two distinct polynomials.
+What are they?
+The first polynomial is F equals C squared plus S squared minus 1, which just forces the
+door to exist on the physical circle.
+Okay.
+And the second?
+The second polynomial is G equals C times S, which forces the door to be at one of the stops.
+And then the author runs these two polynomials through something called a Grobner basis computation.
+Now, I have to be completely honest with you here.
+When I read the phrase Grobner basis in the source text, my brain initiated an immediate
+panic sequence.
+It's quite intimidating.
+I felt like I was back in a graduate level math seminar that I had accidentally wandered into.
+It is an intimidating term, but the underlying concept is actually quite intuitive.
+Imagine you have a massive tangled knot of yarn.
+There are different strings overlapping, looping around each other.
+And it's impossible to trace a single string from beginning to end.
+A knot of yarn representing a messy system of complex polynomial equations.
+Right.
+A Grobner basis is essentially an algorithmic way to perfectly untangle that knot.
+It transforms a messy, complicated set of polynomials into a highly structured, parallel set of strings.
+Oh, okay.
+The new set has the exact same solutions as the old messy set, but it is organized in a
+way that allows you to easily read the answers.
+So it's basically an untangling machine.
+The author uses a specific computational sorting method called lexicographic order, prioritizing
+the variable C over S, and computes what is known as an S polynomial.
+And they actually walk through the raw algebra in the paper, right?
+They do.
+They combine the leading terms of our circle equation and our stop equation, and the untangling
+machine spits out a brand new polynomial that must be part of the system.
+H equals S cubed minus S.
+Okay.
+So the untangled knot now has three distinct strings, F, G, and H.
+Yes.
+They run a verification check called Bruchberger's Criterion.
+Everything reduces to zero flawlessly.
+And they prove that the Grobner basis is indeed that specific set.
+The math is immaculate.
+Immaculate.
+Wow.
+And from this perfectly untangled system, they calculate the dimension of the quotient ring.
+Okay.
+Stop right there.
+Okay.
+Dimension of the quotient ring.
+What does that mean in relation to our wooden door?
+In algebraic geometry, calculating the dimension of a quotient ring is a way of measuring the
+size or the degrees of freedom of a geometric space defined by equations.
+That still sounds a bit abstract.
+In this specific zero-dimensional case, calculating the dimensions simply counts the exact number
+of distinct points where the equations intersect.
+It counts the solutions.
+It counts the stops.
+Yes.
+And when the author calculates the dimension of this quotient ring, the math spits out the
+number four.
+Wait.
+Hold on.
+The dimension is four.
+Four distinct points.
+But, I mean, a door only has two stops.
+It hits the door frame when it's closed at 1, 0, and it hits the 90-degree stopper on the
+floor when it's open at 0, 1.
+That is two physical locations.
+Where on earth is the math finding four points?
+The untangled equations spit out our two real doors, yes.
+But they also spit out two additional coordinate pairs.
+Negative 1, 0, and 0, negative 1.
+What does that even mean in physical reality?
+A cosine of negative 1?
+A sine of negative 1?
+This is perhaps my favorite part of the entire paper.
+Corollary 4.3.
+The ghost doors.
+The ghost doors.
+It genuinely sounds like a horror movie for architects.
+It is brilliant.
+Let's map these coordinates to physical space.
+The point negative 1, 0 means the door has swung 180 degrees backward.
+Backward?
+Yes.
+It has swung directly through the solid wall of the room and is pointing into the adjacent
+room.
+And 0, negative 1?
+That is a door that has swung 270 degrees.
+Or, depending on your spatial orientation, it has swung straight down, clipping entirely
+through the solid floor.
+It's exactly like a video game glitch.
+Have you ever played an open world game where the collision detection code fails and an NPC
+just keeps walking backward, passing directly through a brick wall and disappears into the
+void beneath the map?
+Yeah, that is the perfect analogy.
+Because pure mathematics does not know what a wall is.
+It does not know what a floor is.
+Polynomial equations only see what mathematicians call the algebraic closure.
+Meaning they only see the math part?
+They see the entire infinite, unbroken 360 degree circle.
+They fundamentally do not understand physical inequalities.
+Physical inequalities being the rules of reality.
+Like, matter cannot pass through other matter.
+In mathematical terms, our physical wooden door is heavily restricted by the inequalities
+C is greater than or equal to 0, and S is greater than or equal to 0.
+Because it can only open outward into the room.
+Right.
+The door can only legally exist in the positive upper right quadrant of the circle, but polynomials
+don't do greater than or equal to.
+They only understand equals.
+Wow.
+So, the equations forcefully complete the circle, and in doing so, they conjure these
+two phantom doors, these ghost doors, haunting the negative space of your house.
+I am fascinated by this because it highlights a massive flaw in how we trust math.
+You try to use the most perfect language we have, algebra, to define a simple piece of
+wood, and the math insists on creating ghosts to balance its own ledgers.
+And those ghosts actively mess up the rest of the calculations.
+The author does a secondary calculation called a resultant finding, proposition 4.4, the
+elimination and the doubled closure.
+Oh, right.
+The resultant.
+Let's unpack how the ghosts ruin the math here.
+A resultant is a mathematical tool used to eliminate variables.
+The author calculates the resultant of our two main polynomials, f and g, with respect
+to the cosine variable, c.
+Okay.
+They set up a complex matrix called a Sylvester matrix, take the determinant, and the answer
+they extract is s squared times s squared minus 1.
+Okay.
+I am trusting you on the algebra.
+What does s squared times s squared minus 1 mean for the physical door?
+Well, the true elimination generator, the one that defines the physical stops cleanly on
+the y-axis, is just that third string from our Grosvenor basis we talked about, s cubed
+minus s.
+Right.
+That equation only vanishes to the first order at s equals 0, meaning it counts the
+zero point exactly once.
+But the resultant is different.
+Yes.
+The resultant is s squared times s squared minus 1, which factors out to s squared times s minus
+1 times s plus 1.
+Notice that s is squared.
+Okay, so it means the resultant vanishes to the second order at s equals 0.
+Exactly.
+Which means...
+It means that according to the raw algebraic calculation, the closed door is being counted
+twice.
+It is being counted once as the physical door at positive 1, and it is being counted a second
+time as the ghost door at negative 1, because both of those locations have a sign of 0.
+The algebra is literally saying a single closed door is closed twice?
+Yes.
+And the author, in classic dry Flaxseedian fashion, notes this phenomenon with absolute
+academic distance.
+They write,
+The algebra holds that a closed door is closed twice.
+The paper does not support this as a physical thesis.
+The paper does not support this as a physical thesis.
+I mean, because if you tell your spouse to make sure the front door is double closed because
+of its algebraic ghost, they are going to schedule a psychological evaluation for you.
+Exactly.
+So, pure geometry failed to model the simple reality of the stops without summoning ghosts.
+But the stops aren't even the point of the paper.
+What about the space between the stops, the actual ajar space?
+This brings us to a massive hurdle.
+We know where the door stops, but how do you mathematically define the empty space between
+them?
+If closed is 0 and open is 90, ajar is simply the space that is not 0 and not 90.
+But you just said polynomials hate the concept of not.
+They only understand equals.
+That is the fundamental roadblock of algebraic geometry.
+It deals strictly in equations, not in equations.
+You cannot feed the machinery a command that says cosine times sine does not equal 0.
+The Grosvenor bases, the quotient rings, all of it just breaks down.
+So how does the author force the algebraic machinery to accept an inequation?
+They execute a phenomenal piece of mathematical sleight of hand called the Rabinovich trick.
+The Rabinovich trick.
+It sounds like an illegal chess opening.
+How does it work?
+It is remarkably clever.
+You want to study the space where c times s is not 0.
+To convert that inequation into an equation, you invent a brand new, completely imaginary
+variable.
+Let's call it t.
+Okay, we have t.
+You pull t out of thin air, and you would join it to your system with one specific relation.
+You declare that t multiplied by c times s equals 1.
+I see it.
+For those listening, think about this logically.
+If I declare that a new variable, t, multiplied by our door coordinates, c s, must equal exactly
+1, then c s cannot possibly be 0.
+Exactly.
+Because if c s was 0, 0 times anything is 0, it could never equal 1.
+Exactly.
+By insisting that t times c s equals 1, you mathematically guarantee that you are looking
+exclusively at the space where the door is definitely not closed and not open.
+The Rabinovich trick built a mathematical fence that keeps the door away from the stops.
+That is incredibly sneaky.
+It's like tricking a computer program by feeding it a paradox.
+So using this trick, what did they discover about the ajar space?
+They use it to prove Proposition 4.5, the existence of an ajar door.
+They have to prove that this ajar space isn't just an empty void in the math.
+To do it, they physically exhibit a specific, perfectly calculable point.
+The Pythagorean door.
+Yes.
+They set the cosine to exactly 3 fifths, and the sine to exactly 4 fifths.
+Which perfectly satisfies our foundational circle rule, c squared plus s squared equals
+1, because 3 squared is 9, 4 squared is 16, 9 plus 16 is 25, and 25 divided by a common
+denominator of 25 is exactly 1.
+It is a pristine 3-4-5 right triangle mapped onto a hinge.
+And it creates a real, tangible, physical angle.
+If the cosine is 3 fifths, and the sine is 4 fifths, the tangent is 4 thirds.
+If you run the arc tangent of 4 thirds, you get a swing angle of roughly 53 degrees.
+So a door swung open to exactly 53 degrees is the mathematically perfect Pythagorean ajar
+door.
+Though the author is quick to admit they only selected this specific door because the arithmetic
+is exact.
+There is no deep, mystical significance to 53 degrees.
+It just makes the fractions resolve cleanly on paper.
+Of course.
+But establishing that this space exists allows them to move to theorem 4.6, which feels like
+a genuine victory for the author.
+And what happens in 4.6?
+It is a massive victory, mathematically speaking.
+Theorem 4.6 proves that the ajar locus, which is the entire infinite set of all possible
+angles where the door is considered ajar, is not a Zariski closed set.
+Okay, you are going to have to explain Zariski topology to me like I am a golden retriever who
+wandered onto a university campus.
+What does it mean for a set to be Zariski closed?
+Imagine a landscape where the only shapes you are legally allowed to draw are shapes defined
+by polynomial equations.
+You can draw lines, parabolas, circles, isolated points.
+In this specific topological landscape, a set of points is considered closed if, and only
+if, it is the exact, complete set of solutions to a system of polynomials.
+Okay, so a Zariski closed set is just a shape drawn by polynomials.
+Yes.
+Now, the author sets up a complex substitution involving variables u and v, and proves a stark
+reality about our door.
+Which is?
+The ajar space contains an infinite number of points.
+There are infinite microangles between 0 and 90 degrees.
+However, in Zariski topology on a one-dimensional curve like our circle, the only valid closed
+sets are either finitely small sets of isolated points, or the entire infinite circle itself.
+Ah.
+And the ajar space is infinite, but it isn't the whole circle, because it explicitly excludes
+the stops.
+Exactly.
+It is infinite, but missing pieces.
+Therefore, it is mathematically impossible to draw the exact boundaries of the ajar state
+using only polynomial equations.
+The ajar locus is not Zariski closed.
+So, polynomial equations cannot perfectly cut out the ajar state.
+They are fundamentally incapable of describing it without outside help.
+Correct.
+And this revelation allows the author to proudly introduce hypothesis H prime.
+Hypothesis H prime.
+Not to be confused with our original dream from the beginning of the show, hypothesis 2.1.
+Right.
+Hypothesis H prime states simply that the ajar state cannot be cut out by polynomial equations
+alone.
+And the author successfully proves it.
+They won.
+They did a math.
+They absolutely did.
+But notice the meticulous, almost painful compartmentalization here.
+Does proving hypothesis H prime prove hypothesis 2.1?
+No, because H prime is entirely about the limitations of polynomial equations, and 2.1 was about Boolean
+logic combinations of English words like closed and open.
+Exactly.
+The author refuses to blur the lines.
+They write,
+The paper is not in a position to say that hypothesis H prime implies hypothesis 2.1.
+No bridge theorem between them is offered.
+Wow.
+Proving that geometry can't define ajar does not magically mean that Aristotelian logic can't
+either.
+It's so tragic.
+I am honestly laughing at the author's absolute refusal to take a win.
+They succeeded at something incredibly difficult that they didn't actually set out to do.
+They meticulously note that it's a completely different sentence from what they wanted to
+prove, and they refuse to feel any joy about it.
+They are very firm about it.
+The paper supports hypothesis H prime.
+The paper does not support hypothesis 2.1.
+The paper regards these as distinct sentences.
+It is brutally, beautifully honest.
+It is the absolute pinnacle of academic integrity.
+But since they have already built this massive geometric apparatus, they decide to stick around
+to section 5 and ask a very human, very relatable question.
+If a door is ajar, exactly where is it the most ajar?
+Where is peak ajarness?
+It's a highly valid philosophical question.
+If ajar is an intermediate state bounded by 0 and 90, where is its true center of gravity?
+To find out, the author devises three different mathematical measures to try and locate the
+peak.
+Three different rulers to measure the exact same piece of wood.
+First, they use the trigonometric measure.
+This one is highly intuitive.
+You take our old friend C as the product of the cosine and sine, and you multiply it by
+two.
+By standard trig identities, this is perfectly equivalent to sine of two theta.
+And if we are looking at a 90-degree swing arc, where does sine of two theta hit its absolute
+maximum value of one?
+Right in the dead center.
+45 degrees.
+Okay, that makes perfect sense to my human brain.
+The door is exactly halfway between open and closed.
+That is peak ajar.
+What's the second measure?
+The second is the chord measure.
+Instead of looking at abstract angles, this looks at literal physical distance.
+If you draw a straight line from the outer edge of the swinging door back to the door frame
+where it rests when closed, that line is a chord.
+Right, like a string connecting the edge to the frame.
+Without getting bogged down in the raw algebra, the author analyzes this distance function,
+essentially tracking C plus S minus one.
+And where does the physical distance reach its mathematical peak?
+It also peaks at exactly 45 degrees, hitting a maximum value of the square root of two
+minus one.
+Okay, fantastic.
+Two completely independent mathematical measures, one based on angular trigonometry, one based
+on physical geometry, agree perfectly.
+45 degrees is peak ajar.
+We have consensus.
+We can all go home.
+Not quite, because the author, unable to leave well enough alone, introduces a third measure,
+the algebraic measure.
+Oh no.
+The polynomials are back.
+They are back.
+The author uses a classic technique from algebraic geometry called a rational parametrization
+of the circle by the half angle.
+Break that down.
+What is a half angle parametrization?
+It is a way to avoid dealing with sines and cosines, which are transcendental and annoying
+to work with algebraically.
+Instead, you introduce a new variable, x, and set it equal to the tangent of exactly
+half the swing angle.
+So x equals tangent of theta divided by 2.
+Got it.
+You are scaling the angle down.
+When you substitute this x back into the foundational equations for the cosine and sine, the trigonometric
+functions disappear.
+And you are left with pure, clean polynomials.
+Nice.
+The author extracts a cubic polynomial that fundamentally describes the ajarness of the door.
+This algebraic measure, which they call mu3, is alpha of x equals x minus x cubed.
+A cubic polynomial, x minus x cubed, which I noted in the paper the author proudly mentions
+has a discriminant of 4, meaning it is square free, meaning the door has no double hinge.
+They are really wringing every single drop of math out of this poor piece of wood.
+They are.
+But the crucial part of this section is finding the maximum value of this cubic polynomial.
+To find a maximum in calculus, you take the derivative of the function and set it to 0.
+The derivative is alpha prime of x equals 1 minus 3x squared.
+And when you set 1 minus 3x squared to 0 and solve for x...
+What happens?
+The critical point is x equals 1 over the square root of 3.
+And when you take that value and push it backward through the half-angle formula to figure out what the actual physical swing angle is...
+Theta equals 60 degrees.
+60 degrees.
+Proposition 5.2.
+The disagreement of maxima.
+The highly rigorous algebraic measure points directly to 60 degrees.
+That is a glaring 15-degree disagreement with the trigonometric and chord measures.
+Wait, the math is literally fighting itself.
+How is that possible?
+Why is there a disagreement when they are measuring the exact same door?
+The author actually explains the mechanism behind this beautifully.
+The peak diverges because the scaling factor between the first trigonometric measure and the third algebraic measure is not a constant number.
+It changes.
+The algebraic measure differs from the trig measure by a dynamic factor of 2 divided by the quantity 1 plus x squared all squared.
+Because that factor actively changes as the door swings open, it physically pushes the mathematical peak further down the arc.
+Exactly.
+The changing denominator acts like a mathematical gravity, pulling the maximum from 45 down to 60.
+Wow.
+The author even goes so far as to factor a massive quartic polynomial, x to the fourth minus 6x squared plus 1, purely to prove exactly why the first measure's peak tracks back to 45 degrees while the cubic stubbornly stays at 60.
+The math is incredibly dense, flawlessly executed, and utterly undeniable.
+So, what does it all mean?
+I ask you this as a listener who just wants to leave my bedroom door ajar so my cat can get to his food bowl.
+Which one is right?
+Is peak ajar 45 degrees, or is it 60 degrees?
+The author's conclusion to this intense calculus battle is incredibly deadpan.
+I'm going to quote it directly.
+Can be walked through by a person of ordinary proportions.
+They built a mountain of calculus, executed rational half-angle parametrizations, and factored quartic equations just to shrug and say, yeah, I mean, you can fit through both of them.
+It is a towering work of art.
+It really is.
+Oh, but it gets better.
+Right after this shrug of a conclusion, there's remark 5.3, the Certificate of Boundedness.
+This part absolutely killed me.
+Explain the certificate.
+The author proves that on the relevant quarter arc of the door's swing, the sum of the cosine and the sine is always bounded between 1 and the square root of 2.
+It's a nice, neat little proof using degree 2 certificates.
+Okay.
+It is a direct nod to a much larger concept in real algebraic geometry called a positivstellensatz argument.
+Okay, let's pause there.
+Positivstellensatz.
+What is that?
+Essentially, a positivstellensatz is a mathematical certificate that guarantees a certain polynomial is always positive on a specific geometric set.
+It's like a formal seal of approval from the universe saying, yes, this equation behaves safely within these boundaries.
+So the author goes out of their way to calculate this highly specific certificate of boundedness for the door.
+Why?
+Does it help prove hypothesis 2.1?
+No.
+Does it help explain the 15-degree disagreement?
+No.
+Then why is it in the paper?
+The author explicitly states that these bounds are offered in order that the section may be said to contain a certificate.
+Put it in just to have it.
+It's pure malicious compliance with academic formatting.
+Did you include a certificate of boundedness in your geometry paper?
+Yes.
+Please see section 5.3.
+It means absolutely nothing to the physical piece of wood.
+It perfectly highlights the disconnect between the conceptual tools and the physical subject.
+The tools of algebraic geometry are so powerful, so inherently hungry for data, that they will autonomously generate proofs, bounds, and certificates out of thin air, even if those proofs are completely, utterly useless to the reality of the object being studied.
+Speaking of mathematical tools escalating wildly out of control, we need to talk about what happens when you have more than one door, because a door rarely exists in isolation.
+Indeed.
+We must move from the study of a single isolated door to a real-world architectural scenario.
+A hallway.
+The paper scales up the entire stop ideal to map a corridor containing n number of doors.
+This is theorem 6.1, the corridor count.
+To map multiple doors simultaneously, the math scales up using a mechanism called tensor products over a field.
+Okay.
+A tensor product.
+For those of us who aren't quantum physicists, what exactly is a tensor product doing here?
+Think of a tensor product as a way of cross-multiplying entire spaces of reality.
+If you have door A, it has its own set of mathematical rules and states.
+If you have door B, it has its own states.
+Right.
+A tensor product doesn't just add them together.
+It multiplies every single possible state of door A against every single possible state of door B, creating a massive combined matrix of every conceivable configuration.
+So if you calculate the dimension of a tensor product, you are multiplying the dimensions of its individual factors.
+Exactly.
+Now, remind me, what was the dimension of a single door in our algebraic model?
+It was four.
+Because we had the two real physical stops and the two mathematical ghost doors that swung through the walls.
+Right.
+So if you have a corridor with n doors, the dimension of that entire hallway becomes four to the power of n.
+The mathematical variety defining that hallway possesses exactly four to the n theoretical configurations.
+Let's do the math on a totally normal everyday hallway, say a standard hotel corridor with just 10 doors.
+Four to the 10th power.
+That is exactly 1,048,576 theoretical configurations.
+The math generates over a million distinct states for a tiny 10-door hallway.
+Over a million states.
+But, I mean, how many of those are real?
+How many of those configurations don't involve a mathematical ghost door clipping through a physical wall?
+For a single door, only two of the four algebraic configurations are physically admissible in reality.
+The real open state and the real closed state.
+Okay.
+So for a corridor of n doors, the number of admissible non-ghost configurations is simply two to the power of n.
+So for our 10-door hotel hallway, two to the 10th is, wait, 1,024?
+Yes.
+Out of over a million theoretical configurations generated by the tensor products, only 1,024 are physically admissible in our universe.
+That means the proportion of real configurations drops exponentially as you add doors.
+It is a ratio of 2 to the negative n.
+In a 10-door hallway, only roughly 1 in 1,000 configurations is actually real.
+Precisely.
+That means 999 out of 1,000 configurations generated by the math involve at least one door clipping through a solid wall or dropping into the floor like a haunted elevator.
+It is an absolute corridor of chaos.
+The math is completely drowning in ghosts.
+The polynomial equations have completely lost the plot of physical reality.
+And the author, ever vigilant against the misuse of their work, immediately slaps a stern disclaimer on this ratio.
+What do they say?
+They write,
+The statement is a ratio of integers and is not a probability, and the paper does not support its use as one.
+You cannot go to Vegas and bet on the ghost doors appearing in your hotel hallway.
+The author expressly forbids it.
+But what is really fascinating here, from a purely algebraic standpoint, is the computational cost of navigating this haunted hallway.
+The author compares two distinct logical scenarios and the polynomial burden required to process them.
+Let's run through them.
+Scenario A, writing a mathematical formula to express that every single door in the corridor is a jar.
+Scenario B, writing a formula to express that at least one door in the corridor is a jar.
+If you were just guessing, which one is harder for the math to handle?
+Intuitively, you would think every door is computationally heavier, because it involves more doors actively doing a thing.
+Right.
+But algebraically, the mechanism works in the exact opposite way.
+To write a formula for every door is a jar, you can simply use the Rabinowitz trick we discussed earlier,
+group all the door coordinates together into one massive multiplied term,
+and set that term against a single new variable.
+So you only have to adjoin one single variable, T, to the whole system.
+The computational cost is relatively light.
+Exactly.
+But to express at least one door is a jar...
+That's harder.
+That requires computing a union of n different, entirely separate conditions.
+Door 1 is a jar, or door 2 is a jar, or door 3 is a jar, and so on.
+Oh, I see.
+To express a massive logical union algebraically, you cannot just group them.
+You are forced to adjoin a separate, brand new variable for every single door in the corridor.
+It triggers a massive polynomial explosion.
+It is vastly more computationally expensive.
+It takes infinitely more mathematical processing power to find one open door than to declare them all open.
+And the author's commentary on this computational burden is just chef's kiss.
+Oh, it's wonderful.
+They note that this massive algebraic exhaustion to figure out if just one door is open is faithful to experience.
+It is brilliant.
+Anyone who's ever had to walk down a long hotel hallway late at night exhausted,
+pulling on every single heavy handle just to see if one was left unlocked,
+knows exactly what the author means.
+The grueling physical and mental exhaustion of that experience perfectly matches the grueling algebraic cost of the equations.
+The math finally models reality perfectly, but only in the realm of fatigue.
+Okay, we have to bring all of these disparate mathematical adventures together to face the music.
+We are entering the conclusion of the paper, Section 7, The Summary of Evidence.
+The author presents Table 1, a comprehensive matrix showing every single theorem, corollary, and proposition we have just discussed,
+and strictly measures whether it supports Hypothesis 2.1 or Hypothesis H'.
+And what does this grand accounting of evidence look like?
+Almost every single row in the matrix simply says the word, silent.
+The Kripke intuitionistic model.
+Silent.
+The Grubner basis untangling.
+Silent.
+The resultant and the doubled closure.
+The existence of the Pythagorean door.
+The 15 degree disagreement of maxima.
+The tensor product corridor count.
+Silent, silent, silent, silent.
+The author states with typical academic bluntness that the table is arranged alphabetically, so its meaning doesn't falsely depend on numerical weighting.
+Right, they don't want to trip you.
+One single row refutes the main hypothesis.
+One row supports a subsidiary hypothesis that nobody asked for.
+One row explicitly refuses to settle the matter of a Jardinus.
+And the rest of the vast mathematical apparatus is totally, utterly silent.
+The author does defend the silent rows, though, and it breaks my heart a little.
+They say the silent rows have value purely because they are mathematically correct.
+Yes.
+Their value lies in being correct, and the paper does not support the claim that correctness is sufficient grounds for their inclusion.
+It is so deeply self-deprecating.
+They are saying, I did the math perfectly, but honestly, it probably shouldn't be in this document.
+And then we reach section 8.
+Threats to validity.
+This is where the author finally fully addresses physical reality and the immense friction between the ideal mathematical door they built and a real door in a real house.
+Right.
+They list four major existential threats to their own work.
+Let's run through them.
+Threat number one is amazing.
+The threat that reality is messy.
+They write,
+The door is modeled as a rigid body, and real doors sag, swell in humid weather, and are held by cats.
+Held by cats.
+I love that a multidimensional tensor product analysis of polynomial ideals involving Grosvenor bases and Zariski topologies can be fundamentally threatened by a six-pound house cat deciding to sit in the doorway.
+It is the ultimate triumph of chaotic nature over rigid formal systems.
+Threat number two is a stark critique of the formalization itself.
+The math assumes zero tolerance.
+Right.
+Meaning that algebraically, a door that is open 0.001 degrees is technically just as mathematically a jar as a door open 45 degrees.
+Which is absurd.
+And as the author points out, no normal human being living in a building would agree with that definition.
+If a door is unlatched by a fraction of a millimeter, you don't look at it and say, ah, I'll leave it ajar.
+You push it and say, shut the door properly.
+Threat number three acknowledges the friction between abstract math and physical measurement.
+The polynomials use perfect, rational, or complex numbers.
+But in physical space, we only have measured numbers, which inherently contain human error.
+But it is the fourth threat that is the greatest.
+The absolute existential threat to the entire endeavor.
+I will read it exactly as written.
+Fourth, and most seriously, the paper does not support the hypothesis it was written to support.
+And this threatens the validity of the papers having been written.
+Threatens the validity of the papers having been written.
+The author is seriously suggesting that because the logic failed to prove the dream, perhaps this 14-to-1 monument to overthinking shouldn't exist at all.
+It is a profound crisis of faith on page 8.
+Which culminates in section 9, the actual conclusion.
+I have read thousands of academic conclusions of my career across multiple disciplines.
+But I have never seen one quite like this.
+It's an intentional, repetitive hammering of failure.
+It really is.
+They recount the entire agonizing journey.
+In classical logic, the dream collapsed under the weight of exhaustion.
+In intuitionistic logic, it merely evaded capture by hiding in motion.
+And in polynomial algebra, it became an open set flanked by mathematical ghosts.
+And then, the final hammer blows.
+The author deliberately repeats the central thesis of failure as an act of aggressive academic transparency.
+What do they write?
+They write.
+The paper does not support hypothesis 2.1.
+This sentence is the conclusion of the paper.
+And it's repetition here after the abstract, the introduction, the remark following corollary 2.3.
+They are making absolutely, positively sure that no one, anywhere, can ever accuse them of burying the lead, massaging the data, or hiding their negative results.
+They failed, and they want the world to know they failed with staggering, unassailable mathematical precision.
+It is a truly remarkable document, a testament to the scientific method, even when applied to the absurd.
+So what does this all mean?
+If you've been listening and wondering why on earth someone would factor a quartic polynomial just to find out where a door is most open, let's do a final recap.
+We went on an incredible journey today.
+We really did.
+We took a door, a simple wooden door, and we threw the entire kitchen sink of human logic at it.
+We used classical excluded middle axioms to crush it.
+We used Kripke possible world semantics to watch it swing in a void of uncertainty.
+We used Grosbner bases and real algebraic geometry to untangle it, only to map its ghost counterparts.
+We used Tensor products to build a haunted hotel hallway of a million states.
+And what did we actually learn from all of that?
+We proved that an ajar door is just a door that isn't shut or wide open, and we proved that physical walls exist even when the math completely forgets about them.
+The ultimate takeaway here is a profound lesson in the limits of formal systems.
+Sometimes forcing rigid, hyper-precise mathematical frameworks onto ordinary, fuzzy, imperfect human language doesn't reveal deeper hidden truths.
+Sometimes it just generates endless, maddening complexities.
+You build the multi-million dollar logical particle accelerator, you crack the walnut, and all you get is a bunch of ghosts and a cat sitting in the doorway.
+Speaking of those ghosts, I want to leave you, the listener, with a final thought to mull over.
+Something that builds on the text but pushes just past it.
+Lay it on us. What's the final thought?
+Let's think deeply about those ghost doors from the polynomial equations.
+The math, which we consider our most fundamental, supposedly flawless tool for understanding the universe, inherently demanded the existence of those ghost doors to be complete.
+Right. The algebraic closure required them to exist in order for the equations to balance.
+The mathematical equations viewed our physical reality, the solid walls and the solid floors that physically stop the door, as mere inequalities.
+They viewed reality as petty physical restrictions, cramping the pure, complete mathematical truth.
+The math actively wants the door to swing 360 degrees through the wall.
+It demands it.
+So, here is the provocative question.
+If our most flawless, beautiful mathematical tools naturally map out a wider, grander reality filled with ghosts and treat our tangible, physical world as just a cramped, restricted subset of that truth,
+does math actually model the real world?
+Or are we just living in a physically restricted subset of the math?
+Wow. That actually breaks my brain a little bit.
+Next time you look at a door in your house, just sitting there slightly ajar, ask yourself,
+is the math right and is the ghost door already there, swinging silently through your living room wall?
+I am never looking at my hallway the same way again.
+That is all the time we have for today.
+Thank you for joining us on this deep dive.
+Thank you for joining us on this deep dive.

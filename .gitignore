@@ -16,7 +16,13 @@ cache/
 inventories/source-repos.txt
 
 # Reconstructed analytical corpus
-/corpus/
+/corpus/*
+!/corpus/text/
+/corpus/text/*
+!/corpus/text/*.txt
+!/corpus/supplementary/
+/corpus/supplementary/*
+!/corpus/supplementary/*.txt
 
 # Intermediate transcript inspection reports
 /analysis/unclassified-openings.txt

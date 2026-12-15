@@ -1,0 +1,2330 @@
+So picture your last grocery run.
+Okay, yeah.
+You know, you walked down the aisle,
+you grabbed your usual staples like the bread,
+the soda, the cheese,
+and you paid the exact same shelf price
+that you paid a year ago.
+Right, the price tag didn't change at all.
+Exactly.
+But you walked out to your car,
+you looked at your bags,
+and you just felt this nagging,
+almost invisible sense that you were somehow poorer.
+I mean, I think everyone has been feeling that lately.
+Yeah.
+Today we are doing a deep dive
+into a December 2026 paper by independent researcher Flyxion
+that basically proves you aren't crazy.
+Your money really is vanishing.
+It absolutely is.
+And the mission of this deep dive
+is to give you a brand new vocabulary
+and like a really sharp mathematical lens
+to decode exactly how the modern supermarket
+is quietly engineered to just erase
+the physical value of your food.
+It's a fascinating framework.
+It really is.
+Because whether you're someone
+who tracks every penny on a spreadsheet
+or, you know, you just throw things in your cart out of habit,
+you are paying a massive hidden tax.
+Okay.
+Let's unpack this.
+Let's do it.
+To understand how we are losing value
+without the price tag ever changing,
+we have to fundamentally redefine
+what the word value even means.
+Yes, we really do.
+We have to stop looking at the price of a product
+and start looking at the price of a utility.
+And that shift,
+going from product to utility,
+is the absolute bedrock of Flyxion's paper,
+which is titled
+Commercial Attenuation of Material Utility in Retail Markets.
+It's a bit of a mouthful.
+It is, yeah.
+But it demands that we mentally separate
+the physical reality of a food item
+from, you know,
+the aura of marketing and convenience
+and brand identity that surrounds it.
+Right.
+So the paper introduces this foundational concept
+called material utility.
+If you buy a staple commodity,
+you are buying it to perform a physical job for your body.
+Like actual fuel.
+Exactly.
+Bread supplies food energy.
+It supplies protein.
+It provides physical bulk in the stomach.
+And it serves as a structural surface
+to spread other foods on.
+Yeah, you put butter on it.
+Right.
+And a sweetened beverage supplies hydration
+and it supplies energy in the form of calories.
+These are strictly physical uses.
+Okay.
+And when we measure these uses
+in actual tangible units
+that a human body consumes,
+so kilocalories,
+liters of liquid,
+grams of protein,
+that is what Flyxion means
+by material utility.
+So it's sort of like
+separating the cost of the raw gasoline
+from the cost of the leather seats
+and the fancy cupholders in a car.
+We are zeroing in on just the fuel.
+That's a great way to think about it.
+But I can imagine someone listening
+and thinking, you know,
+isn't it a bit bleak or robotic
+to just view our meals
+as kilocalories in bulk?
+Sure, it sounds very clinical.
+Yeah.
+I mean, food is culture.
+It's comfort.
+It's an emotional experience.
+It's not just pulling up to a gas pump
+to refuel a machine.
+It is deeply cultural
+and Flyxion explicitly states
+that this framework is not designed
+to deny the joy of eating.
+Oh, okay.
+Yeah.
+The paper doesn't argue
+that you shouldn't care
+about a product's taste
+or its status
+or its convenience.
+Those are intangible qualities
+and they absolutely have market value.
+Because people do gladly pay
+for convenience.
+They do.
+The argument is simply
+that these intangible qualities
+are separable
+from the physical quantity.
+They can and they should be
+priced separately in our minds.
+That makes sense.
+Because a consumer
+who is constrained by their income,
+someone who really has to stretch
+a tight budget
+just to physically feed their family,
+they have a fundamental,
+defensible right to ask,
+first and foremost,
+how much of the actual physical substance
+am I getting for my dollar?
+Right, because physical utility
+is the baseline requirement
+for sustaining human life.
+You can't survive on the status
+of a premium brand label.
+Precisely.
+You need the calories.
+So if you don't have a mechanism
+to mathematically separate
+the cost of the fuel
+from the cost of the packaging,
+you are flying blind.
+You have literally no way of knowing
+when you're being overcharged
+for one or the other.
+And Flyxion gives us the math
+to do this.
+There are two core metrics
+introduced here.
+Let's start with the first one,
+which is the retention coefficient
+denoted in the paper
+as rho sub u.
+Yeah, as I was reading through this,
+I realized it's actually
+a very elegant way
+of measuring your dollar's
+survival power.
+I like that, survival power.
+Right, because you look
+at the grocery shelf,
+you find the absolute cheapest version
+of the physical stuff you need,
+let's say,
+the cheapest calories
+or the cheapest volume of liquid.
+Which is your baseline.
+Exactly.
+That cheapest option
+is your baseline.
+Your dollar is operating
+at 100% efficiency there.
+The retention coefficient
+just measures what percentage
+of that baseline purchasing power
+actually survives
+when you choose a different,
+usually more processed product
+on the same shelf.
+That is an excellent distillation.
+The retention coefficient
+is always a number
+between zero and one.
+So if you buy
+the baseline product,
+the coefficient is one.
+You retained all your purchasing power
+for that specific utility.
+Makes sense.
+But if you buy
+a fancier version
+that gives you
+half as much physical stuff
+for the exact same amount of money,
+your coefficient drops
+to 0.5.
+You only retained 50%
+of your dollar's physical power.
+And if a product gives you
+absolutely none
+of that specific utility,
+say you were looking for protein
+and you bought a product
+with zero protein,
+the coefficient is zero.
+Total attenuation.
+Total loss.
+And then the other side
+of that coin
+is what Flyxion calls
+the attenuation index
+or alpha sub u.
+Right.
+Which is just the flip side
+of the retention coefficient.
+It's the multiplier.
+If my retention coefficient
+drops to 50%,
+it means I'm only keeping
+half the value per dollar,
+which mathematically means
+my attenuation index is 2.
+Yes, exactly.
+I am paying exactly twice as much
+for the raw physical material
+compared to the baseline.
+The beauty of the attenuation index
+is how bluntly it exposes
+the premium you are paying.
+If the index is 3,
+you are paying 3 times
+the baseline price
+for the exact same kilocalories
+or the exact same milliliters
+of hydration.
+That is wild
+when you actually calculate it.
+It is.
+But we have to inject
+a crucial caveat here,
+one that Flyxion
+is very careful to emphasize.
+Right.
+The measurement
+versus explanation thing.
+Right.
+Yes.
+Measurement is not
+the same thing
+as explanation.
+Observing a high
+attenuation index,
+basically seeing
+that you are getting
+drastically less
+physical stuff per dollar,
+that does not
+automatically prove
+what economists term
+surplus appropriation.
+Meaning it doesn't
+inherently prove
+corporate malice
+or excess profit margins.
+Exactly.
+Because the physical reality
+of manufacturing
+is complicated.
+It might just
+genuinely cost
+a factory more money
+to produce and package
+a different format.
+The math just flags
+the anomaly.
+It's like it's the smoke detector
+telling you where the heat
+is coming from,
+but it doesn't tell you
+if it's a grease fire
+or just someone burning toast.
+I love that analogy.
+It doesn't assume
+corporate greed
+out of the gate.
+Right.
+A low retention coefficient
+just locates
+the loss of value.
+It gives us a precise
+coordinate on the shelf
+to investigate.
+It could be
+real logistical costs,
+expensive packaging materials,
+or the higher costs
+of serving a niche
+consumer preference.
+So the math
+remains neutral.
+Yes.
+It simply gives
+the consumer
+the power of visibility.
+Okay.
+So now that we have
+this smoke detector,
+the retention coefficient,
+and the attenuation index,
+let's actually walk
+down the grocery aisle
+and see where the alarms
+start going off.
+Let's do it.
+Because the most glaring
+way value disappears
+is right in the physical
+footprint of the item.
+Flyxion categorizes this
+as the subdivision
+of quantity.
+We are talking about
+shrinking package sizes,
+but in a very specific,
+aggressive way.
+This is perhaps
+the most universally
+recognized form
+of commercial attenuation.
+It occurs when
+a staple commodity
+is subdivided
+into much smaller
+packaged units,
+which are then sold
+at a drastically
+higher unit price.
+Right.
+The tiny packages.
+Yes.
+And the paper
+illustrates this
+with a phenomenal
+breakdown of sweetened
+carbonated beverages.
+To do the math,
+we first have to
+establish our baseline.
+Okay.
+Lay it out for us.
+Imagine you are standing
+in the beverage aisle.
+The most economical
+format for delivering
+this specific utility,
+sweetened hydration,
+is typically a standard
+two-liter plastic bottle.
+Let's assign it
+a price of $3.
+Okay.
+$3 for two whole liters.
+If I break that down,
+the baseline unit price
+is $1.50 per liter.
+That is the most efficient
+use of my money
+on this shelf.
+Perfect.
+Okay.
+Keep that $1.50
+per liter in your mind.
+Got it.
+Now, shift your gaze
+a few feet over.
+You see a cardboard
+multi-pack containing
+miniature aluminum cans
+of that exact same beverage.
+Oh, those little
+party cans.
+Exactly.
+Let's say it's a four-pack
+and each can is a tiny
+125 milliliters.
+Okay.
+If you add up the total
+liquid volume of that
+entire four-pack,
+you are only getting
+500 milliliters.
+That is half of one liter.
+Right.
+And the retail price
+for this four-pack
+is $4.
+Wow.
+It's almost insulting
+when you hear the
+per liter breakdown
+out loud.
+It really is.
+I mean, I'm paying
+$4 for half a liter,
+which means to get
+a full liter of liquid
+using those tiny cans,
+I would have to spend
+$8.
+$8 a liter
+compared to the baseline
+of $1.50.
+When we run Flyxion's
+math on this,
+the results are staggering.
+I can imagine.
+The retention coefficient
+of those miniature cans
+relative to the
+two-liter bottle
+plummets to 18.75%.
+Which means over 81%
+of my dollar's
+physical purchasing power
+just vanished
+into thin air.
+It completely evaporated.
+That is insane.
+And if we look at
+the attenuation index,
+it is 5.33.
+You are paying more
+than five times as much
+for the exact same
+formulated liquid.
+Just because
+it's in a tiny can.
+Yes.
+And because the recipe
+is identical,
+this 5.33 multiplier
+applies whether you are
+measuring by fluid volume
+or by the kilocalories
+of food energy
+suspended in that liquid.
+You are paying
+a 500% premium
+for the physical utility.
+Okay, but let's investigate
+that smoke detector, though.
+Going back to Flyxion's rule
+that measurement
+isn't explanation.
+We know this isn't
+necessarily pure price gouging.
+That's right.
+Because a tiny aluminum can
+is a totally different
+physical object
+than a big plastic bottle.
+The physical reality
+of production
+is vastly different.
+Every single one
+of those miniature
+aluminum cans
+requires its own
+manufacturing life cycle.
+Right.
+It has to be formed
+from aluminum sheeting,
+coated internally,
+filled with liquid,
+seamed with a lid,
+and printed with branding.
+That's a lot of steps.
+And then you have
+the secondary packaging,
+the cardboard sleeve
+that groups
+the four cans together.
+The ratio of packaging material
+to actual liquid
+is incredibly high
+compared to a single,
+thin-walled,
+two-liter plastic bottle.
+So they are spending
+a lot more money
+on packaging.
+Absolutely.
+Furthermore,
+the handling,
+shipping,
+and stocking costs
+per milliliter of beverage
+are significantly higher
+for the multi-pack.
+And we also have to factor
+in retail strategy, right?
+Supermarkets frequently use
+the large two-liter bottles
+as loss leaders.
+Yes, they do.
+They will slash the price
+of the big bottle
+just to get foot traffic
+into the store,
+which artificially depresses
+our baseline price
+and makes the gap
+between the bottle
+and the cans
+look even more extreme.
+That's a very valid point.
+So the costs are very real,
+but it forces us,
+you know,
+the consumers,
+to ask a really
+uncomfortable question.
+What exactly are we buying?
+That is the core question.
+Because the liquid
+inside the can
+is mostly water,
+dissolved carbon dioxide gas,
+and cheap industrial sweetener.
+The physical liquid
+costs fractions of a penny.
+Right.
+So that massive premium,
+that 5.33 multiplier,
+is almost entirely
+going toward
+the portion size,
+the tactile novelty
+of holding a tiny can,
+and the sheer convenience.
+It is the convenience
+of not having to
+unscrew a plastic cap,
+pour the liquid
+into a reusable glass,
+and wash that glass later.
+You are paying
+for the immediate
+single-use format.
+Which feels a little absurd
+when you frame it like that.
+You are basically
+buying water
+by the eyedropper
+instead of the gallon,
+just to avoid
+washing a cup.
+It does sound absurd,
+yes.
+But I want to push back
+on this a little,
+because I can think
+of scenarios
+where that convenience
+isn't just laziness.
+You know,
+it is an actual necessity.
+Oh, absolutely.
+Like, what if I live alone?
+A two-liter bottle of soda
+is going to lose
+all its carbonation
+and go totally flat
+long before I can finish it.
+True.
+Or what if I have
+severe arthritis,
+and gripping a heavy,
+wide, two-liter bottle
+to pour a drink
+is physically painful?
+For those specific consumers,
+those tiny cans
+are providing
+a very real,
+necessary utility.
+It's not a luxury,
+it's accessibility.
+That is a crucial distinction,
+and Flyxion
+explicitly acknowledges
+the validity
+of individual portioning.
+Individual,
+subdivided formats
+serve highly
+defensible purposes.
+Okay, good.
+Yeah, they are essential
+for the elderly,
+for people with
+limited mobility,
+for those requiring
+strict medical portion control,
+or simply for small households
+where bulk food
+would spoil and create waste.
+Right.
+A retail market
+that only offered
+massive bulk containers
+would fail
+those populations miserably.
+The extremely low
+retention coefficient here
+is not an accusation
+that the product
+shouldn't exist.
+So it's fine
+for the premium option
+to exist
+as long as it's
+truly an option.
+Precisely the point.
+The systemic danger
+arises when the
+economical option
+is manipulated or removed.
+Oh, I see.
+The convenience premium
+only remains a choice
+as long as the
+two-liter baseline
+is readily available.
+When a retailer
+decides to shrink
+the shelf space
+for the two-liter bottles
+or moves them
+to the bottom shelf
+where mobility-impaired
+shoppers actually
+can't reach them
+or stops stocking them
+entirely to force buyers
+toward the higher margin cans,
+that is when
+the dynamic shifts.
+Wow.
+The optional premium
+transforms into
+a mandatory tax,
+it forces everyone
+including the people
+who do not need
+the subdivided format
+to absorb that
+81% loss
+in purchasing power
+just to acquire
+the liquid.
+So we've established
+they can shrink the box
+to hide the price hike.
+But what really
+blew my mind
+in Flyxion's research
+is that they don't even
+have to change
+the packaging.
+No, they don't.
+They can leave
+the two-liter bottle
+exactly the same size,
+charge you the exact
+same three dollars,
+but quietly erase
+the actual
+physical fuel
+inside of it.
+This is one of the most
+subtly profound
+mechanisms in the paper,
+the removal of a
+utility-bearing ingredient.
+So sneaky.
+It really is.
+It allows the manufacturer
+to drastically alter
+the material utility
+of a product
+while keeping
+its visual footprint,
+its shelf placement,
+and its price
+completely identical.
+The quintessential example
+Flyxion uses here
+is the transition
+from conventional
+sweetened beverages
+to diet or sugar-free variants.
+Yeah, I was working
+through this example
+and it requires
+a total shift
+in how we think
+about diet food.
+Let's look at that
+same three dollar
+two-liter bottle
+of regular
+sugar-sweetened soda.
+Okay, so a standard
+two-liter bottle
+of conventional soda
+contains roughly
+800 to 900
+kilocalories
+of food energy
+derived almost entirely
+from dissolved sugars.
+Right.
+Now look at the diet version
+sitting right next to it.
+It is the same size bottle,
+it carries the same
+brand architecture,
+and it has the exact
+same three dollar
+price tag.
+But the diet version
+relies on high-intensity
+non-nutritive sweeteners.
+It contains
+zero kilocalories.
+So from the strict
+perspective of
+material utility
+for energy,
+the retention
+coefficient is zero.
+Correct.
+I hand the cashier
+three dollars
+and I get zero percent
+of the food energy
+compared to the baseline.
+The energy has been
+entirely erased.
+It's gone.
+But wait,
+if I buy an apple,
+I'm buying hydration,
+I'm buying fiber,
+I'm buying energy,
+products aren't
+just one thing,
+how do we account
+for the fact that
+a diet soda
+still hydrates you?
+You are tapping
+into a vital concept
+Flyxion calls
+the vector of utilities.
+Vector of utilities.
+Yes.
+A product is rarely
+just a single utility.
+It is a vector,
+a mathematical array
+of multiple
+measurable attributes.
+Like a bundle
+of different uses.
+Exactly.
+A beverage
+is a vector
+comprised of
+energy,
+hydration,
+perhaps trace minerals
+and volume.
+When the manufacturer
+formulates a sugar-free cola,
+they are deliberately
+adjusting this vector.
+Right.
+They maintain
+a retention coefficient
+of one
+for hydration
+and volume.
+You are still
+receiving two liters
+of fluid,
+but they drop
+the coefficient
+for energy
+straight to zero.
+They haven't
+destroyed the product,
+they have simply
+changed its physical vector.
+And this is where
+the socioeconomic reality
+of the grocery store
+gets really uncomfortable.
+Because whether
+changing that vector
+is considered an upgrade
+or a defective product
+depends entirely
+on who is pushing
+the shopping cart.
+Yes.
+It exposes
+a massive
+cultural bias
+in how we value food.
+The dominant
+cultural presumption
+in wealthy
+developed markets
+is that removing
+calories
+is an inherent
+improvement.
+Right.
+Diet products
+are marketed
+as premium,
+healthier choices.
+Exactly.
+You get the
+sensory pleasure
+of sweetness
+without the metabolic
+consequence of energy.
+But Flyxion points out
+that for a very
+specific type
+of consumer,
+calories aren't
+a consequence
+to be avoided.
+They're the entire
+point of the purchase.
+Yes,
+they are a necessity.
+If you were a laborer
+doing 12 hours
+of physical construction
+work,
+or if you were
+managing a household
+on a poverty-line
+budget,
+you're relying
+on the sheer density
+of cheap food energy
+in that regular soda
+just to physically
+fuel your body
+through the day.
+To ground this,
+Flyxion cites
+the epidemiological
+research of
+Drewnowski and Specter
+from 2004.
+Okay,
+what did they find?
+Their research
+demonstrates conclusively
+that low-cost diets
+are heavily dependent
+on cheap,
+energy-dense foods,
+particularly sugars
+and fats.
+For the demographic
+relying on this
+cheap energy,
+a zero-calorie diet soda
+is not a premium
+lifestyle upgrade.
+Right,
+it's useless to them.
+It is essentially
+a defective product.
+It is missing
+the core physical utility
+they require.
+That is a bleak way
+to look at a Diet Coke,
+but mathematically
+you can't argue with it.
+You really can't.
+If a low-income worker
+accidentally buys
+the diet soda
+because the labels
+look similar,
+or if the store
+is sold out
+of the regular version,
+their body still requires
+those 840 kilocalories
+to function.
+The requirement for energy
+didn't disappear
+just because the sugar did.
+Exactly.
+Which means they now
+have to spend more money
+on a secondary product
+just to backfill
+the missing calories.
+And Flyxion calculates
+the exact economic damage
+of that backfilling.
+Let's assume
+the consumer
+tries to replace
+those lost kilocalories
+by purchasing
+basic bread,
+which is a relatively
+cheap source of energy.
+Okay, let's do the math.
+If bread costs
+approximately $2
+per 1,000 kilocalories,
+replacing the energy
+missing from that diet soda
+adds a hidden
+secondary cost
+of $1.68.
+So the true cost
+of that diet soda
+for someone
+who actually needed
+the energy
+isn't $3.
+It is $4.68.
+It is a massive
+invisible tax.
+And it happens
+because the market
+enforces this single
+wealthy cultural ordering
+that's the idea
+that calories are bad
+onto a diverse population
+whose members
+have vastly different
+metabolic needs
+and financial realities.
+The market structure
+prioritizes the preferences
+of the demographic
+that views energy
+as a defect
+to be eliminated,
+systematically
+abandoning the demographic
+that views energy
+as a vital resource.
+That is profound.
+So we've seen
+how a manufacturer
+can shrink the volume
+and we've seen
+how they can erase
+the energy.
+Right.
+Now we need to look at
+what happens
+when the supermarket
+steps in
+to do your chores
+for you.
+They transform the food
+before you even buy it
+and they charge you
+an exorbitant premium
+for the privilege.
+We are moving
+into the concept
+of household transformation.
+Yes.
+This mechanism
+exposes how
+the physical properties
+of our food
+are systematically altered
+not to improve
+the consumer's experience
+but to optimize
+the retailer's
+supply chain.
+Okay.
+Give us an example.
+The paper provides
+a deeply illuminating
+comparison between
+a standard loaf of bread
+and a box of
+commercial wheat crackers.
+Yeah.
+I was looking at the
+bread versus crackers
+example and
+my first instinct
+was that the crackers
+are a total rip-off
+just by weight alone.
+They certainly appear to be.
+Because you have
+a 600 gram loaf of bread
+sitting next to
+a 200 gram box
+of crackers
+that both cost $3
+so immediately
+I'm paying the same price
+for a third of the weight.
+But Flyxion points out
+that comparing them
+strictly by mass
+is the wrong way
+to measure it, right?
+Because of the water content.
+Exactly.
+A loaf of bread
+contains a significant
+percentage of water weight
+whereas crackers
+are baked to a very
+low moisture content.
+Right.
+Consequently,
+crackers are much denser
+in calories and fats
+per gram.
+So to perform
+a mathematically fair
+comparison of their
+material utility
+we must adjust
+for food energy
+not just physical weight.
+So when we map out
+the kilocalories
+the $3 loaf of bread
+provides roughly
+1500 kilocalories.
+The $3 box of crackers
+provides about
+900 kilocalories.
+Yes.
+If I calculate
+the retention coefficient
+for the crackers
+based on energy
+I'm keeping 60%
+of my purchasing power.
+I am losing
+40% of my dollar's value
+compared to the bread.
+A 40% attenuation
+of value.
+Now it is crucial
+to recognize
+that a cracker
+is genuinely
+a different physical product
+than a slice of bread.
+Sure.
+It has a crisp texture
+a savory profile
+and specific culinary uses.
+But if we are losing
+40% of our purchasing power
+we have to interrogate
+what that 40% premium
+is actually funding.
+Well bread
+is like playing Tetris
+with round squishy blocks
+that melt after five days.
+It is a logistical nightmare
+for a grocery store.
+It really is.
+And it takes up
+a massive amount
+of volumetric space
+on the truck.
+It gets crushed easily.
+And it is highly perishable.
+Like if it doesn't sell
+in a week
+it grows mold
+and the store
+takes a 100% loss
+on that unit.
+Now apply that logistical lens
+to the box of crackers.
+Crackers are baked dry
+which inhibits
+microbial growth
+and extends
+their shelf life
+from a few days
+to several months.
+Oh right.
+And they are packaged
+in rigid
+rectilinear cardboard boxes
+which means
+they are the perfect
+Tetris blocks.
+They stack flawlessly
+on pallets
+maximizing the cubic volume
+of a delivery truck.
+They don't crush easily.
+So the supermarket
+drastically reduces
+its spoilage risk
+lowers its transportation
+cost per calorie
+and maximizes
+its profit
+per square inch
+of shelf space.
+Exactly.
+The store is charging
+you a 40% premium
+for making their own
+logistical game easier.
+Yes.
+You are paying
+for their efficiency.
+But as a consumer
+you know
+if I'm hosting a party
+and I need a rigid
+dry surface
+to spread cheese on
+a floppy piece
+of soft bread
+isn't going to work.
+I need the physical
+properties of the cracker.
+And that objection
+leads us to one
+of the most profound
+theoretical concepts
+in Flyxion's paper
+household transformation
+denoted mathematically
+as delta T.
+Okay.
+Delta T.
+Okay.
+Economic models
+often treat
+the household
+purely as a site
+of consumption.
+a place where
+products just vanish.
+Flyxion argues
+that the household
+is actually
+a productive system.
+Consumers possess
+the tools
+and the labor capacity
+to perform
+physical transformations
+themselves.
+So if I need
+a rigid low moisture
+surface for my cheese
+I don't necessarily
+have to pay
+the 40% premium
+for the crackers.
+I could just
+take a slice
+of that $3 bread
+and put it in a toaster.
+Precisely.
+The marginal cost
+of toasting
+a slice of bread
+is negligible.
+It requires
+a few minutes
+of ambient time
+and a fraction
+of a cent
+in electricity
+utilizing an appliance
+you likely already own.
+You can transform
+the baseline commodity
+into a highly functional
+approximation
+of the premium
+commercial product.
+But let's be real here.
+A piece of toast
+is not a Ritz cracker.
+They have completely
+different fat contents,
+different leavening agents,
+different mouth feels.
+It is not
+a perfect substitution
+and the text
+is very clear
+on that point.
+A toasted piece
+of bread will not
+last for six months
+in a pantry
+like a commercial
+cracker will.
+Yeah.
+But the comparison
+serves to illustrate
+a much deeper
+sociological erosion.
+The loss
+of compositional literacy.
+Compositional literacy.
+That phrase
+really stuck with me.
+It's the ability
+to look at a
+finished packaged food
+and mentally
+deconstruct it
+into its raw
+baseline ingredients.
+It is the practical
+physical knowledge
+required to generate
+a complex food
+from base substrates.
+Yeah.
+Walk down any
+modern grocery aisle
+and observe how many
+products are sold
+purely on the basis
+of pre-transformation.
+Pre-grated cheese
+in plastic bags.
+Vegetables that are
+pre-washed and pre-chopped
+into plastic clamshells.
+Packets labeled
+taco seasoning.
+Oh, the taco seasoning
+gets me every time.
+Right.
+A consumer sees
+taco seasoning
+and accepts it
+as a distinct
+necessary product.
+Forgetting that
+the home alternative
+is simply mixing
+cumin, chili powder,
+and salt.
+Spices they likely
+already have sitting
+unused in their cabinet.
+We are being trained
+by the market
+to buy the end result.
+The fully assembled
+object instead
+of the ingredients.
+Exactly.
+And when you
+outsource that labor
+to the supermarket
+you aren't just
+paying a convenience fee.
+You are slowly
+dismantling your own
+infrastructure.
+That's a great
+way to put it.
+Because if you
+stop buying
+block cheese
+eventually you throw
+away your cheese grater.
+You stop cooking
+from scratch
+you lose the pantry
+space for raw spices
+and more importantly
+you lose the intuitive
+skill and the physical
+speed to do it.
+That is the insidious
+nature of losing
+compositional literacy.
+What begins
+as an optional
+minor convenience
+like saving
+two minutes
+grating cheese
+slowly calcifies
+into a material
+dependency.
+Wow.
+Once a household
+loses the practical
+knowledge,
+the physical tools,
+or the temporal
+bandwidth to perform
+these transformations
+they occupy
+a structurally
+compromised
+economic position.
+They're trapped.
+They are permanently
+locked into
+purchasing the
+finished
+pre-transformed
+configuration
+regardless of how
+steep the
+attenuation index
+becomes.
+They lose the
+ability to opt out.
+That is a
+terrifying
+loss of leverage
+because if you
+lose 40% of your
+value on the
+crackers
+and you lose
+81% on the
+tiny cans
+it's bad enough
+in isolation
+but these mechanisms
+don't exist in a
+vacuum.
+No, they don't.
+They combine.
+They stack on top
+of each other.
+They compound.
+And Flyxion
+provides a
+hypothetical model
+in Table 4
+to demonstrate
+exactly how
+devastating this
+compounding effect
+can be as a
+raw commodity
+moves through
+multiple stages
+of commercial
+transformation.
+Okay, let's
+trace the
+life cycle
+of a basic
+grain.
+First, the
+manufacturer takes
+the raw
+agricultural commodity
+and transforms it
+into a highly
+specialized baked
+snack product.
+Right.
+Let's say that
+product transformation
+applies a price
+multiplier of
+1.9 for the
+same baseline
+utility.
+We nearly
+doubled the
+price.
+Next, the
+manufacturer decides
+to package this
+snack not in a
+large bulk box
+but in a
+multi-pack of
+single-serve
+individual plastic
+bags.
+Okay, more
+packaging.
+Yes, this
+packaging subdivision
+applies another
+multiplier of
+1.7.
+Then, they wrap
+the product in the
+marketing architecture
+of a premium
+organic lifestyle
+brand.
+The brand
+differentiation
+applies a
+multiplier of
+1.8.
+And finally,
+instead of
+selling it at a
+massive discount
+supermarket where
+margins are thin,
+they distribute it
+to a boutique
+convenience store
+or an airport
+kiosk, which
+applies a distribution
+multiplier of
+2.4.
+So, we have
+1.9
+multiplied by
+1.7
+multiplied by
+1.8
+multiplied by
+2.4.
+The cumulative
+attenuation index
+reaches an
+astounding
+13.95.
+You are paying
+nearly 14
+times the
+baseline price
+for the
+underlying
+physical utility.
+It is
+massive.
+The retention
+coefficient, the
+actual purchasing
+power that
+survives this
+gauntlet,
+shrinks to a
+microscopic 7.2%.
+Almost 93%
+of your dollar
+just went to
+plastic bags,
+advertising, and
+a convenience
+store markup.
+And while 14
+times the price
+sounds extreme,
+none of those
+individual steps
+are unrealistic.
+We see a
+1.7 times
+premium for
+single-serve
+bags all the
+time.
+They are
+entirely plausible
+everyday
+multipliers.
+And this
+compounding
+effect is
+driven by
+incredibly
+robust
+economic
+forces.
+Okay, let's
+talk about
+those forces.
+Flyxion
+anchors this
+in several
+foundational
+economic
+theories.
+The first
+is price
+discrimination,
+drawing
+specifically
+on the
+1996 work
+of
+Deneckere
+and
+McAfee.
+What's
+the core
+premise there?
+The core
+premise of
+price
+discrimination
+is that
+a seller
+wants to
+extract the
+maximum
+possible price
+from every
+single buyer
+based on
+what that
+specific buyer
+is willing
+to pay.
+Right.
+So if I'm
+a billionaire,
+I don't care
+if a snack
+costs 14
+times more.
+I'll just
+buy it.
+But if I'm
+on a strict
+budget, I
+will absolutely
+refuse to
+buy it.
+Exactly.
+So the
+manufacturer has
+to figure out
+a way to
+sell the
+14 times
+premium version
+to the
+billionaire while
+still offering
+a cheap
+version to
+me so they
+don't lose
+my business.
+Exactly.
+They must
+create versions
+of the product
+that automatically
+sort consumers.
+However,
+Deneckere and
+McAfee point out
+a fascinating
+dynamic.
+What is it?
+If the cheap
+version is too
+good, the
+wealthy consumer
+will just buy
+the cheap
+version and the
+manufacturer loses
+the premium
+margin.
+Of course.
+Therefore, the
+most profitable
+strategy is often
+to deliberately
+damage or degrade
+the cheap
+version, making
+it sufficiently
+unattractive that
+the wealthy
+buyer refuses
+to purchase
+it.
+It's like the
+old story of
+the 19th century
+railroads in
+France.
+Yes.
+They literally
+took the roofs
+off the third
+class carriages,
+not because a
+wooden roof was
+that expensive to
+build, but because
+they needed to
+make third class
+miserable enough
+that anyone with
+money would be
+forced to pay for
+a second class
+ticket just to
+avoid the rain.
+That is the
+perfect historical
+parallel.
+In the modern
+grocery store, they
+don't tear the
+roof off, they
+just use friction.
+Friction.
+Right.
+They put the
+economical two
+liter bottle on
+the bottom shelf
+where you have to
+stoop to get it.
+They stock it
+sparsely so it's
+frequently sold out.
+Or they refuse to
+sell it cold.
+Yes.
+Forcing you to
+buy the refrigerated
+premium single
+serve bottle if you
+want to drink it
+immediately.
+They engineer the
+environment to nudge
+anyone who can
+afford it away from
+the baseline.
+And this brings us
+to the second
+economic theory
+Flyxion leans
+on, which explains
+why we don't
+usually notice this
+happening.
+It's a theory of
+shrouded attributes
+from Gabaix's and
+Laibson's 2006
+work.
+In any retail
+transaction, a
+product has salient
+attributes, the
+incredibly obvious
+features that demand
+your attention, and
+shrouded attributes,
+which are obfuscated
+or hidden.
+Right.
+In a supermarket, the
+shelf price is the
+ultimate salient
+attribute.
+The $3 price tag is
+printed in large, bold
+typography.
+It is highly visible
+and consumers are
+highly sensitive to
+it.
+If the price goes up
+to $4, you notice
+immediately and you
+might switch brands.
+But the actual
+physical utility, the
+kilocalories, the
+exact gram weight, the
+retention coefficient, is
+shrouded.
+It's buried in the
+microscopic nutritional
+text on the back of
+the package.
+Or it requires you to
+do mental division in
+the middle of a
+crowded aisle.
+Precisely.
+Because the price is
+salient and the utility
+is shrouded, market
+competition forces
+sellers to keep the
+$3 price tag perfectly
+stable, while they
+quietly cannibalize the
+shrouded utility to
+expand their margins.
+They shrink the
+volume, they remove
+the energy, they
+increase the packaging
+ratio.
+And they rely on the
+fact that discovering
+this utility loss
+requires mental labor.
+Which perfectly sets
+up the third theory,
+search costs, citing
+Salop and Stiglitz from
+1977 and referencing
+David Caplovitz's
+seminal 1963 book,
+The Poor Pay More.
+Yes, the poor pay
+more.
+Because the market
+structurally punishes
+anyone who cannot
+dedicate time and
+cognitive energy to
+comparing prices.
+If a shopper is
+exhausted after a
+10-hour shift, if they
+are rushing to pick up
+children, or if they
+simply lack the
+mathematical fluency to
+instantly calculate
+unit price
+differentials, they are
+going to default to the
+salient packaged
+convenience.
+To just grab what's
+there.
+The supermarket acts
+as a regressive
+sorting algorithm.
+It extracts the
+highest margins, the
+most brutal
+attenuation, from
+the exact populations
+who have the least
+time and energy to
+defend their
+purchasing power.
+Because if we just
+look synchronically at
+a snapshot of the
+shelf today, the math
+says we're fine as
+long as there is still
+a cheap option hiding
+on the bottom shelf for
+the people who are
+desperate enough to
+search for it.
+Right, synchronic
+measurement.
+But this leads us to
+the most terrifying part
+of Flyxion's analysis,
+diachronic change.
+What happens when the
+bottom shelf gets wiped
+out entirely?
+This is the crux of
+the problem.
+We must understand the
+critical difference
+between the synchronic
+presence of a premium
+option and the
+diachronic elimination of
+the baseline.
+Okay, break those down
+for us.
+Synchronic means
+measuring things at one
+specific moment in time,
+looking at the shelf
+today.
+Diachronic means
+measuring how that
+shelf changes across a
+span of time, looking at
+it over five or ten
+years.
+Okay, so if a brand
+introduces a fancy,
+expensive four-pack of
+miniature cans today,
+synchronically, it doesn't
+hurt me at all.
+I can just ignore it and
+keep buying my cheap two-liter
+bottle.
+Correct.
+The introduction of a
+premium tier is not
+inherently damaging if the
+baseline remains intact.
+Right.
+But diachronically, across
+time, what if the
+manufacturer realizes the
+two-liter bottle is
+dragging down their overall
+profit margins?
+What if they slowly phase
+it out?
+Oh no.
+What if the three-dollar
+two-liter bottle completely
+disappears from the market
+and the four-dollar
+four-pack of miniature
+cans becomes the
+absolute cheapest
+available option for
+that beverage?
+Okay, if the two-liter's
+gone and the tiny cans
+are the cheapest thing
+left, wait,
+mathematically that means
+the tiny cans become
+the new baseline.
+Exactly.
+The synchronic math
+resets.
+The retention
+coefficient for those
+tiny cans instantly
+becomes 100% because
+there is no longer a
+cheaper alternative on the
+shelf to compare them
+against.
+Wow.
+If you only look at the
+shelf today, the math
+tells you your dollar is
+perfectly efficient.
+But my dollar is not
+efficient.
+My purchasing power just
+got annihilated.
+I'm now forced to pay
+$8 a liter for something
+that used to cost me
+$1.50.
+This systemic erasure is
+why Flyxion introduces
+a new metric, the
+Displacement Index, or
+D sub U.
+What does that track?
+The Displacement Index is a
+diachronic measurement.
+It tracks the minimum
+obtainable unit price for
+a specific physical
+utility today and
+divides it by the
+minimum obtainable unit
+price from a point in
+the past.
+I see.
+When a baseline product
+is discontinued, the
+Displacement Index spikes
+dramatically above one,
+permanently recording the
+deterioration of your
+purchasing power across
+time.
+This completely exposes the
+flaw in how we measure
+inflation.
+It absolutely does.
+If the government's
+consumer price index, the
+CPI, is just tracking the
+quote-unquote cheapest
+available soda in a
+basket of goods, and the
+cheapest available soda is
+now a tiny premium-priced
+can, the CPI might
+register a modest price
+increase, but it
+completely fails to
+capture the catastrophic
+81% loss of physical
+utility.
+You have hit on a
+profound macroeconomic
+blind spot.
+Aggregate price indices are
+incredibly vulnerable when
+the physical composition of
+the retail assortment
+degrades.
+It's basically invisible to
+them.
+This is the true structural
+definition of shrinkflation.
+It is not merely a chocolate
+bar getting 10 grams lighter.
+It is the diachronic,
+progressive discontinuation
+of budget lines.
+Yeah.
+It is the silent, systematic
+removal of economical
+staples, forcing the entire
+consumer base up the price
+ladder.
+The premium option stops being
+a luxury choice, and it
+becomes the mandatory
+material condition under which
+everyone has to survive.
+Exactly.
+And dealing with this, the
+constantly shifting baselines,
+the reformulations, trying
+to figure out if your bread
+got smaller or if your soda
+lost its calories, it
+requires an exhausting
+amount of mental
+calculation.
+Which brings us to the
+final hidden tax of the
+modern supermarket.
+Section 8 explores
+verification and the
+cognitive burden of
+subsistence.
+The cognitive burden.
+This is where Flyxion
+measures the human
+psychological cost of
+navigating this engineered
+confusion.
+As we've established, the
+cost of making a mistake
+in a grocery store is
+highly asymmetrical.
+What do you mean by that?
+Well, if a wealthy shopper
+accidentally grabs the
+expensive box of crackers
+instead of the bread, or
+the diet soda instead of
+the regular, they absorb
+that $1.68 inefficiency
+without a second thought.
+Their livelihood, their
+ability to pay rent, is not
+threatened by a minor
+utility loss.
+But if you are a poor
+shopper living paycheck to
+paycheck, you cannot afford
+to leak 40% of your
+dollar's value into
+cardboard packaging.
+A measurable loss of
+physical utility is a
+direct threat to your
+household's survival.
+Therefore, the budget-
+constrained shopper is
+forced to constantly
+perform defensive
+computations.
+They have to do the
+math.
+They must actively
+calculate unit prices
+across different package
+sizes.
+They must evaluate
+energy density per
+dollar.
+They must assess the
+spoilage risk of bulk
+items versus the
+stability of processed
+items.
+It's like a second job.
+It is.
+They have to do this
+mental arithmetic for
+dozens of distinct
+items in their cart,
+while surrounded by the
+sensory overload of a
+supermarket environment.
+Flyxion brings in the
+concept of the scarcity
+mindset here, referencing
+the psychological research
+of Mullainathan and
+Shafir.
+It is the idea that
+poverty literally eats
+up your cognitive
+bandwidth.
+The scarcity mindset
+demonstrates that chronic
+financial strain
+monopolizes a person's
+attention.
+The stress of managing
+scarce resources reduces
+the raw cognitive
+processing power, the
+mental RAM that a person
+has available for other
+tasks.
+And the cruel irony of the
+modern supermarket
+assortment is that it
+places the absolute
+heaviest computational
+load on the exact
+demographic that has the
+least mental slack to
+carry it.
+The wealthy shopper can
+afford to skip the math,
+while the impoverished
+shopper is forced to do
+calculus in the aisle just
+to survive.
+It is an asymmetric
+information war.
+Think about the
+logistics of it.
+A corporation changes a
+package size in a
+boardroom.
+They decide to shave 50
+grams off a box.
+Takes them one meeting,
+one localized decision.
+Right.
+But out in the real
+world, millions of
+individual buyers must
+now independently spend
+their own mental energy
+to discover that secret
+change.
+Flyxion quantifies this as
+the verification cost,
+or C sub V.
+How does that work?
+If a manufacturer alters
+a product, and one
+million individual
+shoppers each have to
+spend just 60 seconds
+peering at the label,
+comparing it to the item
+next to it, and
+recalculating the unit
+price to figure out if
+it's a worse deal,
+that is an aggregate
+burden of one million
+minutes of human
+attention.
+And the manufacturer
+doesn't pay for those
+million minutes.
+They don't compensate
+you for your time.
+Exactly.
+The supermarket is a
+uniquely hostile
+environment where the
+cost of maintaining
+accurate, actionable
+knowledge is entirely
+externalized onto the
+consumer.
+It's a hidden cost.
+This verification cost
+appears on no corporate
+balance sheet, it is
+tracked by no government
+inflation index.
+It manifests only in the
+physical and mental
+exhaustion of the shopper
+pushing the cart.
+It's like a software
+company pushing an
+interface update where
+they move all the
+buttons around.
+But instead of just
+being a mild annoyance
+because you can't find
+the settings menu, this
+update literally drains
+your bank account if you
+click the wrong button.
+That's a perfect
+comparison.
+They constantly update
+the grocery store's UI and
+we are forced to pay the
+verification cost with our
+time, our energy, and
+our money.
+It is exhausting by
+design.
+Okay.
+Let's briefly recap what
+this means for your next
+grocery run.
+We started by redefining
+value through material
+utility and the retention
+coefficient, giving you a
+mathematical formula to
+isolate how much
+physical fuel your dollar
+actually secures.
+Right.
+We explored how the
+physical subdivision of
+packaging, like tiny
+aluminum cans, can
+obliterate 81% of your
+purchasing power under
+the guise of
+convenience.
+The convenience tax.
+Exactly.
+Then we looked at how
+quietly erasing calories
+from a product acts as a
+regressive hidden tax on
+laborers who actually rely
+on cheap energy.
+The diet illusion.
+Yep.
+We analyzed how
+supermarkets prioritize
+their own logistics by
+pushing drier, highly
+processed foods, and how
+relying on those
+products slowly degrades
+your own household
+compositional literacy,
+your ability to cook and
+transform food yourself.
+And we saw the compound
+effect of all that.
+And finally, we saw how
+all these shrouded
+attributes compound into
+a massive cognitive tax,
+weaponizing the scarcity
+mindset against the
+poorest shoppers.
+It is a profoundly
+clarifying framework.
+Agreed.
+And as Flyxion notes in
+the paper's objections
+section, acknowledging
+these mechanisms does not
+require us to abandon
+nuance.
+Right.
+It's not a conspiracy
+theory.
+It does not mean that
+packaging costs aren't
+real or that convenience
+has no legitimate market
+value or that reducing
+sugar intake isn't a
+valid public health
+goal.
+The paper is not a
+conspiracy theory.
+It is a diagnostic tool.
+So what does it prove?
+It mathematically proves
+that a corporation's
+logistical efficiency and
+profit margins can become
+entirely decoupled from
+the actual provision of
+physical material
+necessities to the
+public.
+So the next time you walk
+down those brightly lit
+aisles, I challenge you
+to look past the salient
+shelf price.
+Look closer.
+Look at the unit price.
+Look at the physical
+utility.
+Look at the kilocalories,
+the fluid volume, the
+exact gram weight.
+When you place that item in
+your basket, ask yourself,
+are you actually buying
+food?
+Or are you paying for
+aluminum forming,
+corporate logistics,
+cardboard Tetris blocks,
+and a massive externalized
+verification cost?
+It changes how you see
+the store entirely.
+It really does.
+Now we have spent this
+entire deep dive talking
+about physical staples,
+bread, soda, grams of
+protein.
+But I want to leave you
+with a final thought to
+mull over, one that
+expands Flyxion's theory
+beyond the grocery store.
+Okay, I'm curious.
+Consider your digital life.
+If commercial attenuation
+can reduce a dense 600 gram
+loaf of bread to a few
+expensive crackers,
+while keeping the $3
+price tag identical,
+what is happening to
+your digital utility?
+Oh, wow.
+Think about it.
+When a streaming service
+keeps its monthly
+subscription price exactly
+the same, but suddenly
+introduces unskippable
+advertisements?
+Or when a cloud storage
+provider requires you to
+purchase a premium
+subscription tier just to
+access basic features
+that were previously
+included in the baseline?
+Are you experiencing the
+exact same attenuation
+of utility just without any
+physical packaging costs
+to justify the premium?
+The exact same mechanisms.
+Keep a very close eye on
+your baselines, because
+whether it is measured in
+kilocalories on a plate
+or gigabytes on a server,
+the mechanisms of
+displacement are everywhere.
+So,
+the…
+…

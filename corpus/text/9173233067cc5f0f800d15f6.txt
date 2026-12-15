@@ -1,0 +1,661 @@
+So have you ever found yourself just inexplicably captivated by something that is
+entirely useless? Oh, absolutely. All the time. Right. And I don't mean like a guilty pleasure
+television show or, you know, a really catchy pop song that you just can't get out of your head.
+You're talking about something more fundamental? Yeah. I mean, a visceral,
+almost physical attraction to something that literally has no business holding your attention.
+Like the rhythm of a blinking turn signal at a red light that just perfectly locks you into
+this weird trance. Oh, that's a great example. Or the chaotic but strangely soothing sway of a
+tree branch outside your window. Exactly. Or even just the very specific weird syncopated tempo in a
+song that just feels undeniably good in your bones for absolutely no logical reason. You just sit
+there, right? Staring at that turn signal and a part of your brain is quietly feeding you this steady
+stream of dopamine. Just rewarding you for watching a piece of plastic flash amber. Yeah. And it's
+wild because it completely shatters the illusion that we are these entirely rational, purposeful
+creatures. It really does. Because traditionally the overarching narrative in biology and evolutionary
+psychology, for that matter, tells us that our attractions are highly purposeful. Right. They're
+supposed to be functional. Exactly. They are supposed to be finely tuned tools for survival and
+reproduction. Like you are attracted to calorie-dense foods because they keep you from starving.
+Makes total sense. And you are drawn to specific physical traits in a partner because
+historically those traits signaled health and genetic viability. But a blinking turn signal does
+not help you survive a winter. No, it definitely doesn't. And a waving flag does not help you pass on
+your genes. So we are left with this massive biological mystery, right? Why does your brain's reward
+system activate for something so evolutionarily irrelevant?
+And that friction, that specific mystery is the entire mission of this deep dive? Because
+today we are going to challenge everything you think you know about why you like what you like.
+We are going to completely deconstruct it.
+Yeah. We're tearing down the biological and evolutionary origins of attraction.
+And our map for this journey is this incredibly fascinating, highly technical, and honestly
+mind-bending 2026 paper.
+It's by an independent researcher named Flyxion, right?
+Yes, exactly. And the title is quite a mouthful. It's called Self-Triggerable Reward and Motor
+Resonance, a Dynamical Account of Attraction Without Specified Targets.
+Which is a heavy title, but the concepts inside are incredible. We're going to explore three competing
+theories of attraction today, diving really deep into the mechanics of what the author calls
+motor resonance.
+And we're going to unpack some genuinely elegant mathematics, too.
+Yeah. Things like the Adler equation and replicator dynamics. And ultimately, we are going to ask
+whether your deepest preferences are evolutionary mandates, carefully selected over millions of
+years, or just, you know, beautiful, rigid accidents of your own internal biological circuitry.
+I am so ready for this. But before we can fully grasp the radical new theory this paper proposes,
+this third way, we need to establish the baseline.
+Right. We have to understand what this research is actively pushing back against.
+So the paper categorizes the history of evolutionary psychology and biology into two standard models
+of attraction.
+The first one is what the author terms the template class. And this is the dominant textbook idea that
+evolution hardwired a literal, highly specific checklist into your brain over millions of years.
+I always think of the template class as sort of the shopping list theory of evolution.
+Oh, I like that.
+Yeah.
+The shopping list.
+Yeah, because the idea is that our ancestors who survived were the ones who paid attention
+to specific environmental cues. So evolution essentially wrote a shopping list for survival
+and handed it to your DNA.
+Right. Like a symmetrical face might have indicated an absence of parasites.
+Exactly. Or a certain hip-to-waist ratio signaled fertility. Or even just the bright red color
+of a specific fruit signaling high vitamin C and sugar content.
+So evolution encoded those specific physical features into a neural template.
+Right. And when you walk out into the world and see something that perfectly matches the
+dimensions of that template, your brain just rings a bell, releases dopamine, and tells you
+to be attracted to it.
+It is a very clean, comforting narrative, honestly. It assigns a profound, ancient purpose to our desires.
+It really does. But then there's the second standard model the paper details.
+Right. The receiver bias class. And this one shifts the perspective slightly. It suggests that
+evolution didn't necessarily hardwire a checklist for every single thing you find attractive.
+So it's less specific.
+Yeah, exactly. Instead, evolution simply shaped your sensory organs, like the physical structure of your eyes,
+or the acoustic tuning of your ears, to help you survive your specific environment.
+Okay.
+But because your senses are tuned in that very specific survival-oriented way,
+certain random objects out in the world just happen to optimally stimulate those filters by pure accident.
+The classic example I always lean on for the receiver bias theory is the moth drawn to a porch light.
+That is a tragic but perfect illustration.
+It really is. Because the moth did not evolve a psychological love for artificial incandescent bulbs.
+Right. That makes zero evolutionary sense.
+Not at all. What the moth actually evolved was a navigation system. It uses transverse orientation.
+So it keeps the distant light of the moon at a specific angle to its eye so it can fly in a straight line.
+But then humans invented the porch light.
+Exactly. We introduce a light source that is incredibly close.
+So the moth's sensory filter is completely hijacked.
+It's trying to keep this new, extremely bright light at a constant angle.
+Right. And because the light is so close, the moth ends up flying in this endless tightening spiral until it hits the bulb.
+The porch light just happens to perfectly stimulate the moth's pre-existing sensory bias.
+The moth is just a brilliant way to conceptualize it.
+Now, the paper points out something structurally fascinating about both of these older models.
+Oh, the mathematical overlap.
+Yes. Despite their differences, you know, one being a specific evolutionary checklist, the other being an accidental hijacking of sensory filters,
+the template class and the receiver bias class share a critical foundational mathematical overlap.
+Right.
+They are both categorized by the author as motor-independent.
+motor-independent, meaning the equation of attraction has absolutely nothing to do with how the organism's body actually moves.
+That is the crux of it.
+Okay.
+In both of those standard models, the value of an object, the sheer force of your attraction to it,
+depends entirely on the external features of the object itself and how your sensory organs passively receive those features.
+So it's all about the outside world.
+Exactly. Your body's own internal motor dynamics play zero role.
+Your resting heart rate, the natural rhythm of your walking gait, the way your nervous system orchestrates muscle tension and release,
+none of that factors into what you find attractive.
+So the entire process is just a one-way street from the outside world into your brain.
+Precisely.
+You know, I've always liked the lock and key analogy for this.
+The standard theories are basically arguing that your brain is a highly complex lock forged in the fires of natural selection, right?
+And the external object, so the attractive person, the ripe fruit, the specific frequency of a mating call,
+is a uniquely shaped key designed to fit perfectly into the tumblers of your lock.
+You insert the key, you turn it, and the vault opens, flooding your brain with reward.
+Exactly. It makes intuitive sense.
+But if we accept that the lock and key model works, if it explains the fruit and the symmetrical face, why do we even need a third theory?
+Like, what is the glaring blind spot in the standard evolutionary narrative?
+The blind spot is exactly what you brought up in the beginning.
+The blinking turn signal.
+The waving flag.
+The abstract instrumental beat that makes you tap your foot.
+Yeah.
+The lock and key model struggles immensely to explain why we find completely novel, biologically useless things so deeply rewarding.
+Because evolution couldn't possibly have forged a lock for an amber turn signal.
+Exactly.
+And this brings us to the radical counter-hypothesis introduced in the paper.
+The resonance class.
+Okay. Let's get into it.
+The author argues that the standard models fundamentally misunderstand the architecture of the brain's reward system.
+In the resonance class, the reward system does not require an external key.
+Wait, really?
+No key at all.
+It can be reached and fully activated from internal states alone.
+Let me pause you right there because that is a massive paradigm shift.
+You're saying the reward isn't actually contained within the object.
+Right.
+The external object doesn't possess some magical, biologically mandated property that turns the lock.
+Instead, the reward is already sitting inside me.
+And the object is just acquiring value by hijacking my own internal movement patterns.
+It acquires value by tapping into your internal sensorimotor dynamics.
+To really understand this, we have to look closely at the paper's first major proposition, which deals with the concept of the self-triggerable reward.
+Okay. Unpack that for me.
+The text argues that organisms are fundamentally self-triggerable.
+You, as a biological entity, possess the complete physiological capacity to generate a highly rewarding biological state without any external object present in your environment whatsoever.
+Wow. And the paper doesn't just float this as abstract philosophy, right? It anchors it in some intense historical neurobiology.
+Oh, very much so.
+I was reading this section where they bring up intracranial self-stimulation.
+This takes us back to the 1950s, specifically the experiments by James Olds and Peter Milner.
+Right. A cornerstone of neuroscience.
+But it's always felt a bit unsettling to me, to be honest.
+First, they took rats and surgically implanted tiny electrodes directly into the septal area of their brains.
+The deeply embedded reward circuits.
+Exactly.
+Then they put the rats in a Skinner box with a simple lever.
+If the rat pressed the lever, a tiny electrical current would shoot directly into that reward center.
+And the results of those experiments completely shattered the idea that reward must be tied to external survival objects.
+Because rats didn't just enjoy the lever, right?
+They became hopelessly addicted to it.
+They would press the lever thousands of times an hour.
+They would ignore food.
+Even when they were starving, they would ignore water.
+They would literally walk across electrified grids, burning their paws, just to reach the lever to stimulate their own internal reward circuitry.
+The external world, survival, reproduction, sustenance, it entirely ceased to matter.
+Which is terrifying.
+And in addition to the Olds and Milner studies, the paper also cites extensive comparative literature on self-directed sexuality in primates, doesn't it?
+Yes, it does.
+Across numerous primate species, we observe complex behaviors where individuals stimulate their own reward circuits without any need for mate.
+Without any chance of producing offspring.
+Exactly.
+Exactly.
+And without interacting with any object of evolutionary significance.
+They are entirely self-sufficient in accessing their own hedonic states.
+They are essentially bypassing the evolutionary middleman.
+That's a good way to put it.
+If the evolutionary goal is to get the reward, they've figured out a hack to get the reward without doing the evolutionary work.
+But putting my evolutionary biology hat on for a second here.
+Go for it.
+This sounds like a catastrophic design flaw.
+Reward is supposed to be the carrot, right?
+It's the entire motivational architecture that forces an organism to do the brutal, dangerous work of surviving.
+Right.
+Finding food requires energy and risk.
+Navigating social hierarchies requires immense cognitive load.
+Finding a mate requires competition.
+So, if an organism can just eat the carrot without running the race, if we can trigger our own reward circuits internally, wouldn't natural selection aggressively weed that out?
+You'd think so.
+Why would evolution allow a self-triggerable reward system to persist across species?
+It is the ultimate paradox.
+But the author provides a highly nuanced resolution here.
+The theory of motor resonance does not deny the reality of evolution.
+Evolution absolutely built the machinery.
+Natural selection is responsible for the complex architecture of your dopamine circuits, your perceptual systems, and your motor networks.
+So, the hardware has evolved.
+Exactly.
+That underlying machinery is a hard-won adaptation.
+However, the critical distinction the paper demands we make is that the capacity for the rewarding experience exists independently of the specific objects that trigger it.
+So, evolution built a highly generalized multipurpose pleasure machine rather than a highly specific itemized menu of things we're allowed to enjoy.
+Think of it this way.
+The existence of an evolved reward system does not entail that the objects capable of activating it are, themselves, evolutionarily specified.
+Right.
+Evolution gave you the instrument.
+It built the strings, the sounding board, and the keys.
+But it did not write the sheet music for every single song you will ever find beautiful.
+No, I love that.
+The capacity for music exists within the structure of the instrument itself, waiting for anything to come along and strike the right chord.
+I love the piano analogy because it visualizes the mechanics so perfectly.
+So, my nervous system is a grand piano sitting in a silent room.
+My internal states, my breathing, my neural oscillations, my muscle tension are the strings.
+Yes.
+The potential for a beautiful chord is already in there.
+But if we can trigger our own rewards internally, how do external things, a person walking down the street, a song on the radio, or that blinking turn signal, actually end up triggering those internal rewards?
+How does the outside world play the internal piano?
+Exactly.
+This moves us into the actual mechanics of motor resonance.
+The paper introduces a deeply biological concept where observing an external object induces what the author calls a trajectory in your sensorimotor system.
+A trajectory.
+Okay.
+To visualize this, imagine your internal state, all of your physiological metrics at any given millisecond, as a single point moving continuously through a vast multidimensional space.
+Right.
+That movement is your trajectory.
+So, as my heart rate speeds up or my eyes track a movement, that point is drawing a line through my internal state space.
+Yes, exactly.
+The text defines two crucial maps to explain how the outside world influences this internal line.
+First, there's the percept map.
+The percept map.
+When you see a bird flying or hear a rhythmic drum beat, that external sensory signal physically perturbs your nervous system.
+It pushes your internal state along a specific, predictable path.
+That path is the induced trajectory.
+Wow.
+Okay.
+So, just the act of looking at something creates a tiny, invisible ripple of physical movement inside my own body.
+It has to.
+Perception is a physical event.
+That's wild to think about.
+Then we have the second concept, your motor repertoire.
+And what's that?
+Your repertoire is the entire universe of trajectories that your body is physically and neurologically capable of producing on its own.
+Okay.
+So, it encompasses how I walk, how I sway, the rhythms my heart can beat.
+The way your vocal cords can vibrate, all of it.
+The theory of motor resonance states that when an external object induces a trajectory in you through the percept map, sometimes, by pure structural coincidence, that induced trajectory perfectly overlaps with a trajectory that already exists within your internal motor repertoire.
+Okay.
+To bring it back to the grand piano analogy.
+Please do.
+My motor repertoire is all the different chords, scales, and arpeggios the piano is physically capable of playing.
+Exactly.
+When I look at an external object, let's say I'm watching a really skilled, fluid dancer on stage, that visual information enters my eyes and acts like a sound wave hitting my internal piano.
+Right.
+It causes the literal strings inside me to vibrate in sympathy.
+The dancer is playing my internal instrument.
+That is motor resonance.
+It is a stunning way to describe it, but the text is extraordinarily careful to draw a mathematical boundary here, one that is easy to misunderstand.
+Resonance does not equal reward.
+Wait, that feels kind of counterintuitive.
+I know.
+If the external object is playing my internal string so perfectly, shouldn't that inherently feel good?
+Isn't resonance the whole point?
+Not necessarily.
+You can experience massive, overwhelming motor resonance with something deeply unpleasant.
+Oh, really?
+Like what?
+Imagine being trapped in a room with a painfully loud, blaring, repetitive alarm clock.
+Ugh, awful.
+Or watching someone experience a severe, agonizing physical injury.
+Or staring at a harsh strobe light visual pattern that induces vertigo.
+Okay, yeah, those are terrible.
+In all of those scenarios, your body is heavily induced by the external signal.
+Your internal trajectories are violently syncing up with the rhythm of the alarm or the visual strobe.
+Right.
+The resonance, the sympathetic vibration of your internal strings, is incredibly high.
+But the value, the resulting hedonic state, is deeply negative.
+Ah, I see.
+Okay, so resonance is just the strength of the physical connection.
+It's the volume of the chord being struck.
+Exactly.
+But the reward, whether I actually like it, depends entirely on which specific chord is being played.
+Exactly the right distinction.
+Resonance merely measures how strongly the induced trajectory maps onto your physical repertoire.
+Reward measures whether that specific induced trajectory happens to cross into a very specific zone of your state space that triggers a positive dopamine response.
+That makes a lot of sense.
+And this mechanical reality leads to one of the most mind-bending mathematical concepts in the entire paper, the idea of proxy equivalence.
+Proxy equivalence.
+Yeah, when I read this section, I had to put the paper down and just stare at the wall for a minute.
+It's a lot to process.
+It really is.
+If I'm understanding the math correctly, proxy equivalence argues that two completely different physical objects in the real world can be perfectly functionally identical to your brain.
+Mathematically indistinguishable, yes.
+Provided they induce the exact same trajectory in your sensorimotor system.
+Let's flesh this out with a weird example.
+Let's say I find the rhythm of a person walking down the street really attractive.
+Like a very specific confidence strut.
+Okay.
+I watch them.
+It induces a trajectory.
+It hits the reward zone.
+I feel good.
+Now, the next day, I am sitting on a park bench watching a flag waving in a steady wind.
+Totally different object?
+Completely different.
+It has zero biological significance.
+It's not human.
+It's not a mate.
+It's a piece of cloth.
+But if the physical oscillation of that flag waving in the wind perturbs my visual system in a way that creates the exact same internal trajectory,
+the exact same vibration on my internal piano as the person strutting down the street,
+my brain literally cannot tell the difference in terms of the reward it generates.
+They are trajectory equivalent.
+They are merely different mechanical methods of playing the identical internal chord.
+The paper places heavy emphasis on this.
+The external objects are nothing more than proxies.
+Proxies for the internal feeling.
+Exactly.
+What you, as the observer, actually value is the internal induced physiological experience.
+The object is just the environmental tool that happened to get the job done.
+Wow.
+The way we partition the world into things we find beautiful and things we find ugly is not based on an ancient evolutionary ledger of good and bad objects.
+It is based entirely on the idiosyncratic architecture of our own internal instruments.
+Which is a beautiful philosophical thought.
+But if Flyxion is right, we run into a major scientific problem.
+How so?
+How do we actually prove this?
+If a template theorist looks at my attraction to the waving flag, they could just argue, well, the flag happens to mimic a template for the movement of a healthy prey animal.
+Right.
+They could always fall back on that.
+Yeah.
+How do we prove this new resonance theory isn't just the old evolutionary theories dressed up in new poetic language?
+The paper doesn't just leave this as a thought experiment, though, does it?
+No, it doesn't.
+It brings in some heavy, rigorous math to design a literal falsifiable test.
+The author recognized that philosophical arguments wouldn't be enough.
+To mathematically prove that the resonance theory is structurally distinct from the old template models, the paper turns to the mathematics of coupled oscillators.
+Okay.
+Here comes the math.
+Specifically, a foundational piece of nonlinear dynamics known as the Adler equation.
+I am going to need you to hold my hand through the Adler equation.
+Let's break this down so we can all visualize what the math is actually doing.
+Absolutely.
+To visualize the Adler equation, we have to travel back to 1665 to the Dutch physicist Christiaan Huygens.
+Okay.
+1665.
+He was sick in bed, watching two pendulum clocks hanging on the same wooden beam on his wall.
+He noticed something impossible.
+No matter how he started the pendulums, within a half hour, they would always synchronize.
+They would swing together.
+They would swing in perfect opposition to each other.
+Huygens had discovered the concept of coupled oscillators.
+The tiny vibrations from one clock traveled through the wooden beam and nudged the other clock until their rhythms locked together.
+So the wooden beam allowed them to talk to each other.
+Yes.
+Now, the Adler equation describes the exact mathematical conditions required for that synchronization to happen.
+All right.
+Let's map this onto our biology.
+Picture one pendulum as you.
+It represents your internal rhythm, your baseline motor parameter.
+We will call your internal frequency omega.
+Omega is my internal metronome.
+It's my resting heart rate, my natural walking pace, the baseline frequency of my brain waves.
+Omega is me.
+Exactly.
+The second pendulum represents the external object you are observing.
+The blinking turn signal, the strutting person, the musical beat.
+We will call its frequency nu.
+Nu.
+Got it.
+When you perceive the object, your visual or auditory system acts like Huygens' wooden beam.
+It loosely connects your internal pendulum, omega, to the external pendulum, nu.
+Okay.
+I'm with you.
+The Adler equation tracks the relative phase between them.
+It asks, are they swinging together or are they drifting apart into chaos?
+And they don't always sync up, right?
+If I put a fast techno beat next to a slow ticking grandfather clock, they're just going to clash.
+There has to be a specific mathematical zone where they can actually lock together.
+That zone is arguably the most important concept in the paper.
+It is a mathematical band called the Arnold tongue.
+The Arnold tongue.
+It sounds like a geographical feature, but it's a window of synchronization.
+It is a region of parameters where locking occurs.
+If the difference between your internal frequency, omega, and the object's frequency, nu, is small enough,
+specifically if the absolute difference is less than or equal to a coupling constant labeled k,
+your internal rhythm will successfully lock onto the external rhythm.
+Okay.
+You fall into the Arnold tongue and synchronization is achieved.
+This happens in real life all the time.
+If I am walking down the sidewalk by myself, I have my own omega, my own natural pace.
+Right.
+If a friend catches up to me and we start walking together, their footsteps introduce a new frequency.
+New.
+Without either of us consciously deciding to do it, within 30 seconds our footsteps perfectly sync up.
+Exactly.
+The auditory and visual cues of their movement act as the coupling constant, and I fall right into their Arnold tongue.
+The human body is naturally driven toward that kind of phase locking.
+Now, the paper makes a crucial, definitive leap here.
+What's the leap?
+The author hypothesizes that this literal, mechanical phase locking of your internal oscillator to an external rhythm
+is the exact mechanism that generates the reward signal.
+Being in sync mathematically feels physically good.
+The dopamine is released when the pendulums lock.
+Which leads to a mathematical proof in the paper regarding frequency tuning.
+It proves that in this resonance model, the long-term value of an object is strictly based on the difference between its frequency and your internal frequency.
+The reward is a function of the gap between you and the object, not a function of the object existing in a vacuum.
+I understand the mechanics of the pendulums, but I want to push back on how this defeats the old evolutionary models.
+Sure, let's hear it.
+Let's say we run a massive psychological experiment.
+We put 1,000 people in a room, and we find that 90% of them feel an intense, rewarding attraction to a blinking light that flashes exactly 110 times per minute.
+Okay.
+A traditional template theorist would look at that data and say, checkmate, evolution obviously programmed a universal human template for a 110-beat-per-minute rhythm.
+Maybe it mimics a healthy heart rate.
+The template theory wins.
+How does the Adler equation definitively prove them wrong?
+This is where the paper's methodology truly shines.
+To defeat the template theory, the author proposes an ultimate, falsifiable experiment based entirely on the logic of the Adler equation.
+Motor training.
+Motor training.
+We have to remember that in a standard template model, your psychological preferences are entirely independent of your body's motor dynamics.
+Right.
+The lock in my brain doesn't magically change its shape just because I spent the weekend learning how to salsa dance.
+The template is supposed to be hardwired by millions of years of ancestral survival.
+But in the resonance model, your preference is entirely dynamically dependent on your internal motor parameter, omega.
+Ah, I see where this is going.
+So the proposed experiment is this.
+What if we take a subject and we artificially train their body to move at a completely different baseline pace?
+Oh, wow.
+We put you on a specialized treadmill for several weeks, forcing you to walk at a tempo that is 10% faster than your natural gait.
+We use physical training to literally, biologically rewrite your internal metronome.
+We change your omega.
+We physically alter the pendulum inside me.
+According to the rigid mathematics of the Adler equation, if we successfully change your omega, your Arnold tongue must physically shift.
+Because the whole equation shifts.
+Exactly.
+The mathematical band of what you are capable of phase locking onto moves up the spectrum.
+Therefore, your psychological preference for external rhythms should mathematically translate by that exact same amount.
+Mind-blowing.
+If we train your body to walk 10% faster, the musical tempo you find most deeply attractive, the blinking light you find most mesmerizing, should speed up by exactly 10%.
+Oh, that is absolutely brilliant.
+It's a trap for the old theories.
+Because the template model is entirely incapable of accounting for that result.
+Not at all.
+An evolutionary template is fixed.
+Evolving a deep biological preference for a mate's specific hip-to-waist ratio or a certain visual pattern shouldn't change just because I spent a month jogging slightly faster on a treadmill.
+Exactly.
+If my psychological preference shifts in perfect lockstep with my bodily motor training, it definitively proves that the attraction is bubbling up from internal motor resonance, not being handed down by an external evolutionary checklist.
+A template model cannot survive that data without fundamentally rewriting its own core axioms to state that evolutionary templates dynamically track real-time motor systems.
+Which would just be.
+At which point, it has completely collapsed into the resonance model anyway.
+This math is incredibly elegant, but let's drag it out of the laboratory and apply it to the messy real world we all live in.
+The paper heavily extends this framework to things we interact with every single day, right?
+Like rhythm, music, and the way human beings move.
+The application to sound and human movement is where this theory feels most visceral.
+There is robust, independent neurological evidence that heavily supports this direct connection between auditory perception and motor resonance.
+When you place a subject in an fMRI machine and play a musical rhythm for them, even if they are instructed to remain perfectly, completely still, the scans reveal something incredible.
+What do they show?
+The motor regions of their brain, the supplementary motor area, the basal ganglia, they light up like a Christmas tree.
+Wow.
+The brain is aggressively, covertly planning the physical movements required to match the beat, even though the body is stationary.
+Which perfectly aligns with the mimetic hypothesis, right?
+I find this concept endlessly fascinating.
+It's a great concept.
+It's the idea that listening to something is not a passive sensory event.
+When you listen to a jazz musician play a complex trumpet solo, your brain isn't just receiving sound waves.
+No, it's doing so much more.
+It is actually engaging in a microscopic, covert, physical imitation of the precise actions required to produce that sound.
+You are internally tightening your lips, managing your breath, and pressing the valves.
+You are internally playing the trumpet just by hearing it.
+The listener is always an internal performer.
+And when that covert motor simulation hits the sweet spot, when the external rhythm perfectly phase locks into the Arnold tongue of your internal motor repertoire, the resulting emotional response is profound.
+Because of the dopamine.
+Yes.
+We know that peak emotional experiences during music listening are heavily associated with massive sudden releases of dopamine in the striatum, which is the core of the brain's reward system.
+Let's tie this directly to the person listening to this deep dive right now.
+Sure.
+Think about your absolute favorite song.
+The one track that has a groove so deep, it almost feels medicinal.
+Is it possible that the tempo of that song isn't objectively good by any universal standard?
+Right.
+Is it possible that your love for that song is simply because its BPM is perfectly mathematically matched to the baseline frequency of your own resting heart rate or the natural cadence of your walking pace?
+The framework of this paper strongly suggests that your favorite song is simply the one that most effortlessly plays your internal instrument.
+And this dynamic applies just as powerfully to human gait, the physical rhythm of a walking body.
+Oh, this part is fascinating.
+Why do we find a certain person's walk incredibly attractive?
+The evolutionary standard would argue that a specific strut signals genetic fitness, health, or fertility.
+Right, the shopping list again.
+Exactly.
+But the resonance framework predicts something entirely different.
+It's because the oscillatory rhythm of their pelvis and limbs perfectly falls into the Arnold tongue of your own internal locomotor oscillator.
+You are drawn to them because watching them walk induces a trajectory that hits your internal dopamine jackpot.
+Yes.
+And this loops us right back to the flag waving in the wind.
+If the flag happens to physically oscillate in the wind at the exact same mathematical frequency as that attractive person's gait, it triggers the identical internal dopamine release.
+The object itself is irrelevant.
+The resonance is everything.
+But if resonance is everything and our internal strings can be plucked by anything from a human being to a piece of fabric, it introduces a critical behavioral question.
+What's that?
+If we have these potent internal reward loops, and practically anything in the environment can trigger them, why do we like multiple things?
+Oh, I see.
+Or on the flip side, why do we sometimes get hopelessly, rigidly obsessed with just one highly specific thing, ignoring everything else?
+Like, why do I have a diverse, chaotic Spotify playlist with jazz, hip-hop, and classical music instead of just listening to a single 120-beat-per-minute metronome click for the rest of my life?
+That's a very fair question.
+If a metronome perfectly hits my Arnold tongue, why don't I just stare at it all day?
+To solve this, the author introduces Hypothesis 3, which focuses on reinforcement.
+And they model it using a mathematical tool called the Replicator Equation.
+The Replicator Equation.
+This is a classic equation adapted from evolutionary game theory.
+In this context, it basically tracks how your brain allocates its attention based on the rewards it receives from the environment.
+But the linchpin variable in this equation is satiation, which the math labels as C sub K.
+Satiation.
+The concept of getting full or getting bored.
+Precisely.
+Let's look at how the math details concentration and plurality.
+Imagine you interact with something heavily rewarding, like eating a slice of pizza.
+Okay.
+I'm imagining it.
+The first slice is incredible.
+It generates a massive reward signal.
+But every time you eat another slice, the reward diminishes.
+Your physical stomach gets full.
+The dopamine return on investment drops rapidly.
+Right.
+In the language of the Replicator Equation, this means the satiation variable, C sub K, is greater than zero.
+When a reward actively depletes with use, the mathematics of the equation absolutely guarantee a state of plurality.
+Because my brain realizes the pizza well is run dry.
+If I try to eat pizza every single day, the dopamine hit flatlines.
+So I am mathematically forced to seek out a salad.
+Or a steak.
+Exactly.
+The diminishing returns of the physical world literally force me to branch out and seek multiple different objects to keep my reward levels up.
+Diminishing returns make us well-rounded, diverse individuals.
+It is the biological engine of novelty seeking.
+But the paper asks a terrifying mathematical question.
+Uh-oh.
+What if C sub K equals zero?
+What if the reward never, ever drops?
+What if the reward you are experiencing is purely a self-sustaining internal motor pattern?
+A loop in your brain that is triggered by an external object, like a blinking light or a specific musical beat.
+But because observing it doesn't involve consuming physical resources like food, it never depletes.
+Oh, wow.
+There is no physical stomach to get full.
+There is no biological habituation.
+If the reward never drops, then my brain never has a mathematical reason to look for anything else.
+the replicator equation must just break down.
+It doesn't break down.
+It becomes ruthless.
+If C sub K equals zero, the math forces a winner-take-all scenario.
+Oh, man.
+The system violently, aggressively concentrates all of your preference and attention onto one single class of object.
+It becomes a total monopoly of the mind.
+All other interests are mathematically starved of attention until they vanish.
+So, if I have an idiosyncratic, totally weird obsession with a specific obscure genre of music, or a very specific aesthetic that nobody else understands, it didn't evolve for a deep ancestral reason.
+Probably not.
+It was just an initial random historical accident.
+I happened to resonate with it once.
+The internal reward didn't deplete because C sub K was zero.
+And this replicator equation just amplified it, feeding it back into itself until it took over my entire preference system.
+Your most defining idiosyncratic preferences are likely just historical accidents amplified by relentless reinforcement.
+That is wild.
+Which brings us to the final and perhaps most unsettling implication of the paper.
+We are entering the territory of what the author calls the sphexishness trap.
+Sphexishness.
+It sounds like a nonsense word Dr. Seuss would invent, but it represents a deeply profound, almost tragic, biological concept.
+Yes, it does.
+To understand it, I have to tell the story of the digger wasp, because this is where the term originated.
+It is a foundational anecdote in cognitive science and philosophy, usually attributed to Douglas Hofstadter and Daniel Dennett, who are popularizing observations from earlier ethologists.
+Right.
+So the story revolves around a specific insect, the sphex or the digger wasp.
+When it comes time to lay her eggs, the wasp engages in a very elaborate, rigid behavioral routine.
+Very rigid.
+She finds a cricket, attacks it, and stings it in a highly precise way that paralyzes the cricket but keeps it alive.
+Right.
+She then drags the paralyzed cricket to the edge of her burrow.
+She drops the cricket right at the threshold, goes inside the dark burrow to check for any danger or parasites, comes back out, grabs the cricket, and drags it inside to serve as living food for her eggs.
+It is a complex, structured, and presumably highly evolved behavioral loop designed to ensure the survival of her offspring.
+It seems perfectly rational.
+But here's where the glitch happens.
+Decades ago, scientists decided to test the limits of this rationality.
+Of course they did.
+While the wasp was down inside the hole doing her safety check, a researcher took a pair of tweezers and moved the paralyzed cricket just a few inches away from the entrance.
+The wasp comes out, realizes the cricket is not where she left it, finds it a few inches away, and drags it back to the edge of the hole.
+But then she drops it again and goes back inside the hole to do the safety check all over again.
+The movement of the cricket forces the wasp to reset the entire behavioral loop.
+It completely resets.
+And so the scientist waits for her to go inside and moves the cricket again.
+The wasp comes out, finds it, drags it to the edge, drops it, and goes back inside.
+Over and over.
+In the classic telling of the anecdote, the scientist would do this 40 times in a row.
+The wasp never learns.
+She never gets frustrated and just pulls the cricket straight in.
+She is completely, hopelessly trapped in her own behavioral routine, even when the routine has become utterly, objectively useless in the real world.
+Now, I must interject with some necessary academic rigor here, because the paper is extremely careful to cite a 2013 critique by Kaiser,
+which points out that the actual ethological evidence for this specific wasp story is highly contested.
+Really?
+Yes.
+Real digger wasps in the wild often demonstrate much more behavioral flexibility than the 40-time loop suggests.
+The paper is not claiming that animals are pure, unthinking automatons.
+Okay.
+That's good to know.
+What it is arguing is that rigidity, this sphexish tendency to get stuck in a loop, is a mathematically definable regime.
+It is a spectrum of behavior, not an absolute, unavoidable biological law.
+So, the wasp might be a slight exaggeration, but the concept of getting trapped in a behavioral loop is painfully real.
+You see it in humans all the time.
+Oh, absolutely.
+Mindlessly scrolling through a phone long after it stops being enjoyable, staying in destructive relationships because the internal pattern is so deeply worn in.
+How does the mathematics of motor resonance explain this spexish trap?
+The author models this through hypothesis 4, which is weak closure.
+This involves a mathematical battle between two opposing variables.
+On one side of the equation, you have the internally generated reward, how incredibly good the motor resonance feels.
+Okay.
+On the other side, you have a variable called gamma.
+Gamma represents the gain of corrective information from the outside world.
+Basically, gamma is reality's feedback loop.
+So, gamma is reality?
+Reality telling you no.
+It's the universe trying to tell you, hey, this behavior isn't working.
+You are failing.
+Gamma is the scientist moving the cricket.
+It's the universe screaming, stop dragging it to the edge.
+Just pull it in the hole.
+Exactly.
+The paper's mathematical proofs define what they call the persistence regime.
+If your internally generated reward is intensely strong and your gamma, your sensitivity to external reality, is low enough, the organism crosses a critical mathematical threshold.
+And what happens then?
+The behavior becomes functionally completely blind to external failure.
+The internal, self-sustained attractor survives any admissible outcome signal from the environment.
+So, we really do become biological robots stuck in a glitch.
+If something feels good enough internally, my brain just puts its fingers in its ears, closes its eyes, and completely ignores the fact that my behavior is disastrous in the physical world.
+It is worse than a mere glitch.
+The final mathematical proof of the paper delivers a devastating blow to the idea of rationality.
+The trap is driven by the very nature of reinforcement itself.
+What do you mean?
+As you engage in the attractive behavior, the reward doesn't just feel good.
+It actually raises your coupling strength, a variable the math labels as alpha.
+The more you experience the resonance, the stronger alpha gets.
+And mathematically, as alpha increases, it exponentially widens the persistence regime.
+Wait, let me make sure I'm grasping the horror of this.
+The more I like something, the wider the trap gets.
+The very act of liking something, of continuously experiencing that internal resonance, slowly and systematically builds a mathematical fortress around your behavior.
+You aren't just passively ignoring gamma.
+Your internal reward loop is actively fortifying itself against reality.
+Oh, wow.
+The stronger the resonance, the less the outside world matters.
+Until eventually, the outside world cannot penetrate the loop at all.
+You trap yourself.
+That is slightly terrifying, but also incredibly beautiful in a cold mechanical way.
+It explains so much about human obsession and the rigid habits we form.
+Let's synthesize this massive journey we've just been on.
+Good idea.
+We started an hour ago with the standard comforting textbook idea.
+Evolution wrote a master menu, and it gave us a lock and key.
+And our preferences are just us obediently reading off a biologically mandated checklist designed to keep our ancestors alive.
+The world of the template and the receiver bias models, where the object holds all the power.
+But Flyxion's 2026 paper rips that entire paradigm down to the studs.
+Instead, it proposes a world where pleasure and reward are already sitting inside us, a vast internal landscape waiting to be explored.
+Right.
+Our bodies are complex, vibrating instruments generating an internal symphony of rhythms and motor patterns.
+In the outside world, the people we find desperately attractive, the music we love, the swaying trees we stare at, they aren't magical keys holding evolutionary secrets.
+No, they're not.
+They're just environmental accidents trying to hit the right resonant frequencies to make our internal strings vibrate.
+And the paper provides the mathematical framework to prove this through interventions like motor training.
+If we change the tuning of your internal instrument by altering your physical rhythms, the things you find attractive in the outside world will mathematically shift to perfectly match it, destroying the idea of a fixed evolutionary template.
+And if that internal chord rings loudly enough, and the reward doesn't deplete because we aren't consuming physical resources, our own internal math will obsessively lock onto it.
+We build a wall of reinforcement that shuts out the rest of reality, trapping us in a rigid, sphexish loop of our own beautiful making.
+Which leaves us with a profound, almost dizzying reframing of biology and psychology.
+The evolutionary machinery is absolutely real.
+The dopamine, the neurons, the pendulums.
+But the targets, the specific idiosyncratic objects of your deepest affections, were never specified by natural selection.
+So, here's a final provocative thought for you to mull over as you go about the rest of your day.
+Think about your deepest, most visceral attractions.
+Think about your weirdest, most inexplicable obsessions.
+Think about the rigid habits you can't seem to break.
+If the mathematics of motor resonance hold true, none of those things were carefully selected by the ancient fires of evolution to keep you alive.
+They are simply the result of a random external frequency that just happened to wander into your internal Arnold tongue one day, and got permanently, mathematically trapped there.
+So, how much of your identity, your unique tastes, your deepest loves, how much of that is actually you making a conscious choice?
+And how much is just a mathematical echo of the very first rhythm that happened to match your biological metronome?
