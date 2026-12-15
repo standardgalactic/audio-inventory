@@ -1,0 +1,8 @@
+repository	content_profile	discovery_priority	evidence
+standardgalactic/quadrivium	mixed-educational-reference-corpus	low	Owner confirms Great Courses transcripts in cognetics and probable YouTube channel analysis
+standardgalactic/zetetics	academic-reference-extraction	low	Owner confirms extraction of collected third-party academic articles and textbooks
+standardgalactic/academizer	mixed-conversational-reference-archive	low	Owner confirms historical MHTML conversation imports and TXT extraction
+standardgalactic/personalinks	derived-research-corpus-analysis	low	August 2026 Spherepop corpus report documents LaTeX extraction and eight-phase analytical pipeline
+standardgalactic/ring-lang-jetpack	external-software-documentation	low	Owner confirms external project
+standardgalactic/ProText-Analyzer	imported-text-dataset	low	Owner confirms imported project
+standardgalactic/kitbash	mixed-research-corpus	high	Research material and archived conversations

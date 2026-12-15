@@ -1,0 +1,12 @@
+TXT-ONLY DISCOVERY PRIORITIES
+================================================================
+high         690 associations     663 distinct blobs
+normal      3135 associations    2989 distinct blobs
+low        15798 associations   15493 distinct blobs
+
+Total associations: 19623
+Active associations: 3825
+Deferred associations: 15798
+Active distinct blobs: 3610
+Deferred distinct blobs: 15493
+Deferred percentage: 80.51%
