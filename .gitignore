@@ -30,3 +30,5 @@ inventories/source-repos.txt
 # Temporary diagnostics and transcript excerpts
 /screenshot.txt
 /analysis/txt-only-inspection.txt
+
+/analysis/consolidated-transcript-openings.txt
