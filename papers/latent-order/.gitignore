@@ -1,0 +1,10 @@
+
+# Transient LaTeX compilation files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.blg
+*.synctex.gz
