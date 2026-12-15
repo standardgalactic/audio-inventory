@@ -1,0 +1,60 @@
+[1/24] standardgalactic/HYDRA
+  6 commits; 9 matched events
+[2/24] standardgalactic/TARTAN
+  47 commits; 19 matched events
+[3/24] standardgalactic/abraxas
+  232 commits; 6 matched events
+[4/24] standardgalactic/alphabet
+  437 commits; 50 matched events
+[5/24] standardgalactic/antivenom
+  216 commits; 27 matched events
+[6/24] standardgalactic/arcanum
+  85 commits; 4 matched events
+[7/24] standardgalactic/audio-explorer
+  5 commits; 28 matched events
+[8/24] standardgalactic/computation
+  30 commits; 9 matched events
+[9/24] standardgalactic/cosmology
+  54 commits; 3 matched events
+[10/24] standardgalactic/earth-mode
+  4 commits; 5 matched events
+[11/24] standardgalactic/epistemology
+  8 commits; 6 matched events
+[12/24] standardgalactic/flyxion-corpus
+  9 commits; 153 matched events
+[13/24] standardgalactic/guardrails
+  17 commits; 143 matched events
+[14/24] standardgalactic/human
+  27 commits; 4 matched events
+[15/24] standardgalactic/kitbash
+  1528 commits; 174 matched events
+[16/24] standardgalactic/library
+  250 commits; 9 matched events
+[17/24] standardgalactic/memnet
+  71 commits; 48 matched events
+[18/24] standardgalactic/mind-uploading
+  9 commits; 4 matched events
+[19/24] standardgalactic/paracosm
+  1172 commits; 30 matched events
+[20/24] standardgalactic/photonics
+  2 commits; 3 matched events
+[21/24] standardgalactic/playfloor
+  12 commits; 24 matched events
+[22/24] standardgalactic/spherepop
+  104 commits; 2 matched events
+[23/24] standardgalactic/supercube
+  12 commits; 8 matched events
+[24/24] standardgalactic/userland
+  3 commits; 7 matched events
+
+SUPPLEMENTARY GIT HISTORY
+
+Repositories scanned: 24
+Unavailable repositories: 0
+Historical events: 775
+Distinct historical blobs: 471
+Recording families represented: 102
+
+Output:
+inventories/supplementary-git-history-events.tsv
+inventories/supplementary-git-history-coverage.tsv

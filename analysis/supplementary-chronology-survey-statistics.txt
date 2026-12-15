@@ -2,11 +2,10 @@ SUPPLEMENTARY CHRONOLOGY SURVEY
 
 Recording families: 102
 
-audio-publication-available: 99
-plain-text-publication-only: 1
+audio-publication-available: 100
 timed-transcript-available: 2
 
-Audio publication associations: 141
+Audio publication associations: 142
 Timed transcript publication associations: 146
 Plain-text publication associations: 145
 

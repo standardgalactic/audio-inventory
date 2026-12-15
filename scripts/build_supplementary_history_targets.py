@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import csv
+from publication_identity import publication_key
 from collections import defaultdict, Counter
 from pathlib import Path
 
@@ -40,10 +41,7 @@ for r in partials:
 by_path = defaultdict(list)
 
 for r in media:
-    key = (
-        r["repository"],
-        str(Path(r["path"]).with_suffix("")),
-    )
+    key = publication_key(r["repository"], r["path"])
     by_path[key].append(r)
 
 fields = [
@@ -86,10 +84,7 @@ for member in members:
 
     cid = family_map[source_cluster]
 
-    key = (
-        member["repository"],
-        str(Path(member["source_path"]).with_suffix("")),
-    )
+    key = publication_key(member["repository"], member["source_path"])
 
     for r in by_path[key]:
         register(

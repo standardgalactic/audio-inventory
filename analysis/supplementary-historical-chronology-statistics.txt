@@ -1,0 +1,33 @@
+SUPPLEMENTARY HISTORICAL CHRONOLOGY
+
+historical-git-evidence: 102
+
+EARLIEST 20 RECORDING FAMILIES
+2025-05-11T00:41:01+00:00	2025-05-11T00:48:12+00:00	Playcosm_ Unified Play and Prefigurative Simulations.vtt	standardgalactic/alphabet
+2025-05-11T16:15:27+00:00	2025-05-13T12:23:35+00:00	Ontological Polycompilation and Knowledge Creation Risks - version 2.txt	standardgalactic/alphabet
+2025-05-11T16:15:27+00:00	2025-05-13T12:23:35+00:00	Ontological Polycompilation and Knowledge Creation Risks.txt	standardgalactic/alphabet
+2025-06-06T21:49:55+00:00	2025-06-07T00:43:44+00:00	hierarchical-swarm-piloting.txt	standardgalactic/library
+2025-06-14T14:43:09+00:00	2025-06-14T15:03:00+00:00	Architectural Layers of Reality.txt	standardgalactic/arcanum
+2025-06-15T17:53:50+00:00	2025-06-17T11:23:46+00:00	Entropy, Geometry, and the RSVP Field.txt	standardgalactic/supercube
+2025-06-15T17:53:50+00:00	2025-06-17T11:23:46+00:00	RSVP_ A Universal Semantic Physics Engine.txt	standardgalactic/supercube
+2025-07-10T10:51:38+00:00	2025-07-10T11:49:51+00:00	Entropy_ The Engine of Structure and Time.srt	standardgalactic/kitbash
+2025-07-14T20:24:18+00:00	2025-07-14T20:24:18+00:00	Entropy Flux Metrics.vtt	standardgalactic/alphabet
+2025-07-15T12:48:21+00:00	2025-07-20T11:20:36+00:00	Rarely Needed Protocols_ Myth, Technology, and Moral Choice.txt	standardgalactic/kitbash
+2025-07-15T12:48:21+00:00	2025-07-20T11:20:36+00:00	Societal Mesh Organs_ Civilizational Memory Infrastructure.txt	standardgalactic/kitbash
+2025-07-16T12:46:15+00:00	2025-07-16T12:48:47+00:00	Temporality in Recursive Dynamics.txt	standardgalactic/earth-mode
+2025-07-18T10:34:53+00:00	2025-07-18T11:37:57+00:00	Conceptual Frameworks_ Playcosm, SFIP, Yarncrawler, Polycompilation, and BPES.txt	standardgalactic/antivenom
+2025-07-18T10:34:53+00:00	2025-07-18T11:37:57+00:00	Three-Tier Dynamics for Controlled AI Takeoff.txt	standardgalactic/antivenom
+2025-07-20T11:15:37+00:00	2025-07-20T11:22:45+00:00	Time's Geometry_ Beyond Three-Dimensional Time.txt	standardgalactic/kitbash
+2025-07-21T21:10:54+00:00	2025-07-21T21:10:54+00:00	Unusual Ideas & Enigmatic Collaborations.srt	standardgalactic/kitbash
+2025-07-23T21:55:38+00:00	2025-07-27T19:50:15+00:00	Polynomial Algebra_ Vectors, Matrices, and Field Theory.txt	standardgalactic/kitbash
+2025-07-25T12:39:27+00:00	2025-07-26T19:40:47+00:00	Complexity from Constraint - extended.txt	standardgalactic/alphabet
+2025-07-25T12:39:27+00:00	2025-07-26T19:40:47+00:00	Complexity from Constraint.txt	standardgalactic/alphabet
+2025-08-01T23:39:13+00:00	2025-08-02T00:03:36+00:00	Beyond__Thinking_Out_Loud__Unpacking_AI_s_True_Reasoning_and_the_Future_of_Trustworthy_AI.txt	standardgalactic/HYDRA
+
+ANNUAL DISTRIBUTION
+2025 37
+2026 65
+
+UNRESOLVED RECORDINGS
+
+Output: inventories/supplementary-historical-chronology.tsv

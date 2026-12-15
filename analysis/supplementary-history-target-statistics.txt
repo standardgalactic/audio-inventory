@@ -2,8 +2,8 @@ SUPPLEMENTARY HISTORY TARGETS
 
 Recording families: 102
 Families represented: 102
-Publication associations: 442
-Distinct historical target blobs: 431
+Publication associations: 443
+Distinct historical target blobs: 432
 Repositories: 23
 
 PUBLICATION ASSOCIATIONS BY REPOSITORY
@@ -18,9 +18,9 @@ standardgalactic/paracosm: 20
 standardgalactic/TARTAN: 16
 standardgalactic/HYDRA: 9
 standardgalactic/computation: 9
+standardgalactic/library: 6
 standardgalactic/supercube: 6
 standardgalactic/earth-mode: 5
-standardgalactic/library: 5
 standardgalactic/abraxas: 4
 standardgalactic/human: 4
 standardgalactic/mind-uploading: 4

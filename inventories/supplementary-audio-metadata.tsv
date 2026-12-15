@@ -19,6 +19,7 @@ content_hash	repository	source_path	size_bytes	duration_seconds	format_name	code
 6d18d794b18bdb63a0053dc7edb84ad103efaa4d	standardgalactic/guardrails	stack/How_AI_models_deduce_physical_laws.mp3	11947278	2986.740000	mp3	mp3	16000	1	32000		verified-audio-duration
 9008f02c1c47de41bfa57c3cefea88f2c83e86ab	standardgalactic/guardrails	stack/Entropy_and_Agency.mp3	9227262	2306.736000	mp3	mp3	16000	1	32000		verified-audio-duration
 910ba3cd9af72a35721d459ccd53469bbe48e5bf	standardgalactic/guardrails	stack/How_synthetic_media_hacks_human_memory.mp3	13633230	3408.228000	mp3	mp3	16000	1	32000		verified-audio-duration
+97b86d460ca9266afa7c545caa2a4e6c2ce8d6d7	standardgalactic/library	Hierarchical-Swarm-Piloting.mp3	19007517	1887.768000	mp3	mp3	24000	1	80550		verified-audio-duration
 9b5c9fff7e3529c19544c86508e3c57cbc725025	standardgalactic/arcanum	Architectural Layers of Reality.mp3	12969549	1276.536000	mp3	mp3	24000	1	81279		verified-audio-duration
 b7359daa45fb1225d7d635e28f178d80fc41ba4d	standardgalactic/guardrails	stack/Why_AI_code_and_essays_fail.mp3	13508238	3376.980000	mp3	mp3	16000	1	32000		verified-audio-duration
 bad8b650b0ccc10a72b7b71f52fb5dbf85a4730c	standardgalactic/guardrails	stack/Why_AI_Fragility_Is_Geometrically_Inevitable.mp3	12120510	3030.048000	mp3	mp3	16000	1	32000		verified-audio-duration

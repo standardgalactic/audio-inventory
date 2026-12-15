@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import csv
+from publication_identity import publication_key
 from collections import defaultdict
 from pathlib import Path
 
@@ -35,10 +36,7 @@ for r in media:
     }:
         continue
 
-    key = (
-        r["repository"],
-        str(Path(r["path"]).with_suffix("")),
-    )
+    key = publication_key(r["repository"], r["path"])
 
     by_path[key].append(r)
 
@@ -50,10 +48,7 @@ for member in members:
     if cid not in targets:
         continue
 
-    key = (
-        member["repository"],
-        str(Path(member["source_path"]).with_suffix("")),
-    )
+    key = publication_key(member["repository"], member["source_path"])
 
     for r in by_path[key]:
         identity = (

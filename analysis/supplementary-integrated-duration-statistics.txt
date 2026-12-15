@@ -1,14 +1,12 @@
 INTEGRATED SUPPLEMENTARY DURATIONS
 
-published-audio-median: 22 families, 14.71 hours
+published-audio-median: 23 families, 15.23 hours
 timed-transcript-median: 79 families, 49.02 hours
-unavailable: 1 families, 0.00 hours
 
-Supplementary duration: 63.73 hours
-Combined duration: 624.81 hours
+Supplementary duration: 64.25 hours
+Combined duration: 625.33 hours
 
 UNRESOLVED DURATIONS
-hierarchical-swarm-piloting.txt
 
 AUDIO VARIANT REVIEW
 Fixing_AI_Hallucinations_with_TARTAN.txt	1180.584000	1395.382857

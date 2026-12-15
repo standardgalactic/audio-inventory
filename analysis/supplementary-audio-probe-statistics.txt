@@ -1,63 +1,65 @@
-[1/28] stack/Why-data-centers-must-mimic-trees.mp3
+[1/29] stack/Why-data-centers-must-mimic-trees.mp3
   verified-audio-duration 2925.684000
-[2/28] stack/Why_AI_filters_and_the_universe_fail.mp3
+[2/29] stack/Why_AI_filters_and_the_universe_fail.mp3
   verified-audio-duration 2834.136000
-[3/28] stack/The-mathematics-of-hollow-AI-writing.mp3
+[3/29] stack/The-mathematics-of-hollow-AI-writing.mp3
   verified-audio-duration 2339.748000
-[4/28] stack/Context_Sequence_Drives_Massive_AI_Gains.mp3
+[4/29] stack/Context_Sequence_Drives_Massive_AI_Gains.mp3
   verified-audio-duration 2162.952000
-[5/28] stack/Fixed-Point_Causality__The_Universal_Grammar_Unifying_Spacetime.mp3
+[5/29] stack/Fixed-Point_Causality__The_Universal_Grammar_Unifying_Spacetime.mp3
   verified-audio-duration 2992.068000
-[6/28] stack/The_mathematics_of_hollow_AI_writing.mp3
+[6/29] stack/The_mathematics_of_hollow_AI_writing.mp3
   verified-audio-duration 2339.748000
-[7/28] RSVP_ A Universal Semantic Physics Engine.mp3
+[7/29] RSVP_ A Universal Semantic Physics Engine.mp3
   verified-audio-duration 1567.968000
-[8/28] stack/Cómo_la_IA_contamina_tus_recuerdos.mp3
+[8/29] stack/Cómo_la_IA_contamina_tus_recuerdos.mp3
   verified-audio-duration 1185.084000
-[9/28] stack/How_AI_ignores_your_input_to_guess.mp3
+[9/29] stack/How_AI_ignores_your_input_to_guess.mp3
   verified-audio-duration 2847.888000
-[10/28] Fixing_AI_Hallucinations_with_TARTAN.mp3
+[10/29] Fixing_AI_Hallucinations_with_TARTAN.mp3
   verified-audio-duration 1395.382857
-[11/28] stack/Why_data_centers_must_mimic_trees.mp3
+[11/29] stack/Why_data_centers_must_mimic_trees.mp3
   verified-audio-duration 2925.684000
-[12/28] stack/The_neurobiology_of_Lacanian_psychoanalysis.mp3
+[12/29] stack/The_neurobiology_of_Lacanian_psychoanalysis.mp3
   verified-audio-duration 2912.112000
-[13/28] stack/Identity_Is_A_Low_Entropy_History.mp3
+[13/29] stack/Identity_Is_A_Low_Entropy_History.mp3
   verified-audio-duration 1820.628000
-[14/28] stack/Fixing_AI_Hallucinations_with_TARTAN.mp3
+[14/29] stack/Fixing_AI_Hallucinations_with_TARTAN.mp3
   verified-audio-duration 1180.584000
-[15/28] stack/How_AI_models_deduce_physical_laws.old.mp3
+[15/29] stack/How_AI_models_deduce_physical_laws.old.mp3
   verified-audio-duration 2986.740000
-[16/28] stack/How-AI-models-deduce-physical-laws.mp3
+[16/29] stack/How-AI-models-deduce-physical-laws.mp3
   verified-audio-duration 2986.740000
-[17/28] stack/Why_GitHub_Careers_Only_Last_Ten_Years.mp3
+[17/29] stack/Why_GitHub_Careers_Only_Last_Ten_Years.mp3
   verified-audio-duration 2005.236000
-[18/28] stack/How_AI_models_deduce_physical_laws.mp3
+[18/29] stack/How_AI_models_deduce_physical_laws.mp3
   verified-audio-duration 2986.740000
-[19/28] stack/Entropy_and_Agency.mp3
+[19/29] stack/Entropy_and_Agency.mp3
   verified-audio-duration 2306.736000
-[20/28] stack/How_synthetic_media_hacks_human_memory.mp3
+[20/29] stack/How_synthetic_media_hacks_human_memory.mp3
   verified-audio-duration 3408.228000
-[21/28] Architectural Layers of Reality.mp3
+[21/29] Hierarchical-Swarm-Piloting.mp3
+  verified-audio-duration 1887.768000
+[22/29] Architectural Layers of Reality.mp3
   verified-audio-duration 1276.536000
-[22/28] stack/Why_AI_code_and_essays_fail.mp3
+[23/29] stack/Why_AI_code_and_essays_fail.mp3
   verified-audio-duration 3376.980000
-[23/28] stack/Why_AI_Fragility_Is_Geometrically_Inevitable.mp3
+[24/29] stack/Why_AI_Fragility_Is_Geometrically_Inevitable.mp3
   verified-audio-duration 3030.048000
-[24/28] dynamics/The_Geometry_of_Nested_Mental_Bubbles.mp3
+[25/29] dynamics/The_Geometry_of_Nested_Mental_Bubbles.mp3
   verified-audio-duration 2736.431020
-[25/28] stack/How_AI_models_deduce_physical_laws.old.old.mp3
+[26/29] stack/How_AI_models_deduce_physical_laws.old.old.mp3
   verified-audio-duration 2986.740000
-[26/28] stack/El_diseño_feo_de_tu_feed_es_intencional.mp3
+[27/29] stack/El_diseño_feo_de_tu_feed_es_intencional.mp3
   verified-audio-duration 867.420000
-[27/28] stack/Perception_as_physical_constraint_closure.mp3
+[28/29] stack/Perception_as_physical_constraint_closure.mp3
   verified-audio-duration 2811.312000
-[28/28] stack/Why_AI_servers_fail_in_space.mp3
+[29/29] stack/Why_AI_servers_fail_in_space.mp3
   verified-audio-duration 3261.744000
 
 SUPPLEMENTARY AUDIO METADATA
 
-verified-audio-duration: 28
+verified-audio-duration: 29
 
 Inventory: inventories/supplementary-audio-metadata.tsv
 Raw metadata: metadata/supplementary-audio-probes.jsonl
