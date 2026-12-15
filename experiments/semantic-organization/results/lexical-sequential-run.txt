@@ -1,0 +1,65 @@
+
+REPRESENTATION: all-words
+Matrix shape: (12850, 100000)
+Nonzero features: 6578809
+{
+  "representation": "all-words",
+  "eligible_recordings": 840,
+  "segment_count": 12850,
+  "feature_count": 100000,
+  "mean_lexical_coherence_excess": 0.029680937597388785,
+  "median_lexical_coherence_excess": 0.02934511956094369,
+  "positive_lexical_fraction": 0.9928571428571429,
+  "lexical_significant": 772,
+  "neural_significant": 755,
+  "both_significant": 741,
+  "lexical_only_significant": 31,
+  "neural_only_significant": 14,
+  "neither_significant": 54,
+  "pearson_correlation": 0.7117869873509516,
+  "spearman_correlation": 0.6794095513173912
+}
+
+REPRESENTATION: english-stopwords-removed
+Matrix shape: (12850, 100000)
+Nonzero features: 3438086
+{
+  "representation": "english-stopwords-removed",
+  "eligible_recordings": 840,
+  "segment_count": 12850,
+  "feature_count": 100000,
+  "mean_lexical_coherence_excess": 0.037320019332058973,
+  "median_lexical_coherence_excess": 0.03689640195112864,
+  "positive_lexical_fraction": 0.9916666666666667,
+  "lexical_significant": 769,
+  "neural_significant": 755,
+  "both_significant": 742,
+  "lexical_only_significant": 27,
+  "neural_only_significant": 13,
+  "neither_significant": 58,
+  "pearson_correlation": 0.737096012764741,
+  "spearman_correlation": 0.7018005370512956
+}
+	Command being timed: "/home/bonobo/corpus-engine/.venv/bin/python -u experiments/semantic-organization/scripts/lexical_sequential_coherence.py"
+	User time (seconds): 31.00
+	System time (seconds): 1.84
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1170040
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 114
+	Minor (reclaiming a frame) page faults: 455716
+	Voluntary context switches: 1943
+	Involuntary context switches: 79
+	Swaps: 0
+	File system inputs: 270128
+	File system outputs: 5128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
