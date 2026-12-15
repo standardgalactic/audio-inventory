@@ -1,0 +1,92 @@
+Locating stored blobs...
+Located blobs: 2579
+Reference blobs: 2504
+Missing associations: 0
+Candidates: 5
+
+[1/5] Why-data-centers-must-mimic-trees.txt
+  Screened 500/2504
+  Screened 1000/2504
+  Screened 1500/2504
+  Screened 2000/2504
+  Screened 2500/2504
+  Detailed alignments: 12
+supplementary	near-identical	0.999312	0.999541	0.999083	Why-data-centers-must-mimic-trees.txt
+primary	distinct-or-weak-match	0.025673	0.014328	0.123274	Why_predictive_AI_misses_reachable_futures.m4a
+supplementary	distinct-or-weak-match	0.054754	0.044590	0.070921	Why_AI_servers_fail_in_space.vtt
+
+[2/5] Why_data_centers_must_mimic_trees.txt
+  Screened 500/2504
+  Screened 1000/2504
+  Screened 1500/2504
+  Screened 2000/2504
+  Screened 2500/2504
+  Detailed alignments: 12
+supplementary	near-identical	0.999542	0.999656	0.999427	Why_data_centers_must_mimic_trees.txt
+primary	distinct-or-weak-match	0.025673	0.014328	0.123274	Why_predictive_AI_misses_reachable_futures.m4a
+supplementary	distinct-or-weak-match	0.052783	0.042985	0.068368	Why_AI_servers_fail_in_space.vtt
+
+[3/5] The_mathematical_certainty_of_AI_hallucinations.txt
+  Screened 500/2504
+  Screened 1000/2504
+  Screened 1500/2504
+  Screened 2000/2504
+  Screened 2500/2504
+  Detailed alignments: 12
+supplementary	near-identical	0.999876	0.999876	0.999876	The_mathematical_certainty_of_AI_hallucinations.txt
+primary	distinct-or-weak-match	0.037665	0.021200	0.168639	Why_predictive_AI_misses_reachable_futures.m4a
+primary	distinct-or-weak-match	0.049188	0.034342	0.086644	The_mathematical_blind_spot_in_AI_safety.m4a
+
+[4/5] Why-AI-Hallucinates-and-Apps-Hide-Files.txt
+  Screened 500/2504
+  Screened 1000/2504
+  Screened 1500/2504
+  Screened 2000/2504
+  Screened 2500/2504
+  Detailed alignments: 12
+supplementary	near-identical	0.999593	0.999593	0.999593	Why-AI-Hallucinates-and-Apps-Hide-Files.txt
+supplementary	distinct-or-weak-match	0.048937	0.071138	0.037298	Dynamic_programming_from_physics_to_consciousness.srt
+primary	distinct-or-weak-match	0.051215	0.043699	0.061853	Everything_Is_Made_of_Possible_Futures.m4a
+
+[5/5] Why_AI_Hallucinates_and_Apps_Hide_Files.txt
+  Screened 500/2504
+  Screened 1000/2504
+  Screened 1500/2504
+  Screened 2000/2504
+  Screened 2500/2504
+  Detailed alignments: 12
+supplementary	near-identical	0.999593	0.999593	0.999593	Why_AI_Hallucinates_and_Apps_Hide_Files.txt
+supplementary	distinct-or-weak-match	0.048818	0.071022	0.037191	Dynamic_programming_from_physics_to_consciousness.srt
+primary	distinct-or-weak-match	0.041440	0.031746	0.059656	Why_your_brain_believes_deepfakes.m4a
+
+Comparing new candidates pairwise...
+Why-data-centers-must-mimic-trees.txt	Why_data_centers_must_mimic_trees.txt	near-identical	0.994498	0.994498	0.994498
+Why-AI-Hallucinates-and-Apps-Hide-Files.txt	Why_AI_Hallucinates_and_Apps_Hide_Files.txt	near-identical	0.997966	0.997358	0.998575
+
+RECONCILIATION COMPLETE
+Reference comparison associations: 60
+Pairwise comparisons: 10
+Missing reference associations: 0
+	Command being timed: "python3 -u scripts/reconcile_txt_only_candidates.py --classifications inventories/consolidated-residual-classifications.tsv --output-prefix analysis/consolidated-residual"
+	User time (seconds): 59.48
+	System time (seconds): 0.47
+	Percent of CPU this job got: 96%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:02.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 42600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 23359
+	Voluntary context switches: 2805
+	Involuntary context switches: 259
+	Swaps: 0
+	File system inputs: 275008
+	File system outputs: 248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

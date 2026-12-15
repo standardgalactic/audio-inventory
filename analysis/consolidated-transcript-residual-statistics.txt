@@ -1,0 +1,18 @@
+Consolidated TXT associations: 829
+Distinct consolidated blobs: 790
+Previously accounted-for blobs: 779
+Residual associations: 12
+Distinct residual blobs: 11
+
+Residual source repositories:
+    12  guardrails
+
+Residual size distribution:
+     5  5000-150000
+     7  below-5000
+
+Availability:
+     7  locally-available
+     5  retrieval-required
+
+Output: inventories/consolidated-transcript-residuals.tsv

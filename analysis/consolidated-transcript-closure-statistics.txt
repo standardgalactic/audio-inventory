@@ -1,0 +1,9 @@
+CONSOLIDATED TRANSCRIPT CLOSURE AUDIT
+
+Publication associations: 828
+Distinct transcript blobs: 789
+Accounted-for blobs: 789
+Unresolved blobs: 0
+Accounting coverage: 100.000000%
+
+Output: inventories/consolidated-transcript-closure.tsv
