@@ -1,0 +1,18 @@
+EXTERNAL SOURCE SCREENING
+========================================================================
+    84  probable-external-podcast
+    51  probable-external-youtube
+    15  confirmed-external
+
+Total distinct external candidates: 150
+
+REPOSITORY DISTRIBUTION
+    84  standardgalactic/human
+    47  standardgalactic/example
+    12  standardgalactic/codex
+     4  standardgalactic/antivenom
+     1  standardgalactic/agora
+     1  standardgalactic/pacer
+     1  standardgalactic/transcripts
+
+Output: inventories/txt-only-external-sources.tsv

@@ -1,0 +1,78 @@
+DISTINCT BLOB SCREENING
+========================================================================
+  3495  retrieval-required
+   115  known-supplementary-content
+
+FILENAME SIGNALS
+    58  interrogative-title
+    15  explicit-audio-label
+     7  explanatory-title
+
+Novel candidate blobs: 3495
+Candidates with filename signals: 61
+Promising candidates requiring retrieval: 61
+
+PROMISING CANDIDATE FILENAMES
+retrieval-required	standardgalactic/example	What this ＂Doom Debates＂ podcast is about [Pjpgx-n78X8].en.txt
+retrieval-required	standardgalactic/abraxas	How to Kill a Noiselord.txt
+retrieval-required	standardgalactic/abraxas	do-not-read.txt
+retrieval-required	standardgalactic/agora	How to Host a Game.txt
+retrieval-required	standardgalactic/antivenom	Is your Brain a Large Language Model？  Conversation with Prof. William Hahn and Addy Cha [E9QWvmrWPZE].txt
+retrieval-required	standardgalactic/codex	How Positive Thinking Will Set You Free & Help You Achieve Massive Success in Life.txt
+retrieval-required	standardgalactic/codex	How To Be Happy Alone_ The Ultimate Guide On How To Become a Happy and Confident Single, Starting Today.txt
+retrieval-required	standardgalactic/codex	How To Make A Living With Your Writing Books, Blogging and More.txt
+retrieval-required	standardgalactic/codex	How To be Anonymous Online.txt
+retrieval-required	standardgalactic/codex	How to Become a People Magnet by Marc Reklau.txt
+retrieval-required	standardgalactic/codex	How to Get Rich Using Airbnb.txt
+retrieval-required	standardgalactic/codex	How to Learn French in a Year.txt
+retrieval-required	standardgalactic/codex	How to Make a Website for Beginners.txt
+retrieval-required	standardgalactic/codex	Is Your Wi-Fi Free Wi-Fi.txt
+retrieval-required	standardgalactic/codex	Why Does My Book Not Sell_ 20 Simple Fixes.txt
+retrieval-required	standardgalactic/codex	Why I Am Not A Christian.txt
+retrieval-required	standardgalactic/codex	Why I Am Not a Christian - Richard Carrier.txt
+retrieval-required	standardgalactic/compendium	The Physics of Understanding.txt
+retrieval-required	standardgalactic/compendium	how-to-stop-a-noiselord.txt
+retrieval-required	standardgalactic/ephemera	what-makes-processors-fail-EMF-2018-09-02.txt
+retrieval-required	standardgalactic/example	Can GPT o1 Reason？ ｜ Liron Reacts to Tim Scarfe & Keith Duggar [59PTmetkPCY].en.txt
+retrieval-required	standardgalactic/example	Can Humans Judge AI's Arguments [loaT9eAjLv0].en.txt
+retrieval-required	standardgalactic/example	Should we gamble on AGI before all 8 billion of us die？ [5wqVR9NjiII].en.txt
+retrieval-required	standardgalactic/flyxion-corpus	How_Mathematical_Realities_Outgrow_Their_Maps.txt
+retrieval-required	standardgalactic/flyxion-corpus	How_math_blinded_us_to_the_microbiome.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why-Social-Media-Is-Ugly-on-Purpose.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why_Chess_Is_Easier_Than_Laundry.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why_physical_boundaries_define_intelligence.txt
+retrieval-required	standardgalactic/flyxion-corpus	How_AI_ignores_your_input_to_guess.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why_AI_Hallucinates_and_Apps_Hide_Files-large.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why_AI_code_and_essays_fail.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why_AI_servers_fail_in_space.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why_Chess_Is_Easier_Than_Laundry.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why_GitHub_Careers_Only_Last_Ten_Years.txt
+retrieval-required	standardgalactic/flyxion-corpus	The-mathematics-of-hollow-AI-writing.txt
+retrieval-required	standardgalactic/flyxion-corpus	The-mathematics-of-hollow-AI-writing.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why-your-digital-clone-is-not-you.txt
+retrieval-required	standardgalactic/flyxion-corpus	The_Hidden_Curvature_of_Reality.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why_AI_Hallucinations_and_Meritocracy_Align.txt
+retrieval-required	standardgalactic/flyxion-corpus	Why_AI_Replaces_Projections_Not_People.txt
+retrieval-required	standardgalactic/human	How Fascism Actually Happens.txt
+retrieval-required	standardgalactic/human	20240923 - How the World Thinks with Julian Baggini & Andrea Hiott： Beyond Western philosophy Audio podcast.txt
+retrieval-required	standardgalactic/human	20240923 - I Am Because We Are： New approaches to sustainable heritage with Jonathan Doe Audio Podcast.txt
+retrieval-required	standardgalactic/human	20240923 - Knowing & the Known Joint Speech & Consciousness with Fred Cummins & Andrea Hiott Audio Podcast.txt
+retrieval-required	standardgalactic/human	20240923 - Maps are their own territory with Mahault Albarracin and Andrea Hiott Audio Podcast.txt
+retrieval-required	standardgalactic/human	20240923 - Remembering Human Resilience in the age of A.I. with Maria Santacaterina AUDIO Podcast.txt
+retrieval-required	standardgalactic/human	20240923 - Saving Yourself by Being Yourself with Darryl Pinckney and Andrea Hiott Audio Podcast.txt
+retrieval-required	standardgalactic/human	20240923 - Spiral Ladders of Love, Poetry and Reconciliation with Iain McGilchrist & Andrea Hiott Audio Podcast.txt
+retrieval-required	standardgalactic/human	20240923 - Taking Category Theory to Heart： The Personal Side of Mathematics with Brandon Baylor Audio podcast.txt
+retrieval-required	standardgalactic/human	20240923 - What is Intelligence？ Max Bennett on Brains, Evolution, and A.I. AUDIO Podcast.txt
+retrieval-required	standardgalactic/human	20241002 - The Potentials of Plant Sentience with Paco Calvo Audio Podcast.txt
+retrieval-required	standardgalactic/human	20250419 - BONUS： A Quick Podcast about Podcast(s) with Andrea & Fotis.txt
+retrieval-required	standardgalactic/human	20250421 - A quick podcast about podcasts with Fotis and Andrea.txt
+retrieval-required	standardgalactic/kitbash	The_Physics_of_Trust.md.txt
+retrieval-required	standardgalactic/kitbash	What_is_Worldhood_and_Why_AI_Doesnt_Have_It.md.txt
+retrieval-required	standardgalactic/kitbash	When Engagement Stops Pointing.tex.txt
+retrieval-required	standardgalactic/kitbash	Why_Societies_Forget.md.txt
+retrieval-required	standardgalactic/kitbash	Why_a_Rock_Might_Be_More_Real_Than_an_LLM.md.txt
+retrieval-required	standardgalactic/library	why-ai-code-and-essays-fail.txt
+retrieval-required	standardgalactic/pacer	How AI Will Impact Politics & Society in 2024-sardonic.txt
+retrieval-required	standardgalactic/transcripts	Sam Altman_ OpenAI CEO on GPT-4, ChatGPT, and the Future of AI _ Lex Fridman Podcast #367.txt
+
+Output: inventories/txt-only-screened.tsv
