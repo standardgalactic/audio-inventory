@@ -75,3 +75,29 @@
 \contentsline {subsection}{\numberline {7.7}Limits of the multiscale interpretation}{43}{subsection.7.7}%
 \contentsline {subsection}{\numberline {7.8}Opening and closing recurrence}{43}{subsection.7.8}%
 \contentsline {subsection}{\numberline {7.9}From proximity to orientation}{44}{subsection.7.9}%
+\contentsline {section}{\numberline {8}Directional Semantic Organization}{44}{section.8}%
+\contentsline {subsection}{\numberline {8.1}The orientation problem}{44}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Estimation of a shared direction}{45}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Recording-level cross-validation}{45}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}Reversal-based null model}{45}{subsection.8.4}%
+\contentsline {subsection}{\numberline {8.5}Observed directional alignment}{46}{subsection.8.5}%
+\contentsline {subsection}{\numberline {8.6}Boundary conventions as an alternative explanation}{47}{subsection.8.6}%
+\contentsline {subsection}{\numberline {8.7}Controlled interior directionality}{47}{subsection.8.7}%
+\contentsline {subsection}{\numberline {8.8}Directional transfer between trimming conditions}{48}{subsection.8.8}%
+\contentsline {subsection}{\numberline {8.9}Transfer and condition-specific estimation}{49}{subsection.8.9}%
+\contentsline {subsection}{\numberline {8.10}Interpretation of directional organization}{50}{subsection.8.10}%
+\contentsline {section}{\numberline {9}Positional Decoding and Thematic Generalization}{50}{section.9}%
+\contentsline {subsection}{\numberline {9.1}From directional alignment to positional inference}{50}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Normalized positional targets}{50}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Regularized linear decoding}{51}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Absolute and recording-centred representations}{51}{subsection.9.4}%
+\contentsline {subsection}{\numberline {9.5}An intercept property of centred decoding}{52}{subsection.9.5}%
+\contentsline {subsection}{\numberline {9.6}Evaluation measurements}{53}{subsection.9.6}%
+\contentsline {subsection}{\numberline {9.7}Controlled positional decoding}{53}{subsection.9.7}%
+\contentsline {subsection}{\numberline {9.8}Effects of recording centring}{54}{subsection.9.8}%
+\contentsline {subsection}{\numberline {9.9}Attenuation under boundary removal}{55}{subsection.9.9}%
+\contentsline {subsection}{\numberline {9.10}Ordinal discrimination and positional calibration}{55}{subsection.9.10}%
+\contentsline {subsection}{\numberline {9.11}Aggregate positional profiles}{55}{subsection.9.11}%
+\contentsline {subsection}{\numberline {9.12}Thematic generalization}{56}{subsection.9.12}%
+\contentsline {subsection}{\numberline {9.13}Restrictions on the thematic validation design}{56}{subsection.9.13}%
+\contentsline {subsection}{\numberline {9.14}From positional estimates to reconstructed sequences}{57}{subsection.9.14}%

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.7.24)  15 DEC 2026 07:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.7.24)  15 DEC 2026 07:39
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -678,6 +678,12 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (./tables/semantic-lag-profile.tex) [36] [37] [38])
 (./sections/07-multiscale-organization.tex [39] [40] [41]
 (./tables/controlled-block-profiles.tex) [42] [43])
+(./sections/08-directional-semantic-organization.tex [44] [45]
+(./tables/directional-progression.tex) [46]
+(./tables/interior-directionality.tex) [47] [48]
+(./tables/directional-transfer.tex) [49])
+(./sections/09-positional-decoding.tex [50] [51] [52]
+(./tables/positional-decoding.tex) [53] [54] [55] [56])
 (./sections/08-shared-semantic-orientation.tex)
 (./sections/09-interior-directionality.tex)
 (./sections/10-positional-decoding.tex)
@@ -685,22 +691,22 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (./sections/12-relational-recoverability.tex)
 (./sections/13-multiobjective-reconstruction.tex)
 (./sections/14-implications.tex) (./sections/15-limitations.tex)
-(./sections/16-conclusion.tex) (./main.bbl [44]) [45] (./main.aux)
+(./sections/16-conclusion.tex) (./main.bbl) [57] (./main.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: F0F3E389A999DFC43CED836A8EFAAE6C;16896.
+(rerunfilecheck)             Checksum: 58ED83D3370923692E5EA5D20E09635D;23347.
  ) 
 Here is how much of TeX's memory you used:
- 14507 strings out of 474222
- 229524 string characters out of 5748733
+ 14628 strings out of 474222
+ 232430 string characters out of 5748733
  1938975 words of memory out of 5000000
- 36095 multiletter control sequences out of 15000+600000
+ 36155 multiletter control sequences out of 15000+600000
  654922 words of font info for 207 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,11n,79p,1001b,592s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,11n,79p,1001b,532s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb><
 /usr/share/texmf/fonts/type1/public/lm/lmbsy10.pfb></usr/share/texmf/fonts/type
 1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.pfb></usr
@@ -714,10 +720,10 @@ onts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb
 are/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public
 /lm/lmsy8.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/te
 xlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (46 pages, 448536 bytes).
+Output written on main.pdf (58 pages, 484802 bytes).
 PDF statistics:
- 799 PDF objects out of 1000 (max. 8388607)
- 703 compressed objects within 8 object streams
- 163 named destinations out of 1000 (max. 500000)
- 52329 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 995 PDF objects out of 1000 (max. 8388607)
+ 886 compressed objects within 9 object streams
+ 206 named destinations out of 1000 (max. 500000)
+ 52537 words of extra memory for PDF output out of 61914 (max. 10000000)
 
