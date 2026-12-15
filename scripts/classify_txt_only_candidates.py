@@ -16,7 +16,7 @@ decisions = {
     16: ("conversational-overview", "terminal-hallucination"),
     17: ("conversational-overview", "partial-transcript"),
     18: ("conversational-overview", "partial-turboscribe"),
-    20: ("normalization-anomaly", "unresolved"),
+    20: ("corrupted-transcript", "unresolved"),
     23: ("spoken-monologue", "probable-external"),
     24: ("written-document-derivative", "user-associated"),
     25: ("written-document-derivative", "user-associated"),
