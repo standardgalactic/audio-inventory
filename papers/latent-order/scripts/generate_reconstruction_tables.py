@@ -69,8 +69,8 @@ def reconstruction_performance():
         caption=(
             "Mean reconstruction performance for the "
             "611-recording controlled population. "
-            "Order denotes ordinary pairwise accuracy; "
-            "Free, orientation-free ordinal accuracy; "
+            "Pairwise denotes ordinary pairwise order accuracy; "
+            "Orientation-free denotes orientation-free ordinal accuracy; "
             "Directed and Undirected, adjacency recovery; "
             "Exact, the fraction of exactly reconstructed "
             "sequences."
@@ -78,7 +78,7 @@ def reconstruction_performance():
         label="tab:reconstruction-performance",
         alignment="rlrrrrr",
         headers=[
-            "Trim", "Method", "Order", "Free",
+            "Trim", "Method", "Pairwise", "Orientation-free",
             "Directed", "Undirected", "Exact",
         ],
         rows=rows,

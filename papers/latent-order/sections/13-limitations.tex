@@ -1,620 +1,74 @@
 \section{Limitations and External Validity}
 
-\subsection{The observational character of the corpus}
+\subsection{Population and archival provenance}
 
 The corpus constitutes an extensive archival
 population of generated conversational
 presentations associated with a particular
 body of research material.
 
-It is not a randomized sample of extended
-discourse in general.
+It is not a randomized sample of extended discourse in general. Its thematic composition reflects the selection of source material, the purposes for which presentations were generated, and the historical availability of the recordings and their derivatives. The empirical measurements therefore describe the assembled population under the declared experimental procedures. Their generalization to other discourse populations requires additional evidence. The size of the corpus reduces certain forms of sampling uncertainty within the investigated population, but does not eliminate systematic population bias. The analytical corpus consists of transcripts rather than direct acoustic representations of the recordings.
 
-Its thematic composition reflects the
-selection of source material, the purposes
-for which presentations were generated,
-and the historical availability of the
-recordings and their derivatives.
+Transcription can introduce substitutions, omissions, repetitions, and segmentation artefacts. The supplementary population additionally depends upon archival recovery and representative selection from surviving publication derivatives. Although the corpus construction includes content verification and derivative comparison, it does not establish perfect agreement between every analytical transcript and its original acoustic recording. The experimental results concern the organization of the selected analytical transcripts. They do not directly establish equivalent recoverability from acoustic signals, speaker-specific representations, or alternative transcription systems. The historical chronology combines different forms of temporal evidence. Embedded recording metadata, filesystem timestamps, and historical repository dates do not possess identical interpretations.
 
-The empirical measurements therefore
-describe the assembled population under
-the declared experimental procedures.
+In particular, the earliest observed repository occurrence of a publication derivative is not necessarily the generation time of the original recording. Chronological associations may consequently reflect both changes in the recording population and changes in the availability of archival evidence. The controlled chronological models adjust for selected measured covariates, but they do not establish a causal history of presentation-system development. The archive should be understood as a documented historical reconstruction rather than a complete experimental production log.
 
-Their generalization to other discourse
-populations requires additional evidence.
-
-The size of the corpus reduces certain
-forms of sampling uncertainty within the
-investigated population, but does not
-eliminate systematic population bias.
-
-\subsection{Presentation-system regularities}
+\subsection{Presentation-system and source dependence}
 
 A substantial proportion of the recordings
 originates from a common presentation
 system.
 
-Recurring rhetorical conventions may
-therefore contribute to the observed
-directional and positional regularities.
+Recurring rhetorical conventions may therefore contribute to the observed directional and positional regularities. The system may introduce subjects through similar conversational constructions, develop explanations through recurring patterns, and conclude presentations through recognizable summarizing devices. Such conventions could produce highly generalizable positional features even when the underlying source documents possess heterogeneous organizational structures. The boundary-removal experiments address one aspect of this possibility by excluding progressively larger outer portions of the recordings. However, rhetorical conventions need not be restricted to introductions and conclusions. They may also organize the interior development of a presentation. Persistent interior directionality does not therefore establish independence from presentation-system conventions.
 
-The system may introduce subjects through
-similar conversational constructions,
-develop explanations through recurring
-patterns, and conclude presentations
-through recognizable summarizing devices.
+The experiments identify regularities of the generated discourse population, not the unique causal origin of those regularities. The archival construction distinguishes recording families from their published and transcribed derivatives. This procedure reduces the duplication of substantially identical recordings within the analytical population. It does not guarantee independence between distinct recording families. Different recordings may be generated from the same source document, from different versions of a manuscript, or from closely related research material. Such relationships can produce dependence between training and testing recordings. Recording-level cross-validation excludes the direct reuse of an evaluated recording during model fitting.
 
-Such conventions could produce highly
-generalizable positional features even
-when the underlying source documents
-possess heterogeneous organizational
-structures.
+It does not exclude every related source from the corresponding training partition. The thematic holdout experiment introduces a more restrictive partitioning condition, but thematic clusters are not equivalent to verified source-document families. A future source-concordance analysis would permit validation partitions to be constructed according to documented source relationships. Such partitions would provide a more direct test of generalization across independently constituted source groups.
 
-The boundary-removal experiments address
-one aspect of this possibility by
-excluding progressively larger outer
-portions of the recordings.
-
-However, rhetorical conventions need not
-be restricted to introductions and
-conclusions.
-
-They may also organize the interior
-development of a presentation.
-
-Persistent interior directionality does
-not therefore establish independence
-from presentation-system conventions.
-
-The experiments identify regularities
-of the generated discourse population,
-not the unique causal origin of those
-regularities.
-
-\subsection{Source dependence and recording identity}
-
-The archival construction distinguishes
-recording families from their published
-and transcribed derivatives.
-
-This procedure reduces the duplication
-of substantially identical recordings
-within the analytical population.
-
-It does not guarantee independence
-between distinct recording families.
-
-Different recordings may be generated
-from the same source document, from
-different versions of a manuscript,
-or from closely related research material.
-
-Such relationships can produce dependence
-between training and testing recordings.
-
-Recording-level cross-validation excludes
-the direct reuse of an evaluated recording
-during model fitting.
-
-It does not exclude every related source
-from the corresponding training partition.
-
-The thematic holdout experiment introduces
-a more restrictive partitioning condition,
-but thematic clusters are not equivalent
-to verified source-document families.
-
-A future source-concordance analysis
-would permit validation partitions to
-be constructed according to documented
-source relationships.
-
-Such partitions would provide a more
-direct test of generalization across
-independently constituted source groups.
-
-\subsection{Transcription and archival reconstruction}
-
-The analytical corpus consists of
-transcripts rather than direct acoustic
-representations of the recordings.
-
-Transcription can introduce substitutions,
-omissions, repetitions, and segmentation
-artefacts.
-
-The supplementary population additionally
-depends upon archival recovery and
-representative selection from surviving
-publication derivatives.
-
-Although the corpus construction includes
-content verification and derivative
-comparison, it does not establish perfect
-agreement between every analytical
-transcript and its original acoustic
-recording.
-
-The experimental results concern the
-organization of the selected analytical
-transcripts.
-
-They do not directly establish equivalent
-recoverability from acoustic signals,
-speaker-specific representations, or
-alternative transcription systems.
-
-\subsection{Segmentation dependence}
+\subsection{Representation and segmentation}
 
 The principal neural experiments employ
 consecutive segments of nominally
 512 whitespace-delimited units.
 
-This segmentation provides a reproducible
-basis for comparison but does not
-necessarily coincide with natural
-discourse boundaries.
+This segmentation provides a reproducible basis for comparison but does not necessarily coincide with natural discourse boundaries. A segment may contain several distinct argumentative or conversational units. Conversely, a single explanatory unit may extend across multiple segments. The observed adjacency regularity may therefore depend partly upon the relationship between the imposed segmentation and the natural organization of the transcript. Alternative segment lengths, overlapping windows, sentence-based partitions, speaker-turn partitions, and discourse-aware segmentation could produce different recoverability profiles. The block-permutation experiments vary the scale of preserved subsequences, but they do not independently vary the underlying segment construction.
 
-A segment may contain several distinct
-argumentative or conversational units.
+They therefore cannot establish invariance with respect to segmentation policy. The final segment of a recording may contain fewer than the nominal number of whitespace-delimited units. This creates a potential association between representational properties and terminal position. A positional decoder could exploit features associated with shorter input length rather than features associated with discursive conclusion. The same issue may influence opening-- closing comparisons and estimates of directional displacement. Boundary removal eliminates the original terminal segment from the trimmed conditions, thereby reducing this particular source of positional evidence. However, the experiments do not isolate terminal-length effects through an independently length-matched design.
 
-Conversely, a single explanatory unit
-may extend across multiple segments.
+The untrimmed positional and directional results must consequently be interpreted with this potential contribution in mind. The neural measurements are conditional upon the selected embedding model and its declared input configuration. An embedding model determines which properties of a passage are retained, which are attenuated, and how the surviving properties are geometrically organized. The observed cosine similarities and directional alignments are therefore properties of a particular representational system applied to the corpus. They are not direct measurements of model-independent semantic distance. Alternative embedding models may differ in their sensitivity to lexical overlap, rhetorical form, discourse position, language, and contextual organization.
 
-The observed adjacency regularity may
-therefore depend partly upon the
-relationship between the imposed
-segmentation and the natural organization
-of the transcript.
+The sparse lexical experiments provide a complementary representational comparison, but they do not establish robustness across independent neural embedding architectures. Replication using multiple embedding models would help distinguish corpus regularities from model-specific representational effects. The corpus contains recordings in multiple languages. The lexical analysis employs procedures whose treatment of vocabulary and stopwords is not equally adapted to every language represented in the population. The neural embedding model may also exhibit heterogeneous performance across languages. Differences in transcription quality, presentation length, rhetorical convention, and embedding behaviour may therefore contribute to the observed variation between recordings. The aggregate results should not be interpreted as establishing uniform recoverability across linguistic groups.
 
-Alternative segment lengths, overlapping
-windows, sentence-based partitions,
-speaker-turn partitions, and discourse-aware
-segmentation could produce different
-recoverability profiles.
+Language-stratified experiments would provide a more informative account of this heterogeneity. Such experiments would require adequate population sizes and reliable language classification.
 
-The block-permutation experiments vary
-the scale of preserved subsequences,
-but they do not independently vary the
-underlying segment construction.
-
-They therefore cannot establish invariance
-with respect to segmentation policy.
-
-\subsection{Terminal segment length}
-
-The final segment of a recording may
-contain fewer than the nominal number
-of whitespace-delimited units.
-
-This creates a potential association
-between representational properties and
-terminal position.
-
-A positional decoder could exploit
-features associated with shorter input
-length rather than features associated
-with discursive conclusion.
-
-The same issue may influence opening--
-closing comparisons and estimates of
-directional displacement.
-
-Boundary removal eliminates the original
-terminal segment from the trimmed
-conditions, thereby reducing this
-particular source of positional evidence.
-
-However, the experiments do not isolate
-terminal-length effects through an
-independently length-matched design.
-
-The untrimmed positional and directional
-results must consequently be interpreted
-with this potential contribution in mind.
-
-\subsection{Embedding-model dependence}
-
-The neural measurements are conditional
-upon the selected embedding model and
-its declared input configuration.
-
-An embedding model determines which
-properties of a passage are retained,
-which are attenuated, and how the
-surviving properties are geometrically
-organized.
-
-The observed cosine similarities and
-directional alignments are therefore
-properties of a particular representational
-system applied to the corpus.
-
-They are not direct measurements of
-model-independent semantic distance.
-
-Alternative embedding models may differ
-in their sensitivity to lexical overlap,
-rhetorical form, discourse position,
-language, and contextual organization.
-
-The sparse lexical experiments provide
-a complementary representational
-comparison, but they do not establish
-robustness across independent neural
-embedding architectures.
-
-Replication using multiple embedding
-models would help distinguish corpus
-regularities from model-specific
-representational effects.
-
-\subsection{Multilingual heterogeneity}
-
-The corpus contains recordings in
-multiple languages.
-
-The lexical analysis employs procedures
-whose treatment of vocabulary and
-stopwords is not equally adapted to
-every language represented in the
-population.
-
-The neural embedding model may also
-exhibit heterogeneous performance
-across languages.
-
-Differences in transcription quality,
-presentation length, rhetorical convention,
-and embedding behaviour may therefore
-contribute to the observed variation
-between recordings.
-
-The aggregate results should not be
-interpreted as establishing uniform
-recoverability across linguistic groups.
-
-Language-stratified experiments would
-provide a more informative account of
-this heterogeneity.
-
-Such experiments would require adequate
-population sizes and reliable language
-classification.
-
-\subsection{Chronological provenance}
-
-The historical chronology combines
-different forms of temporal evidence.
-
-Embedded recording metadata, filesystem
-timestamps, and historical repository
-dates do not possess identical
-interpretations.
-
-In particular, the earliest observed
-repository occurrence of a publication
-derivative is not necessarily the
-generation time of the original
-recording.
-
-Chronological associations may consequently
-reflect both changes in the recording
-population and changes in the
-availability of archival evidence.
-
-The controlled chronological models
-adjust for selected measured covariates,
-but they do not establish a causal
-history of presentation-system development.
-
-The archive should be understood as
-a documented historical reconstruction
-rather than a complete experimental
-production log.
-
-\subsection{Interpretation of permutation significance}
+\subsection{Statistical inference and reconstruction}
 
 The permutation experiments evaluate
 specific conditional null models.
 
-The sequential coherence null randomizes
-the arrangement of a fixed constituent
-population.
+The sequential coherence null randomizes the arrangement of a fixed constituent population. The directional null randomizes the orientation of recording-level displacements. Rejection of these null models establishes that the observed arrangements or orientations exhibit regularities not typically reproduced by the corresponding randomization procedures. It does not identify the causal mechanism responsible for those regularities. The finite number of randomizations also limits the resolution of the reported permutation probabilities. The smallest attainable corrected probability should not be interpreted as an exact estimate of a smaller underlying tail probability. Furthermore, the validity of population-level interpretations depends upon the appropriateness of the exchangeability assumptions.
 
-The directional null randomizes the
-orientation of recording-level
-displacements.
+Dependencies among recordings may complicate such interpretations. The semantic and hybrid reconstruction methods use bounded heuristic search. They do not certify globally optimal solutions to their respective combinatorial objectives. Consequently, the reported reconstruction measurements depend upon both the surviving representational evidence and the effectiveness of the search procedures. A more effective optimizer might attain lower objective values. However, lower semantic or hybrid objective values need not imply greater agreement with the original reference sequence. The reconstruction objective is a surrogate for the organizational relations being evaluated. The distinction between objective optimization and reference recovery is therefore fundamental.
 
-Rejection of these null models establishes
-that the observed arrangements or
-orientations exhibit regularities not
-typically reproduced by the corresponding
-randomization procedures.
+The experiments establish attained performance under specified procedures, not the optimal recoverability of the representation. The hybrid reconstruction experiment evaluates a finite grid of positional weight coefficients. The empirical Pareto frontiers and selected paired comparisons are constructed from the observed performance of these configurations. The parameter grid is exploratory. The reported best configurations have not been independently selected and evaluated on separate validation and testing populations. The corresponding bootstrap intervals describe paired differences for the specified configurations, conditional upon the observed experimental design. They do not provide selection-adjusted uncertainty for the procedure of choosing a configuration after examining the results.
 
-It does not identify the causal
-mechanism responsible for those
-regularities.
+Independent replication would be required to establish the stability of the selected tradeoffs. Chance normalization adjusts relational recovery against the analytical expectation under uniform random permutation. This correction is necessary when comparing sequences of different lengths. It does not remove every consequence of changing sequence length. Shorter sequences have smaller combinatorial search spaces and may present different optimization difficulties. Boundary removal also changes the composition of the retained constituent population and the reference relations against which reconstruction is evaluated. The observed persistence of normalized adjacency recovery should therefore not be interpreted as a controlled equivalence between reconstruction problems of different lengths.
 
-The finite number of randomizations
-also limits the resolution of the
-reported permutation probabilities.
+A complementary length-matched design could compare boundary removal with the removal of interior material or with alternative contiguous windows. Such a design would help distinguish boundary-specific effects from general effects of reduced sequence length.
 
-The smallest attainable corrected
-probability should not be interpreted
-as an exact estimate of a smaller
-underlying tail probability.
-
-Furthermore, the validity of
-population-level interpretations depends
-upon the appropriateness of the
-exchangeability assumptions.
-
-Dependencies among recordings may
-complicate such interpretations.
-
-\subsection{Heuristic reconstruction and optimality}
-
-The semantic and hybrid reconstruction
-methods use bounded heuristic search.
-
-They do not certify globally optimal
-solutions to their respective
-combinatorial objectives.
-
-Consequently, the reported reconstruction
-measurements depend upon both the
-surviving representational evidence
-and the effectiveness of the search
-procedures.
-
-A more effective optimizer might
-attain lower objective values.
-
-However, lower semantic or hybrid
-objective values need not imply greater
-agreement with the original reference
-sequence.
-
-The reconstruction objective is a
-surrogate for the organizational
-relations being evaluated.
-
-The distinction between objective
-optimization and reference recovery
-is therefore fundamental.
-
-The experiments establish attained
-performance under specified procedures,
-not the optimal recoverability of
-the representation.
-
-\subsection{Exploratory parameter selection}
-
-The hybrid reconstruction experiment
-evaluates a finite grid of positional
-weight coefficients.
-
-The empirical Pareto frontiers and
-selected paired comparisons are
-constructed from the observed
-performance of these configurations.
-
-The parameter grid is exploratory.
-
-The reported best configurations have
-not been independently selected and
-evaluated on separate validation and
-testing populations.
-
-The corresponding bootstrap intervals
-describe paired differences for the
-specified configurations, conditional
-upon the observed experimental design.
-
-They do not provide selection-adjusted
-uncertainty for the procedure of
-choosing a configuration after
-examining the results.
-
-Independent replication would be
-required to establish the stability
-of the selected tradeoffs.
-
-\subsection{Length and reconstruction difficulty}
-
-Chance normalization adjusts relational
-recovery against the analytical
-expectation under uniform random
-permutation.
-
-This correction is necessary when
-comparing sequences of different
-lengths.
-
-It does not remove every consequence
-of changing sequence length.
-
-Shorter sequences have smaller
-combinatorial search spaces and may
-present different optimization
-difficulties.
-
-Boundary removal also changes the
-composition of the retained constituent
-population and the reference relations
-against which reconstruction is
-evaluated.
-
-The observed persistence of normalized
-adjacency recovery should therefore
-not be interpreted as a controlled
-equivalence between reconstruction
-problems of different lengths.
-
-A complementary length-matched design
-could compare boundary removal with
-the removal of interior material or
-with alternative contiguous windows.
-
-Such a design would help distinguish
-boundary-specific effects from general
-effects of reduced sequence length.
-
-\subsection{Known membership and complete constituent populations}
+\subsection{Scope and external validity}
 
 The reconstruction procedures receive
 the complete retained constituent
 population associated with a known
 recording.
 
-This assumption substantially restricts
-the inverse problem.
+This assumption substantially restricts the inverse problem. In practical retrieval and recomposition systems, constituent membership may be uncertain. Some passages may be missing, while irrelevant or duplicated passages may be present. The reconstruction system may also need to distinguish material originating from different documents. The present experiments do not address these additional difficulties. Their results should not be directly generalized to unrestricted document reconstruction from arbitrary collections of retrieved passages. The original transcript ordering serves as the reference for reconstruction evaluation. This convention is appropriate for measuring recovery of an observed organizational structure. It does not establish that the reference ordering is uniquely coherent, logically necessary, or semantically optimal.
 
-In practical retrieval and recomposition
-systems, constituent membership may
-be uncertain.
+Alternative arrangements may preserve the relevant meaning while changing the original order. Some alternative arrangements may even improve explanatory continuity. The present measurements do not evaluate such possibilities. They measure recovery of the reference relations rather than the independent adequacy of the reconstructed discourse. The distinction is especially important when interpreting exact reconstruction as an evaluation criterion. The experiments investigate statistical organization in extended generated discourse. They do not directly identify logical entailment, argumentative dependency, causal necessity, or admissible inferential continuation. A passage may precede another passage for rhetorical rather than logical reasons. Two passages may exhibit high semantic similarity without participating in the same argument.
 
-Some passages may be missing, while
-irrelevant or duplicated passages
-may be present.
+Conversely, a logically necessary transition may connect passages with comparatively dissimilar representations. The recovery of discourse order must therefore be distinguished from the recovery of proof structure or semantic necessity. A direct investigation of those properties would require independently annotated relational targets and evaluation procedures adapted to their specific meanings. The observed organization cannot be attributed uniquely to the author of the underlying source material. It may arise from source structure, presentation-system conventions, transcription processes, embedding geometry, or interactions among these components. The recordings are therefore not treated as direct measurements of an individual's cognitive organization.
 
-The reconstruction system may also
-need to distinguish material originating
-from different documents.
+The study concerns the organization of an assembled representational population and the accessibility of its reference relations under specified transformations. This restriction preserves the distinction between the provenance of the source material and the mechanisms responsible for the measured discourse regularities. The most informative extensions would introduce independent discourse populations, alternative embedding models, source-disjoint validation partitions, and length-matched boundary interventions. Human-authored lectures, interviews, technical presentations, and extended written explanations could provide comparative populations. Controlled synthetic sequences could additionally distinguish local transition mechanisms from explicitly nonlocal organizational constraints. These extensions would test whether the observed differentiation of relational recoverability generalizes beyond the particular corpus and presentation system investigated here.
 
-The present experiments do not
-address these additional difficulties.
-
-Their results should not be directly
-generalized to unrestricted document
-reconstruction from arbitrary
-collections of retrieved passages.
-
-\subsection{Reference order and semantic adequacy}
-
-The original transcript ordering
-serves as the reference for
-reconstruction evaluation.
-
-This convention is appropriate for
-measuring recovery of an observed
-organizational structure.
-
-It does not establish that the
-reference ordering is uniquely
-coherent, logically necessary,
-or semantically optimal.
-
-Alternative arrangements may preserve
-the relevant meaning while changing
-the original order.
-
-Some alternative arrangements may
-even improve explanatory continuity.
-
-The present measurements do not
-evaluate such possibilities.
-
-They measure recovery of the
-reference relations rather than
-the independent adequacy of the
-reconstructed discourse.
-
-The distinction is especially
-important when interpreting exact
-reconstruction as an evaluation
-criterion.
-
-\subsection{Discourse organization and logical dependence}
-
-The experiments investigate statistical
-organization in extended generated
-discourse.
-
-They do not directly identify logical
-entailment, argumentative dependency,
-causal necessity, or admissible
-inferential continuation.
-
-A passage may precede another passage
-for rhetorical rather than logical
-reasons.
-
-Two passages may exhibit high semantic
-similarity without participating in
-the same argument.
-
-Conversely, a logically necessary
-transition may connect passages with
-comparatively dissimilar representations.
-
-The recovery of discourse order must
-therefore be distinguished from the
-recovery of proof structure or
-semantic necessity.
-
-A direct investigation of those
-properties would require independently
-annotated relational targets and
-evaluation procedures adapted to
-their specific meanings.
-
-\subsection{The limits of attribution}
-
-The observed organization cannot
-be attributed uniquely to the author
-of the underlying source material.
-
-It may arise from source structure,
-presentation-system conventions,
-transcription processes, embedding
-geometry, or interactions among
-these components.
-
-The recordings are therefore not
-treated as direct measurements of
-an individual's cognitive organization.
-
-The study concerns the organization
-of an assembled representational
-population and the accessibility
-of its reference relations under
-specified transformations.
-
-This restriction preserves the
-distinction between the provenance
-of the source material and the
-mechanisms responsible for the
-measured discourse regularities.
-
-\subsection{Directions for independent replication}
-
-The most informative extensions
-would introduce independent discourse
-populations, alternative embedding
-models, source-disjoint validation
-partitions, and length-matched
-boundary interventions.
-
-Human-authored lectures, interviews,
-technical presentations, and extended
-written explanations could provide
-comparative populations.
-
-Controlled synthetic sequences could
-additionally distinguish local
-transition mechanisms from explicitly
-nonlocal organizational constraints.
-
-These extensions would test whether
-the observed differentiation of
-relational recoverability generalizes
-beyond the particular corpus and
-presentation system investigated here.
-
-Until such replication is available,
-the conclusions remain conditional
-upon the declared population,
-representations, transformations,
-and reconstruction procedures.
+Until such replication is available, the conclusions remain conditional upon the declared population, representations, transformations, and reconstruction procedures.
