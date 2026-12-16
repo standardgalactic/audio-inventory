@@ -133,13 +133,11 @@ for r in history:
             r["earliest_author_commit"],
     })
 
-assert len(primary) == 739
-assert len(history) == 100
-assert len(rows) == 839
+assert len(rows) == len(primary) + len(history)
 
 assert len({
     r["recording_id"] for r in rows
-}) == 839
+}) == len(rows)
 
 rows.sort(
     key=lambda r: (
